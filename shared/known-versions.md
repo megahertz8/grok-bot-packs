@@ -22,6 +22,7 @@ Fingerprints: sha256 of the raw file bytes, and chars as Python len() of the UTF
 | owner-onboarding | 1.19 | 1.22 | f07f53b1a05ceba06c38fe6bb20d1953af7dd7da7ebc2c1da2bdbed9b0cef413 | 12136 |
 | owner-onboarding | 1.23 | 1.23 | b4f73432d543323472eec63d18b621f81e6293f2a9bdf752a57d6e56c2fc413e | 16496 |
 | owner-onboarding | 1.23.1 | 1.23.1 | 53089c7990e51e23005054fca7dea77f50dfdd101932b0ae5fab0af8217d1e1c | 16702 |
+| owner-onboarding | 1.23.2 | 1.23.2 | 608881d618fc363dd13aad6bfbf466b16767b805de0b5b3a6e0d768ebb326d94 | 18095 |
 | owner-onboarding-getting-started | 1.19 | 1.23 | e65134461ba111edef5205c93e856646b088b0decb6b849b3606ee0045836065 | 637 |
 | owner-onboarding-getting-started | 1.23.1 | 1.23.1 | cc5f3cf4a2d63f9fe634ca8cc4e679e538085da72372aab3d378b512844063d8 | 656 |
 | staff-onboarding | 1.19 | 1.22 | 0eaf011ed2576c9fe76639935b7b57a2bea8072fa5266133249fa8a33b2913ac | 8340 |

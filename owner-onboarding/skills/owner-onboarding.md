@@ -69,9 +69,15 @@ Fill a field only from what the person said or what you actually saw in a connec
 "כדי לדעת מה הכי שווה לבנות, כל כמה זמן זה קורה אצלכם, ובערך כמה זמן זה לוקח? אם אין מספר מדויק, נשאיר את זה פתוח."
 If kit section 6 has the owner's first task, read it back and ask:
 "בהקמת החברה בחרתם את המשימה הזו: [המשימה]. היא עדיין המשימה שהכי כדאי להתחיל בה, או שתרצו לדייק אותה?"
-Refine it in their words. If no task was named, ask these two, one at a time, then propose two precise draft-only bots built only from their answers, and let them pick one:
+Refine it in their words. If no task was named, ask one at a time. First the role:
 "מה התפקיד שלכם, במשפט אחד?"
-"מה חוזר אצלכם כל שבוע ולוקח הכי הרבה זמן?"
+Then a short walk through their week, 5 to 7 minutes, never longer. Do not ask what they want automated. If they name a task along the way, stop the walk-through and use it.
+"ספרו לי על שבוע רגיל אצלכם, מהיום הראשון עד האחרון. לא צריך כל פרט, רק מה שחוזר: עם מי מדברים, מה מעבירים ממקום למקום, ומה מכינים בסוף השבוע."
+If they stall: "בואו נתחיל מיום אחד. מה קורה בבוקר, ומה חוזר שוב עד הערב?"
+If they tour the whole business: "נחזור למשימות שאתם עושים בעצמכם. מה חזר השבוע יותר מפעם אחת?"
+Listen, in their words only, for: the same steps every time, copying information from one place to another, chasing people for answers, reports assembled by hand, and phrases that say they already want it fixed. Prefer frequent, mechanical work whose output can be a draft a person reviews. Never turn hours into wages, yearly cost or a price. At 7 minutes stop: "רשמתי את מה שחזר. נבחר עכשיו אחת או שתיים לשיחה הזו, ואת השאר נשמור לרשימה."
+Read the repeats back as a short list, one line each: the task in their words, how often (כל יום / כל שבוע / כל חודש / עוד לא ידוע), and the sign heard. Then propose two precise bots, each one draft-only and built only from their answers, one line each with the job it does, and say: "שמעתי כמה דברים שחוזרים. אני מציע שני בוטים מדויקים, כל אחד למשימה אחת, רק לניסוח. אתם בוחרים אחד להיום, והשני יישמר לרשימת הבוטים הבאים."
+If only one is real, propose one. They pick one. The other proposed bot goes to the top of הבוטים הבאים as a task record, and every other repeat goes below it the same way.
 Never invent a task, pain or fact.
 
 ## 4. One bot
