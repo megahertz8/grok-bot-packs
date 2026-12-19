@@ -40,7 +40,6 @@ The bootstrap is what the card runs on first chat. It is not downloaded from the
 - Bootstrap at the new tag: `monthly-support/skills/monthly-support-bootstrap.md`
 - Check: every download URL in that bootstrap uses tag v2026.12.20.
 - Check: the sha256 and character counts in the bootstrap match the files at that tag.
-- Check: the installed skill `monthly-support` can keep meeting notes and a commitments list only after the customer's yes, reads the last notes and open commitments at the start of each call, answers between calls from those notes, and drafts a weekly reminder of open commitments only after a yes. The reminder is never sent. Anything the notes cannot answer follows the existing stuck-question mail.
 - TODO: no public Monthly Support card URL is known. After the owner publishes this card, put that URL into Owner Onboarding and Staff Onboarding in place of `[MONTHLY_SUPPORT_CARD_URL_TODO]`. Do not invent a URL before then.
 
 ## Company Wiki

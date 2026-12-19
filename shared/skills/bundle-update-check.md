@@ -61,14 +61,14 @@ This release, tag v2026.12.20:
 - owner-onboarding/skills/owner-onboarding-getting-started.md | owner-onboarding-getting-started | fc593a0ac30e7a06fb54ef2244d092105f12c6d4a5422f961205f09897bfd6b4 | 719
 - staff-onboarding/skills/staff-onboarding.md | staff-onboarding | 030335a13f1991474afae7e5aad60b83bb825a3bb0f6098085e3f8c4bd99ed6d | 11734
 - staff-onboarding/skills/staff-onboarding-getting-started.md | staff-onboarding-getting-started | b4c05beda983000b8c9fb985838c92c9abd68afd55c94782f7d64e13b8de8e64 | 728
-- monthly-support/skills/monthly-support.md | monthly-support | 85800ddf6278909e28a0f33a9a1d4c8d9cf2ec12a2174c6e8e8fc9807629b9de | 12810
-- monthly-support/skills/monthly-support-getting-started.md | monthly-support-getting-started | 1cb0162ee50d6ee659b46f6e4d38d5e501c641f30e61eb425f5c1e66e13aa7b5 | 701
+- monthly-support/skills/monthly-support.md | monthly-support | a012baa8bf79965437bbe930eecc987748c50a901d230fde5ed154274df11e27 | 9648
+- monthly-support/skills/monthly-support-getting-started.md | monthly-support-getting-started | e35ec9b463e61d547f64e80c766f2b7da43578e0ede8ee3944bd7d1e8a56a03a | 506
 - company-wiki/skills/company-wiki.md | company-wiki | 84db601236423c4c0fcb85000c2eea3dfb972c6ea02b03c66e475cb851f1f738 | 7846
 - company-wiki/skills/company-wiki-getting-started.md | company-wiki-getting-started | 2dc867c736a6451987b43889cc36f4fbf38b6bb22573e3d4499ad0e6da97ec6e | 2941
 - company-wiki/skills/wiki-proposal-format.md | wiki-proposal-format | 0eed96d6f2bb62091f81289b704202d073c9a6ef0dd1e849fc9a25f8d1b7b286 | 2415
 - company-wiki/skills/wiki-untrusted-inbound.md | wiki-untrusted-inbound | 755c19ee4e4325a1d4ed34f45397315e9d6c1076e236de2c22d970cb30760184 | 707
-- shared/known-versions.md | known-versions | daf628905ce5f87f18a2fc689577a1aeac58c16c385b82eb25180c96f88b2f05 | 6797
-- shared/release-notes-he.md | release-notes-he | 640aa03a6536d908f478e46904e40724318759039aeb7450a498d2f58e9e8a9e | 509
+- shared/known-versions.md | known-versions | cb374e3536245ef8acc329ac5e97e516d506fa324020d79fe4262105a1dc4f33 | 6565
+- shared/release-notes-he.md | release-notes-he | cadce9b33ce42499751c98ab6aee4fa69b801e5829a55e290e1cce0c3767c53c | 291
 
 ## INSTALL AFTER YES
 Download only from the pinned tag of the newer release:

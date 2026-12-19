@@ -45,11 +45,9 @@ Fingerprints: sha256 of the raw file bytes, and chars as Python len() of the UTF
 | monthly-support | 1.22 | 1.22 | 1b8e287506fbe92e42347bbcf14e00952607ffc591129eaecda4ebf078dcd33f | 7259 |
 | monthly-support | 1.23 | 1.23 | 4e85adae928124bda937fc943031df685ddbf475777f48b4366bd049633e17ae | 7805 |
 | monthly-support | 1.23.1 | 1.23.2 | 9adffc0514b2b262d1f2479b63526844f4cc30d0e7989c32ca2c6bf03695db8c | 8334 |
-| monthly-support | 1.24 | 1.24 | a012baa8bf79965437bbe930eecc987748c50a901d230fde5ed154274df11e27 | 9648 |
-| monthly-support | 1.25 | 1.25 | 85800ddf6278909e28a0f33a9a1d4c8d9cf2ec12a2174c6e8e8fc9807629b9de | 12810 |
+| monthly-support | 1.24 | 1.25 | a012baa8bf79965437bbe930eecc987748c50a901d230fde5ed154274df11e27 | 9648 |
 | monthly-support-getting-started | 1.19 | 1.23.2 | 16bb4be0eac8b092af3ac226a45fd4e59e028d4cac8c0f7714094a2f69b31214 | 455 |
-| monthly-support-getting-started | 1.24 | 1.24 | e35ec9b463e61d547f64e80c766f2b7da43578e0ede8ee3944bd7d1e8a56a03a | 506 |
-| monthly-support-getting-started | 1.25 | 1.25 | 1cb0162ee50d6ee659b46f6e4d38d5e501c641f30e61eb425f5c1e66e13aa7b5 | 701 |
+| monthly-support-getting-started | 1.24 | 1.25 | e35ec9b463e61d547f64e80c766f2b7da43578e0ede8ee3944bd7d1e8a56a03a | 506 |
 | company-wiki | 1.20 | 1.23.2 | 886493acc6170e4d48f460cefee49860e94a281abefacf871e1b628e5e37032b | 7051 |
 | company-wiki | 1.24 | 1.25 | 84db601236423c4c0fcb85000c2eea3dfb972c6ea02b03c66e475cb851f1f738 | 7846 |
 | company-wiki-getting-started | 1.20 | 1.23.2 | 3a58d1dd37291529e49bd22d0666326347b39ad74111169a06a47eae7db870ed | 2767 |
