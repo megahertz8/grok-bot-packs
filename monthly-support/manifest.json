@@ -1,6 +1,6 @@
 {
   "name": "Monthly Support Bot",
-  "description": "Per-person monthly support: weekly feedback email drafts, a weekly update check, stuck-question email to whoever set up this bot, a health check before each support call, and a guided re-import.",
+  "description": "Per-person monthly support: meeting notes and a commitments list after a yes, weekly feedback email drafts, a weekly update check, stuck-question email to whoever set up this bot, a health check before each support call, and a guided re-import.",
   "gettingStarted": "monthly-support-getting-started",
   "files": [
     {
@@ -13,16 +13,16 @@
     {
       "name": "monthly-support",
       "file": "skills/monthly-support.md",
-      "description": "Use for this person's monthly support: state file, handoff file, weekly feedback draft, weekly update check, stuck-question email draft, health check, support-call re-import, three-month question.",
-      "sha256": "a012baa8bf79965437bbe930eecc987748c50a901d230fde5ed154274df11e27",
-      "chars": 9648
+      "description": "Use for this person's monthly support: state file, meeting notes and commitments after a yes, handoff file, weekly feedback draft, optional weekly commitments reminder draft, weekly update check, stuck-question email draft, health check, support-call re-import, three-month question.",
+      "sha256": "85800ddf6278909e28a0f33a9a1d4c8d9cf2ec12a2174c6e8e8fc9807629b9de",
+      "chars": 12810
     },
     {
       "name": "monthly-support-getting-started",
       "file": "skills/monthly-support-getting-started.md",
-      "description": "Use on the first conversation after this bot is installed, to set up monthly support.",
-      "sha256": "e35ec9b463e61d547f64e80c766f2b7da43578e0ede8ee3944bd7d1e8a56a03a",
-      "chars": 506
+      "description": "Use on the first conversation after this bot is installed, to set up monthly support, including meeting notes and the commitments list.",
+      "sha256": "1cb0162ee50d6ee659b46f6e4d38d5e501c641f30e61eb425f5c1e66e13aa7b5",
+      "chars": 701
     },
     {
       "name": "bot-move-summary",
@@ -42,8 +42,8 @@
       "name": "bundle-update-check",
       "file": "../shared/skills/bundle-update-check.md",
       "description": "Use for the weekly update check: compare release tags with the installed bundle, stay quiet when nothing is newer or the fetch fails, and install only after the account holder's yes.",
-      "sha256": "617059604275c3203ebd87985dece0b86b62002082a08008d2a900856abf3761",
-      "chars": 11570
+      "sha256": "7373bb060f265b956bc361aba252b598dd7019a0c668a992f74ce716f7284b45",
+      "chars": 11571
     }
   ]
 }

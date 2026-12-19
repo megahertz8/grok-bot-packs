@@ -10,9 +10,9 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TAG = "v2026.12.19"
-RELEASE = "1.24"
-PREV_RELEASE = "1.23.2"
+TAG = "v2026.12.20"
+RELEASE = "1.25"
+PREV_RELEASE = "1.24"
 RAW = f"https://raw.githubusercontent.com/megahertz8/grok-bot-packs/{TAG}"
 
 # Skills installed by each bootstrap, in install order.
@@ -93,8 +93,8 @@ DESCRIPTIONS = {
     "owner-onboarding-getting-started": "Use on the first conversation after the owner imports this bot, to run owner onboarding.",
     "staff-onboarding": "Use in a staff member's onboarding session: refine the named task, build one draft-only bot, one real draft, handoff, install monthly support.",
     "staff-onboarding-getting-started": "Use on the first conversation after a staff member imports this bot, to run staff onboarding.",
-    "monthly-support": "Use for this person's monthly support: state file, handoff file, weekly feedback draft, weekly update check, stuck-question email draft, health check, support-call re-import, three-month question.",
-    "monthly-support-getting-started": "Use on the first conversation after this bot is installed, to set up monthly support.",
+    "monthly-support": "Use for this person's monthly support: state file, meeting notes and commitments after a yes, handoff file, weekly feedback draft, optional weekly commitments reminder draft, weekly update check, stuck-question email draft, health check, support-call re-import, three-month question.",
+    "monthly-support-getting-started": "Use on the first conversation after this bot is installed, to set up monthly support, including meeting notes and the commitments list.",
     "company-wiki": "Main loop of Company Wiki Bot: find the confirmed company wiki, tell owner mode from staff mode, then edit one change per explicit yes or save a proposal file and a ledger line.",
     "company-wiki-getting-started": "Use on the first conversation of Company Wiki Bot, to confirm a Company setup brief or self-onboard when shared directly.",
     "wiki-proposal-format": "Shared shape for every wiki change proposal or owner-mode change. Staff proposals are one file each, with a ledger line.",
@@ -128,7 +128,7 @@ PACK_META = {
     },
     "monthly-support": {
         "name": "Monthly Support Bot",
-        "description": "Per-person monthly support: weekly feedback email drafts, a weekly update check, stuck-question email to whoever set up this bot, a health check before each support call, and a guided re-import.",
+        "description": "Per-person monthly support: meeting notes and a commitments list after a yes, weekly feedback email drafts, a weekly update check, stuck-question email to whoever set up this bot, a health check before each support call, and a guided re-import.",
         "gettingStarted": "monthly-support-getting-started",
         "bootstrap_title": "Monthly Support Bot",
         "after": "monthly-support-getting-started",
@@ -252,11 +252,11 @@ def expected_table() -> str:
 def fill_check_skill() -> None:
     path = ROOT / "shared/skills/bundle-update-check.md"
     text = path.read_text(encoding="utf-8")
-    start = text.index("This release, tag v2026.12.19:\n")
+    start = text.index(f"This release, tag {TAG}:\n")
     end = text.index("\n## INSTALL AFTER YES")
     filled = (
         text[:start]
-        + "This release, tag v2026.12.19:\n"
+        + f"This release, tag {TAG}:\n"
         + expected_table()
         + "\n"
         + text[end:]
