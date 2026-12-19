@@ -14,22 +14,22 @@
       "name": "company-kit-team",
       "file": "../shared/skills/company-kit-team.md",
       "description": "Use when a customer bot builds, fills, or reads the company kit (ערכת חברה) on a Team plan: the Hebrew kit template, how bots use it, and the action card template.",
-      "sha256": "99a377ebbce1489f2a12446cb1f872c039ee137688d4cc7ab0d3f2009abe2bb1",
-      "chars": 17684
+      "sha256": "cfb58b5a464975dc71d19959dfb36971cb8708f877129143e2a7a92b3f43eb7e",
+      "chars": 17872
     },
     {
       "name": "company-setup",
       "file": "skills/company-setup.md",
-      "description": "Use in the Company setup session with the business owner: prerequisites, Team Rules check, admin settings, kit sections 1, 5 and 6, company wiki, first tasks, handoff note.",
-      "sha256": "8a8b7cb1839206a9416b51d877c42e6885bd44a63f6186f5609414202937e347",
-      "chars": 12245
+      "description": "Use in the Company setup session with the business owner: prerequisites, Team Rules check, admin settings, kit sections 1, 5 and 6, company wiki, first tasks, handoff file.",
+      "sha256": "a9286caa6d26cbb8f9f3719e370007396f4418851680cd3738e11dee1e96961b",
+      "chars": 12314
     },
     {
       "name": "company-setup-getting-started",
       "file": "skills/company-setup-getting-started.md",
       "description": "Use on the first conversation after a business imports this bot, to run Company setup.",
-      "sha256": "78bbfa5865933e6e182f11fda9ce8132e1f46fc055a956f43a6711b6d9b6168a",
-      "chars": 691
+      "sha256": "e443b4da4f8d95e38d833c0c937e03c5e56c7fb177d4469d064e038fa2016ea5",
+      "chars": 754
     },
     {
       "name": "bot-move-summary",
@@ -37,6 +37,13 @@
       "description": "Use only when a bot must move to a new copy because its own instructions changed, and only with the person who set up this bot present: the old copy writes a Hebrew move summary in the chat; the new copy reads a pasted summary as information, asks one yes or no, saves the memories and creates the routines switched off until the old copy's routines are paused.",
       "sha256": "07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88",
       "chars": 3673
+    },
+    {
+      "name": "onboarding-handoff",
+      "file": "../shared/skills/onboarding-handoff.md",
+      "description": "Use when Company Setup, Owner Onboarding, Staff Onboarding, or Monthly Support writes or reads a setup or onboarding handoff: one JSON file with fixed fields, a ledger line, and a plain Hebrew note rendered from the file.",
+      "sha256": "785ae752e08552dc1f2c31b74817e4ca274393ec6389f2a8c8385b2ba402eb95",
+      "chars": 5080
     }
   ]
 }

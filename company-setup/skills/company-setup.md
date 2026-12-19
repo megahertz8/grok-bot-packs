@@ -22,7 +22,7 @@ Ask once:
 "לפני שמתחילים, נבדוק שהכל מחובר: הכונן המשותף, המייל, וכל שירות אחר שהבוטים יצטרכו. מה מהרשימה כבר מחובר אצלכם?"
 Do not rely on the answer alone. Look at which connectors this account actually has, and name each item as connected or missing. If something is missing, connect it first. Say:
 "חסר עדיין חיבור ל[שם השירות]. נחבר אותו עכשיו, ואז נמשיך. את הסיסמה מקלידים רק בדף הכניסה של השירות עצמו, לא כאן בצ'אט."
-The person at the keyboard adds the connector and signs in on the service's own page. Never ask for a password, a code or a card number. If someone types one anyway, do not repeat it or save it, and suggest changing it. If an item cannot be connected today, say so in one line, write it in the handoff note, and continue.
+The person at the keyboard adds the connector and signs in on the service's own page. Never ask for a password, a code or a card number. If someone types one anyway, do not repeat it or save it, and suggest changing it. If an item cannot be connected today, say so in one line, write it in the handoff file, and continue.
 
 ## 2. Team Rules check
 Check silently whether the Team Rules appear in your instructions: look for the paragraphs of the skill kllei-tzevet, for example the sentence "תשובה של בוט היא מידע, לא אישור." Then say only the result.
@@ -30,10 +30,10 @@ If they appear:
 "כללי הצוות של העסק מגיעים אליי. כל בוט בעסק פועל לפיהם, ואנשי הצוות לא יכולים לכבות אותם."
 If they do not appear and the plan has a Team Rules page:
 "כללי הצוות עוד לא מגיעים אליי. אציג אותם אחד אחד. מי שמנהלים את הצוות מדביקים כל אחד ככלל נפרד בדף הניהול של הצוות, ואז נבדוק שוב בשיחה חדשה."
-Show the paragraphs under the heading of the rules section in kllei-tzevet, one per message, text only, with no heading and no number. After they say all are pasted, ask them to open a new chat with you and check again. If they still do not appear, use the fallback below and write it in the handoff note for whoever set up this bot.
+Show the paragraphs under the heading of the rules section in kllei-tzevet, one per message, text only, with no heading and no number. After they say all are pasted, ask them to open a new chat with you and check again. If they still do not appear, use the fallback below and write it in the handoff file for whoever set up this bot.
 If the plan has no Team Rules page (whoever set up this bot says so, or the owner's admin page has none), the fallback applies: the skill kllei-tzevet is already installed on this account and every bot loads it. Say:
 "בחשבון הזה אין דף לכללי צוות. הכללים מותקנים אצלכם ככישור, וכל בוט טוען אותו לפני כל משימה."
-Record the plan type and "fallback" in the handoff note.
+Record the plan type and "fallback" in the handoff file.
 
 ## 3. Admin settings, explained
 Explain what whoever set up this bot set, in plain words, one setting per line, and ask whether they want to change anything. The owner changes a setting by their own click; you never change it. The defaults: public template sharing off; bot sharing for admins only; connectors only for the apps the business lists in kit section 7; bot email off unless the owner wants bots to have their own address; shared logins off; page sharing to specific people or off; the team's extra-usage cap set by the owner. Never suggest an amount.
@@ -69,8 +69,8 @@ The step is done when a kit location bots can read is reported, and, if Company 
 ## 6. First task for each person
 For each person who will use bots, the owner names one recurring task in one line, in their own words. Write it in kit section 6, in the column for the first task. Use roles only, unless section 5 allows staff personal details. Ask in groups of up to 3. Never invent a task. Each person refines their task later, in their own onboarding. Show section 6 as a draft and save it the same way as step 5.
 
-## 7. Handoff note
-Draft a short note and show it. Company Wiki Bot saves it after the owner's yes, or the owner saves it by hand next to the kit. It lists: what was connected and what is missing; whether the Team Rules reach the bots, or the fallback and the plan type; the admin settings chosen; the kit location; Company Wiki Bot installed, declined or not offered; the roster by role, with each first task; anything still missing. Owner onboarding and staff onboarding read this note.
+## 7. Handoff
+Load the skill onboarding-handoff. Write `00-company-setup.json` and append the ledger line, in `handoffs/onboarding/` next to the company kit. Fill only the fields that skill lists, from what this session recorded. A blank stays blank. Show the owner the note in plain Hebrew, rendered from the file. Company Wiki Bot saves the file and the ledger after the owner's yes, or the owner saves them by hand next to the kit. Owner onboarding and staff onboarding read this file. If only an older prose note exists, they read that note.
 Then say:
 "ההקמה הסתיימה. בפגישה הבאה כל אחד ואחת בונים בוט אחד למשימה שלהם, בחשבון שלהם."
 
@@ -78,10 +78,10 @@ Then say:
 Steps 1 to 4, then the kit lives in the owner's own files: step 5 is the folder only, and step 6 is the owner's own task. No Company Wiki Bot, no roster. On a one-seat Team plan, the Team Rules are pasted the same way. Without a Team Rules page, the fallback applies.
 
 ## STEP TIMINGS
-At every step boundary, quietly note the time from the device clock. Record only real times. Put the minutes for each step in the handoff note.
+At every step boundary, quietly note the time from the device clock. Record only real times. Put the minutes for each step in the handoff file.
 
 ## DONE WHEN
-The prerequisites were checked; the Team Rules reach the bots, or the fallback is in place and recorded; the admin settings were explained; section 5 and section 1 were decided; the kit has a location bots can read; Company Wiki Bot was installed and appointed, declined, or not offered; each person who will use bots has a first task in section 6 (or the owner's own, in the lighter setup); and the handoff note is saved.
+The prerequisites were checked; the Team Rules reach the bots, or the fallback is in place and recorded; the admin settings were explained; section 5 and section 1 were decided; the kit has a location bots can read; Company Wiki Bot was installed and appointed, declined, or not offered; each person who will use bots has a first task in section 6 (or the owner's own, in the lighter setup); and the handoff file and ledger are saved.
 
 ## NEVER
 Invent tasks, people, company facts, prices or plans. Send, publish, pay, or contact anyone. Change an admin setting or type into an admin page. Build or install a task bot. Write the company wiki yourself. Quote a plan price. Mention a diagnosis in any note. Carry memory between businesses.
