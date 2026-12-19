@@ -47,9 +47,11 @@ def main() -> int:
             repo_rel = path.relative_to(ROOT).as_posix()
             if f"`{repo_rel}`" not in readme or item["sha256"] not in readme:
                 fail(errors, f"README missing fingerprint for {repo_rel}")
-            if item["name"] != "bundle-update-check":
+            if item["name"] not in {"bundle-update-check", "kllei-tzevet"}:
                 if item["sha256"] not in check:
                     fail(errors, f"update check missing pin for {item['name']}")
+            if item["name"] == "kllei-tzevet" and item["sha256"] in check:
+                fail(errors, "update check must not pin kllei-tzevet as an install candidate")
             row = f"| {item['name']} | 1.24 | 1.24 | {item['sha256']} | {item['chars']} |"
             if item["name"] == "wiki-untrusted-inbound":
                 row = f"| wiki-untrusted-inbound | 1.20 | 1.24 | {item['sha256']} | {item['chars']} |"
@@ -68,6 +70,12 @@ def main() -> int:
             fail(errors, f"bootstrap {pack} is not pinned to v2026.12.19")
         if "manifest.json" not in bootstrap or "never read them from manifest.json" not in bootstrap:
             fail(errors, f"bootstrap {pack} does not forbid reading manifest.json")
+        if "before any write" not in bootstrap or "One yes covers this whole run" not in bootstrap:
+            fail(errors, f"bootstrap {pack} does not ask once before any write")
+        if "Roll back every skill this run already changed" not in bootstrap:
+            fail(errors, f"bootstrap {pack} does not roll back every skill changed in the run")
+        if "for every skill this run created, remove that new skill" not in bootstrap:
+            fail(errors, f"bootstrap {pack} does not undo skills created in the run")
 
     # First Sitting pins in the README must still match the files.
     for rel, sha, chars in [
@@ -92,6 +100,16 @@ def main() -> int:
 
     if "EXPECTED_TABLE" in check:
         fail(errors, "update check still has the placeholder table")
+    if "kllei-tzevet |" in check or "| kllei-tzevet |" in check:
+        fail(errors, "update check table still lists kllei-tzevet")
+    for needle in [
+        "do not download it for install",
+        "Every end state records the offered tag",
+        "exactly one weekly update check and one state record",
+        "handoffs/update-check/state.md",
+    ]:
+        if needle not in check:
+            fail(errors, f"update check missing required rule: {needle}")
 
     if errors:
         print("FAIL")

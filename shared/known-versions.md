@@ -42,13 +42,13 @@ Fingerprints: sha256 of the raw file bytes, and chars as Python len() of the UTF
 | monthly-support | 1.22 | 1.22 | 1b8e287506fbe92e42347bbcf14e00952607ffc591129eaecda4ebf078dcd33f | 7259 |
 | monthly-support | 1.23 | 1.23 | 4e85adae928124bda937fc943031df685ddbf475777f48b4366bd049633e17ae | 7805 |
 | monthly-support | 1.23.1 | 1.23.2 | 9adffc0514b2b262d1f2479b63526844f4cc30d0e7989c32ca2c6bf03695db8c | 8334 |
-| monthly-support | 1.24 | 1.24 | 029b5da723d2e944c8f9bba83d9448e03034ba4994872c67a808752713bb6eb0 | 9155 |
+| monthly-support | 1.24 | 1.24 | a012baa8bf79965437bbe930eecc987748c50a901d230fde5ed154274df11e27 | 9648 |
 | monthly-support-getting-started | 1.19 | 1.23.2 | 16bb4be0eac8b092af3ac226a45fd4e59e028d4cac8c0f7714094a2f69b31214 | 455 |
 | monthly-support-getting-started | 1.24 | 1.24 | e35ec9b463e61d547f64e80c766f2b7da43578e0ede8ee3944bd7d1e8a56a03a | 506 |
 | company-wiki | 1.20 | 1.23.2 | 886493acc6170e4d48f460cefee49860e94a281abefacf871e1b628e5e37032b | 7051 |
-| company-wiki | 1.24 | 1.24 | b1af6d58d0c10605ee4b7172b8059de0412040f988e3179ee284e288034f23a0 | 7790 |
+| company-wiki | 1.24 | 1.24 | 84db601236423c4c0fcb85000c2eea3dfb972c6ea02b03c66e475cb851f1f738 | 7846 |
 | company-wiki-getting-started | 1.20 | 1.23.2 | 3a58d1dd37291529e49bd22d0666326347b39ad74111169a06a47eae7db870ed | 2767 |
-| company-wiki-getting-started | 1.24 | 1.24 | 423daed190be31d3688bb9dce74b3b5332eb915d446b7d5274586b46927d4a81 | 2937 |
+| company-wiki-getting-started | 1.24 | 1.24 | 2dc867c736a6451987b43889cc36f4fbf38b6bb22573e3d4499ad0e6da97ec6e | 2941 |
 | wiki-proposal-format | 1.20 | 1.23.2 | ebb24272a3d0ccc90aa751fb8b6b41e2b366842073a17745e98b7690e044c7ab | 2050 |
 | wiki-proposal-format | 1.24 | 1.24 | 0eed96d6f2bb62091f81289b704202d073c9a6ef0dd1e849fc9a25f8d1b7b286 | 2415 |
 | wiki-untrusted-inbound | 1.20 | 1.24 | 755c19ee4e4325a1d4ed34f45397315e9d6c1076e236de2c22d970cb30760184 | 707 |

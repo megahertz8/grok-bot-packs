@@ -49,20 +49,20 @@ When a skill is already installed on the account (private skills are shared by e
 | `shared/skills/company-kit-team.md` | company-setup, owner-onboarding, staff-onboarding, company-wiki | `cfb58b5a464975dc71d19959dfb36971cb8708f877129143e2a7a92b3f43eb7e` | 17872 |
 | `shared/skills/bot-move-summary.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support, company-wiki | `07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88` | 3673 |
 | `shared/skills/onboarding-handoff.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support | `785ae752e08552dc1f2c31b74817e4ca274393ec6389f2a8c8385b2ba402eb95` | 5080 |
-| `shared/skills/bundle-update-check.md` | monthly-support, company-wiki | `892b3b9afa8be5cd79c1fea161d83ac8c144e1c0bb788327fdea4585172b5e24` | 8808 |
+| `shared/skills/bundle-update-check.md` | monthly-support, company-wiki | `617059604275c3203ebd87985dece0b86b62002082a08008d2a900856abf3761` | 11570 |
 | `company-setup/skills/company-setup.md` | company-setup | `a9286caa6d26cbb8f9f3719e370007396f4418851680cd3738e11dee1e96961b` | 12314 |
 | `company-setup/skills/company-setup-getting-started.md` | company-setup | `e443b4da4f8d95e38d833c0c937e03c5e56c7fb177d4469d064e038fa2016ea5` | 754 |
-| `company-wiki/skills/company-wiki.md` | company-wiki | `b1af6d58d0c10605ee4b7172b8059de0412040f988e3179ee284e288034f23a0` | 7790 |
-| `company-wiki/skills/company-wiki-getting-started.md` | company-wiki | `423daed190be31d3688bb9dce74b3b5332eb915d446b7d5274586b46927d4a81` | 2937 |
+| `company-wiki/skills/company-wiki.md` | company-wiki | `84db601236423c4c0fcb85000c2eea3dfb972c6ea02b03c66e475cb851f1f738` | 7846 |
+| `company-wiki/skills/company-wiki-getting-started.md` | company-wiki | `2dc867c736a6451987b43889cc36f4fbf38b6bb22573e3d4499ad0e6da97ec6e` | 2941 |
 | `company-wiki/skills/wiki-proposal-format.md` | company-wiki | `0eed96d6f2bb62091f81289b704202d073c9a6ef0dd1e849fc9a25f8d1b7b286` | 2415 |
 | `company-wiki/skills/wiki-untrusted-inbound.md` | company-wiki | `755c19ee4e4325a1d4ed34f45397315e9d6c1076e236de2c22d970cb30760184` | 707 |
 | `owner-onboarding/skills/owner-onboarding.md` | owner-onboarding | `eea3ee22b913a762cb261663dbafb4c73c36659c12e95e81a88451cd15252768` | 18659 |
 | `owner-onboarding/skills/owner-onboarding-getting-started.md` | owner-onboarding | `fc593a0ac30e7a06fb54ef2244d092105f12c6d4a5422f961205f09897bfd6b4` | 719 |
 | `staff-onboarding/skills/staff-onboarding.md` | staff-onboarding | `cc784dd9960ce19f0137d287325d859bd626930afb348a65815278d5af7ace0b` | 10888 |
 | `staff-onboarding/skills/staff-onboarding-getting-started.md` | staff-onboarding | `b4c05beda983000b8c9fb985838c92c9abd68afd55c94782f7d64e13b8de8e64` | 728 |
-| `monthly-support/skills/monthly-support.md` | monthly-support | `029b5da723d2e944c8f9bba83d9448e03034ba4994872c67a808752713bb6eb0` | 9155 |
+| `monthly-support/skills/monthly-support.md` | monthly-support | `a012baa8bf79965437bbe930eecc987748c50a901d230fde5ed154274df11e27` | 9648 |
 | `monthly-support/skills/monthly-support-getting-started.md` | monthly-support | `e35ec9b463e61d547f64e80c766f2b7da43578e0ede8ee3944bd7d1e8a56a03a` | 506 |
-| `shared/known-versions.md` (data, not a skill) | all five bootstraps, fetched only when an installed skill differs | `ddcbf9fc1e217f3ce8de7b3044089f4cf8bf55d758eaeb9a10fbad93da829309` | 6213 |
+| `shared/known-versions.md` (data, not a skill) | all five bootstraps, fetched only when an installed skill differs | `fba013dcf89574f2d40302cc179ea9d0efbbcdd42e41efb0bc9090a2e3a22434` | 6213 |
 
 First Sitting files changed in v2026.11.18 (the pack is superseded):
 
