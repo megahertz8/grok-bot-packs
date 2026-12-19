@@ -21,8 +21,8 @@ The bootstrap is what the card runs on first chat. It is not downloaded from the
 - Bootstrap at the new tag: `staff-onboarding/skills/staff-onboarding-bootstrap.md`
 - Check: every download URL in that bootstrap uses tag v2026.12.20.
 - Check: the sha256 and character counts in the bootstrap match the files at that tag.
-- Check: the installed skill `staff-onboarding` never installs or copies a wiki. It finds the owner's Company Wiki bot with SearchTeamBots, gives the staff member its link, waits until they confirm they added it, then connects.
-- Check: it messages the shared wiki bot only after that bot is added. If none is found, it asks the person and stops that step.
+- Check: the installed skill `staff-onboarding` never installs or copies a wiki. It finds the owner's Company Wiki bot with SearchTeamBots, gives the staff member its link, waits until they say they added it, then calls SearchTeamBots again and connects only if the bot now shows as added.
+- Check: it never messages the shared wiki bot on the person's word alone. If the bot does not show as added, it says so, gives the link again, and waits. If none is found, it asks the person and stops that step.
 - Check: the Monthly Support step uses the placeholder `[MONTHLY_SUPPORT_CARD_URL_TODO]` and does not invent a URL.
 
 ## Company Setup

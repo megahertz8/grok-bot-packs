@@ -21,8 +21,8 @@
       "name": "company-setup",
       "file": "skills/company-setup.md",
       "description": "Use in the Company setup session with the business owner: prerequisites, Team Rules check, admin settings, kit sections 1, 5 and 6, company wiki, first tasks, handoff file.",
-      "sha256": "4303db9f3bf4b0c4c1104f59e97dbfab91aafa31e447b58151e0a189d6bde234",
-      "chars": 13194
+      "sha256": "6a539c3054918b327eb1cba8867290a263bad6747ba141f4c84224d86a869cc1",
+      "chars": 13515
     },
     {
       "name": "company-setup-getting-started",

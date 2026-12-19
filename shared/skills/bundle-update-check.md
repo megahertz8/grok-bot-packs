@@ -55,11 +55,11 @@ This release, tag v2026.12.20:
 - shared/skills/company-kit-team.md | company-kit-team | cfb58b5a464975dc71d19959dfb36971cb8708f877129143e2a7a92b3f43eb7e | 17872
 - shared/skills/bot-move-summary.md | bot-move-summary | 07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88 | 3673
 - shared/skills/onboarding-handoff.md | onboarding-handoff | 785ae752e08552dc1f2c31b74817e4ca274393ec6389f2a8c8385b2ba402eb95 | 5080
-- company-setup/skills/company-setup.md | company-setup | 4303db9f3bf4b0c4c1104f59e97dbfab91aafa31e447b58151e0a189d6bde234 | 13194
+- company-setup/skills/company-setup.md | company-setup | 6a539c3054918b327eb1cba8867290a263bad6747ba141f4c84224d86a869cc1 | 13515
 - company-setup/skills/company-setup-getting-started.md | company-setup-getting-started | e443b4da4f8d95e38d833c0c937e03c5e56c7fb177d4469d064e038fa2016ea5 | 754
-- owner-onboarding/skills/owner-onboarding.md | owner-onboarding | b5f411bd1538a8a456267a96107ed10e0eda4563a116967842a90cc30dff2884 | 20171
+- owner-onboarding/skills/owner-onboarding.md | owner-onboarding | 4a7d7d233efca5a80911caebba1ce0283decc62bb345f0e809a2d86ff63fa44c | 21701
 - owner-onboarding/skills/owner-onboarding-getting-started.md | owner-onboarding-getting-started | fc593a0ac30e7a06fb54ef2244d092105f12c6d4a5422f961205f09897bfd6b4 | 719
-- staff-onboarding/skills/staff-onboarding.md | staff-onboarding | 030335a13f1991474afae7e5aad60b83bb825a3bb0f6098085e3f8c4bd99ed6d | 11734
+- staff-onboarding/skills/staff-onboarding.md | staff-onboarding | 6dc22c7232f271813db80e7be62a606cf75e4a6ff48ab3f2131228400556dbc0 | 13319
 - staff-onboarding/skills/staff-onboarding-getting-started.md | staff-onboarding-getting-started | b4c05beda983000b8c9fb985838c92c9abd68afd55c94782f7d64e13b8de8e64 | 728
 - monthly-support/skills/monthly-support.md | monthly-support | a012baa8bf79965437bbe930eecc987748c50a901d230fde5ed154274df11e27 | 9648
 - monthly-support/skills/monthly-support-getting-started.md | monthly-support-getting-started | e35ec9b463e61d547f64e80c766f2b7da43578e0ede8ee3944bd7d1e8a56a03a | 506
@@ -67,8 +67,8 @@ This release, tag v2026.12.20:
 - company-wiki/skills/company-wiki-getting-started.md | company-wiki-getting-started | 2dc867c736a6451987b43889cc36f4fbf38b6bb22573e3d4499ad0e6da97ec6e | 2941
 - company-wiki/skills/wiki-proposal-format.md | wiki-proposal-format | 0eed96d6f2bb62091f81289b704202d073c9a6ef0dd1e849fc9a25f8d1b7b286 | 2415
 - company-wiki/skills/wiki-untrusted-inbound.md | wiki-untrusted-inbound | 755c19ee4e4325a1d4ed34f45397315e9d6c1076e236de2c22d970cb30760184 | 707
-- shared/known-versions.md | known-versions | cb374e3536245ef8acc329ac5e97e516d506fa324020d79fe4262105a1dc4f33 | 6565
-- shared/release-notes-he.md | release-notes-he | cadce9b33ce42499751c98ab6aee4fa69b801e5829a55e290e1cce0c3767c53c | 291
+- shared/known-versions.md | known-versions | 902032bd0af5206342c48ff13e948513dde851b2ca30fbd73871aec347ef6027 | 6565
+- shared/release-notes-he.md | release-notes-he | 7af95b7e5ecff4c18ad162e088be6c17556aa582bd295b14b769f1cdde61e032 | 499
 
 ## INSTALL AFTER YES
 Download only from the pinned tag of the newer release:

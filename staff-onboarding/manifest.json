@@ -21,8 +21,8 @@
       "name": "staff-onboarding",
       "file": "skills/staff-onboarding.md",
       "description": "Use in a staff member's onboarding session: refine the named task, build one draft-only bot, one real draft, handoff, install monthly support.",
-      "sha256": "030335a13f1991474afae7e5aad60b83bb825a3bb0f6098085e3f8c4bd99ed6d",
-      "chars": 11734
+      "sha256": "6dc22c7232f271813db80e7be62a606cf75e4a6ff48ab3f2131228400556dbc0",
+      "chars": 13319
     },
     {
       "name": "staff-onboarding-getting-started",
