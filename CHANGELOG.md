@@ -1,8 +1,24 @@
 # Changelog
 
-Release notes for reviewers. The tag is cut only after review. This file is not installed as a skill.
+Release notes for reviewers. This file is not installed as a skill.
 
-## 1.24 (tag v2026.12.19, not cut yet)
+## 1.25 (tag v2026.12.20)
+
+- If a Company Wiki Bot already exists as a shared team bot, Company Setup and Owner Onboarding do not import the card. They connect to that shared bot with SearchTeamBots. The card import stays for a fresh company with no wiki yet. Owner Onboarding still shows the owner how to share the wiki with staff.
+- Staff Onboarding never installs, imports, or copies its own wiki. It finds the owner's Company Wiki Bot with SearchTeamBots, gives the staff member the link, waits until that bot shows as added, then connects. It messages that bot only after it is added. Otherwise it asks the person.
+- Monthly Support keeps meeting notes and commitments between calls with the same person. They live in the person's Notion, or in a local folder the person names, never in this repo. Creating a page, database, or folder waits for a yes. At the end of a call the note and the new commitments are shown, and saved only after a yes. The next call reads the last notes and the open commitments first. A weekly routine, created only after a yes, drafts a reminder for the person to read. Nothing is sent.
+- Owner Onboarding and Staff Onboarding use the placeholder `[MONTHLY_SUPPORT_CARD_FROM_THIS_RELEASE]` for the Monthly Support card. The link must be the card published from this release. This repo has no share id for that card.
+- The instructor imports Company Setup first. Owner Onboarding and Staff Onboarding do not install it.
+- Existing installs keep working: older bootstraps still pin older tags. First Sitting is unchanged. The trust-rules skill is unchanged.
+
+### הערות לשיחת התמיכה
+
+- אם כבר יש בוט ויקי חברה משותף לצוות, מתחברים אליו ולא מייבאים עותק נוסף.
+- אנשי צוות לא מתקינים עותק משלהם של בוט ויקי החברה. פותחים את הקישור של הבוט המשותף, ומחכים עד שהוא נוסף.
+- בין שיחות התמיכה נשמרים פתקים והתחייבויות, רק אחרי כן, אצלכם. תזכורת שבועית מנוסחת לקריאה, ולא נשלחת.
+- קישור כרטיס הליווי החודשי הוא הכרטיס שפורסם מהגרסה הזו.
+
+## 1.24 (tag v2026.12.19)
 
 - Company Setup, Owner Onboarding, and Staff Onboarding write the handoff as `handoffs/onboarding/*.json` plus `ledger.md`, next to the company kit. The person still sees a plain Hebrew note rendered from the file. Monthly Support reads that file. An older prose note is still read if the JSON file is missing.
 - Staff wiki proposals are one file each, `הצעה-YYYY-MM-DD-nn.md`, with the existing proposal fields, plus one `ledger.md` line per event.

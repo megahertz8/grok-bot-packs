@@ -1,6 +1,6 @@
 {
   "name": "Monthly Support Bot",
-  "description": "Per-person monthly support: weekly feedback email drafts, a weekly update check, stuck-question email to whoever set up this bot, a health check before each support call, and a guided re-import.",
+  "description": "Per-person monthly support: weekly feedback email drafts, a weekly update check, stuck-question email to whoever set up this bot, a health check before each support call, meeting notes and commitment reminders, and a guided re-import.",
   "gettingStarted": "monthly-support-getting-started",
   "files": [
     {
@@ -13,16 +13,16 @@
     {
       "name": "monthly-support",
       "file": "skills/monthly-support.md",
-      "description": "Use for this person's monthly support: state file, handoff file, weekly feedback draft, weekly update check, stuck-question email draft, health check, support-call re-import, three-month question.",
-      "sha256": "a012baa8bf79965437bbe930eecc987748c50a901d230fde5ed154274df11e27",
-      "chars": 9648
+      "description": "Use for this person's monthly support: state file, handoff file, weekly feedback draft, weekly update check, stuck-question email draft, health check, meeting notes and commitments, support-call re-import, three-month question.",
+      "sha256": "644c569f86e2de927a55b3dcb40c3f29ffa1072a9a0fc7ec19617ac27375f8cd",
+      "chars": 13256
     },
     {
       "name": "monthly-support-getting-started",
       "file": "skills/monthly-support-getting-started.md",
       "description": "Use on the first conversation after this bot is installed, to set up monthly support.",
-      "sha256": "e35ec9b463e61d547f64e80c766f2b7da43578e0ede8ee3944bd7d1e8a56a03a",
-      "chars": 506
+      "sha256": "c3e4619cfed077049c7b68607dc33964ea68582d1d2d85140a1fbcda0851877b",
+      "chars": 600
     },
     {
       "name": "bot-move-summary",
@@ -42,8 +42,8 @@
       "name": "bundle-update-check",
       "file": "../shared/skills/bundle-update-check.md",
       "description": "Use for the weekly update check: compare release tags with the installed bundle, stay quiet when nothing is newer or the fetch fails, and install only after the account holder's yes.",
-      "sha256": "617059604275c3203ebd87985dece0b86b62002082a08008d2a900856abf3761",
-      "chars": 11570
+      "sha256": "0e469a727fd8a637c2a12126b3e0711251f8c44dda0041621201bf6a569e7b2b",
+      "chars": 11571
     }
   ]
 }

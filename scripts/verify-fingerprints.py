@@ -66,8 +66,8 @@ def main() -> int:
         known_sha, known_chars = fingerprint(ROOT / "shared/known-versions.md")
         if known_sha not in bootstrap or str(known_chars) not in bootstrap:
             fail(errors, f"bootstrap {pack} known-versions pin mismatch")
-        if "v2026.12.19" not in bootstrap:
-            fail(errors, f"bootstrap {pack} is not pinned to v2026.12.19")
+        if "v2026.12.20" not in bootstrap:
+            fail(errors, f"bootstrap {pack} is not pinned to v2026.12.20")
         if "manifest.json" not in bootstrap or "never read them from manifest.json" not in bootstrap:
             fail(errors, f"bootstrap {pack} does not forbid reading manifest.json")
         if "before any write" not in bootstrap or "One yes covers this whole run" not in bootstrap:
