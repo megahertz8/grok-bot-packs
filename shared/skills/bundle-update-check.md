@@ -55,7 +55,7 @@ This release, tag v2026.12.20:
 - shared/skills/company-kit-team.md | company-kit-team | cfb58b5a464975dc71d19959dfb36971cb8708f877129143e2a7a92b3f43eb7e | 17872
 - shared/skills/bot-move-summary.md | bot-move-summary | 07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88 | 3673
 - shared/skills/onboarding-handoff.md | onboarding-handoff | 785ae752e08552dc1f2c31b74817e4ca274393ec6389f2a8c8385b2ba402eb95 | 5080
-- company-setup/skills/company-setup.md | company-setup | 6a539c3054918b327eb1cba8867290a263bad6747ba141f4c84224d86a869cc1 | 13515
+- company-setup/skills/company-setup.md | company-setup | bf0eed52c5a195bcf86bbc3391cd0f6a5647e27f8469c3ea9f1648b23bee10bf | 13799
 - company-setup/skills/company-setup-getting-started.md | company-setup-getting-started | e443b4da4f8d95e38d833c0c937e03c5e56c7fb177d4469d064e038fa2016ea5 | 754
 - owner-onboarding/skills/owner-onboarding.md | owner-onboarding | 4a7d7d233efca5a80911caebba1ce0283decc62bb345f0e809a2d86ff63fa44c | 21701
 - owner-onboarding/skills/owner-onboarding-getting-started.md | owner-onboarding-getting-started | fc593a0ac30e7a06fb54ef2244d092105f12c6d4a5422f961205f09897bfd6b4 | 719
@@ -67,7 +67,7 @@ This release, tag v2026.12.20:
 - company-wiki/skills/company-wiki-getting-started.md | company-wiki-getting-started | 2dc867c736a6451987b43889cc36f4fbf38b6bb22573e3d4499ad0e6da97ec6e | 2941
 - company-wiki/skills/wiki-proposal-format.md | wiki-proposal-format | 0eed96d6f2bb62091f81289b704202d073c9a6ef0dd1e849fc9a25f8d1b7b286 | 2415
 - company-wiki/skills/wiki-untrusted-inbound.md | wiki-untrusted-inbound | 755c19ee4e4325a1d4ed34f45397315e9d6c1076e236de2c22d970cb30760184 | 707
-- shared/known-versions.md | known-versions | 902032bd0af5206342c48ff13e948513dde851b2ca30fbd73871aec347ef6027 | 6565
+- shared/known-versions.md | known-versions | 1131dc5783fb394956ae52a0d06a48292e8119586d7466568f133018b15bac08 | 6678
 - shared/release-notes-he.md | release-notes-he | 7af95b7e5ecff4c18ad162e088be6c17556aa582bd295b14b769f1cdde61e032 | 499
 
 ## INSTALL AFTER YES

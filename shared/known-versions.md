@@ -20,7 +20,7 @@ Fingerprints: sha256 of the raw file bytes, and chars as Python len() of the UTF
 | company-setup | 1.23 | 1.23 | 9061123175e0b237f2bb6d9a10756e2a72e72410c94d291769756e5747639b8f | 11967 |
 | company-setup | 1.23.1 | 1.23.2 | 8a8b7cb1839206a9416b51d877c42e6885bd44a63f6186f5609414202937e347 | 12245 |
 | company-setup | 1.24 | 1.24 | a9286caa6d26cbb8f9f3719e370007396f4418851680cd3738e11dee1e96961b | 12314 |
-| company-setup | 1.25 | 1.25 | 6a539c3054918b327eb1cba8867290a263bad6747ba141f4c84224d86a869cc1 | 13515 |
+| company-setup | 1.25 | 1.25 | bf0eed52c5a195bcf86bbc3391cd0f6a5647e27f8469c3ea9f1648b23bee10bf | 13799 |
 | company-setup-getting-started | 1.19 | 1.23 | 769770c4eb974adeab1d5f9ab2afef5a99e73ae527e426b6015505b0568e1773 | 653 |
 | company-setup-getting-started | 1.23.1 | 1.23.2 | 78bbfa5865933e6e182f11fda9ce8132e1f46fc055a956f43a6711b6d9b6168a | 691 |
 | company-setup-getting-started | 1.24 | 1.25 | e443b4da4f8d95e38d833c0c937e03c5e56c7fb177d4469d064e038fa2016ea5 | 754 |
@@ -55,3 +55,4 @@ Fingerprints: sha256 of the raw file bytes, and chars as Python len() of the UTF
 | wiki-proposal-format | 1.20 | 1.23.2 | ebb24272a3d0ccc90aa751fb8b6b41e2b366842073a17745e98b7690e044c7ab | 2050 |
 | wiki-proposal-format | 1.24 | 1.25 | 0eed96d6f2bb62091f81289b704202d073c9a6ef0dd1e849fc9a25f8d1b7b286 | 2415 |
 | wiki-untrusted-inbound | 1.20 | 1.25 | 755c19ee4e4325a1d4ed34f45397315e9d6c1076e236de2c22d970cb30760184 | 707 |
+| bundle-update-check | 1.24 | 1.24 | 617059604275c3203ebd87985dece0b86b62002082a08008d2a900856abf3761 | 11570 |
