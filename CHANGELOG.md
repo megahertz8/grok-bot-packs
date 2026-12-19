@@ -1,8 +1,27 @@
 # Changelog
 
-Release notes for reviewers. The tag is cut only after review. This file is not installed as a skill.
+Release notes for reviewers. The current release is the latest tag. This file is not installed as a skill.
 
-## 1.24 (tag v2026.12.19, not cut yet)
+## 1.25 (tag v2026.12.20)
+
+- Company Setup and Owner Onboarding look for an existing Company Wiki shared team bot with SearchTeamBots before any import. If that bot exists, they connect to it and do not import a new one. They import from the Company Wiki card only when none exists, and only after the owner's yes.
+- Staff Onboarding never installs or copies its own wiki. It finds the owner's Company Wiki bot with SearchTeamBots, gives the staff member its link, waits until they say they added it, then calls SearchTeamBots again and connects only if the bot now shows as added. If it does not show, it says so, gives the link again, and waits. If none is found, it asks the person and stops that step. It never messages the shared wiki bot on the person's word alone.
+- A bot cannot add a shared team bot itself. It can find one with SearchTeamBots, recommend it with a link, and message it only after SearchTeamBots shows that the person has added it.
+- Owner Onboarding and Staff Onboarding no longer point at a Monthly Support card URL. No URL is known. They use a placeholder and the link whoever set up the bot pastes in the session.
+- Owner Onboarding and Staff Onboarding offer dr eggbot once, from the official public marketplace card `_jOdbfkB16zxu7MRcmReE`, using `grokbot://app/v1/bot-template?id=_jOdbfkB16zxu7MRcmReE`. The person imports it themselves after a yes. The onboarding bot never imports or creates it, does not nag, and messages dr eggbot only after SearchTeamBots shows it as added. Owner Onboarding offers it at the end of setup. Staff Onboarding offers it after the first job works.
+- The instructor imports Company Setup first, after the room-setup checklist. Onboarding bots do not install Company Setup.
+- `docs/restage-cards.md` lists, for each of the five public template cards, which bootstrap at the new tag goes in the card and what to check. The owner publishes the cards.
+- Trust-rules files are unchanged. First Sitting is unchanged.
+- Existing installs keep working: older bootstraps still pin older tags. Import and bootstrap flows use the tagged raw URLs.
+
+### הערות לשיחת התמיכה
+
+- אם כבר יש בוט ויקי משותף לצוות, מתחברים אליו ולא מוסיפים עותק חדש.
+- אנשי הצוות מקבלים קישור לבוט הוויקי של העסק, מוסיפים אותו בעצמם, והבוט בודק שוב שהוא נוסף לפני שהוא מדבר איתו. אם הוא עדיין לא מופיע, הבוט אומר זאת, נותן את הקישור שוב, ומחכה.
+- כשצריך בוט חדש, אפשר לקבל קישור לדוקטור אגבוט. מוסיפים אותו בעצמכם. הבוט לא מוסיף אותו לבד, ולא מדבר איתו לפני שהוא נוסף.
+- שינוי בהוראות של בוט עצמו, בוט חדש, או שינוי בכללי הצוות נשארים לשיחת התמיכה.
+
+## 1.24 (tag v2026.12.19)
 
 - Company Setup, Owner Onboarding, and Staff Onboarding write the handoff as `handoffs/onboarding/*.json` plus `ledger.md`, next to the company kit. The person still sees a plain Hebrew note rendered from the file. Monthly Support reads that file. An older prose note is still read if the JSON file is missing.
 - Staff wiki proposals are one file each, `הצעה-YYYY-MM-DD-nn.md`, with the existing proposal fields, plus one `ledger.md` line per event.

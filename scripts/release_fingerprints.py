@@ -10,9 +10,9 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TAG = "v2026.12.19"
-RELEASE = "1.24"
-PREV_RELEASE = "1.23.2"
+TAG = "v2026.12.20"
+RELEASE = "1.25"
+PREV_RELEASE = "1.24"
 RAW = f"https://raw.githubusercontent.com/megahertz8/grok-bot-packs/{TAG}"
 
 # Skills installed by each bootstrap, in install order.
@@ -252,11 +252,11 @@ def expected_table() -> str:
 def fill_check_skill() -> None:
     path = ROOT / "shared/skills/bundle-update-check.md"
     text = path.read_text(encoding="utf-8")
-    start = text.index("This release, tag v2026.12.19:\n")
+    start = text.index(f"This release, tag {TAG}:\n")
     end = text.index("\n## INSTALL AFTER YES")
     filled = (
         text[:start]
-        + "This release, tag v2026.12.19:\n"
+        + f"This release, tag {TAG}:\n"
         + expected_table()
         + "\n"
         + text[end:]
