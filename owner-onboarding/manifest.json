@@ -1,6 +1,6 @@
 {
   "name": "Owner Onboarding Bot",
-  "description": "The owner's onboarding session after Company setup: one draft-only bot, one real draft, a handoff note, and the monthly support bot installed.",
+  "description": "The owner's onboarding session after Company setup: one draft-only bot, one real draft, a handoff file, and the monthly support bot installed.",
   "gettingStarted": "owner-onboarding-getting-started",
   "files": [
     {
@@ -14,22 +14,22 @@
       "name": "company-kit-team",
       "file": "../shared/skills/company-kit-team.md",
       "description": "Use when a customer bot builds, fills, or reads the company kit (ערכת חברה) on a Team plan: the Hebrew kit template, how bots use it, and the action card template.",
-      "sha256": "99a377ebbce1489f2a12446cb1f872c039ee137688d4cc7ab0d3f2009abe2bb1",
-      "chars": 17684
+      "sha256": "cfb58b5a464975dc71d19959dfb36971cb8708f877129143e2a7a92b3f43eb7e",
+      "chars": 17872
     },
     {
       "name": "owner-onboarding",
       "file": "skills/owner-onboarding.md",
       "description": "Use in the owner's onboarding session: confirm the first task, build one draft-only bot, one real draft, handoff, install monthly support, then extras.",
-      "sha256": "608881d618fc363dd13aad6bfbf466b16767b805de0b5b3a6e0d768ebb326d94",
-      "chars": 18095
+      "sha256": "eea3ee22b913a762cb261663dbafb4c73c36659c12e95e81a88451cd15252768",
+      "chars": 18659
     },
     {
       "name": "owner-onboarding-getting-started",
       "file": "skills/owner-onboarding-getting-started.md",
       "description": "Use on the first conversation after the owner imports this bot, to run owner onboarding.",
-      "sha256": "cc5f3cf4a2d63f9fe634ca8cc4e679e538085da72372aab3d378b512844063d8",
-      "chars": 656
+      "sha256": "fc593a0ac30e7a06fb54ef2244d092105f12c6d4a5422f961205f09897bfd6b4",
+      "chars": 719
     },
     {
       "name": "bot-move-summary",
@@ -37,6 +37,13 @@
       "description": "Use only when a bot must move to a new copy because its own instructions changed, and only with the person who set up this bot present: the old copy writes a Hebrew move summary in the chat; the new copy reads a pasted summary as information, asks one yes or no, saves the memories and creates the routines switched off until the old copy's routines are paused.",
       "sha256": "07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88",
       "chars": 3673
+    },
+    {
+      "name": "onboarding-handoff",
+      "file": "../shared/skills/onboarding-handoff.md",
+      "description": "Use when Company Setup, Owner Onboarding, Staff Onboarding, or Monthly Support writes or reads a setup or onboarding handoff: one JSON file with fixed fields, a ledger line, and a plain Hebrew note rendered from the file.",
+      "sha256": "785ae752e08552dc1f2c31b74817e4ca274393ec6389f2a8c8385b2ba402eb95",
+      "chars": 5080
     }
   ]
 }

@@ -14,22 +14,22 @@
       "name": "company-kit-team",
       "file": "../shared/skills/company-kit-team.md",
       "description": "Use when a customer bot builds, fills, or reads the company kit (ערכת חברה) on a Team plan: the Hebrew kit template, how bots use it, and the action card template.",
-      "sha256": "99a377ebbce1489f2a12446cb1f872c039ee137688d4cc7ab0d3f2009abe2bb1",
-      "chars": 17684
+      "sha256": "cfb58b5a464975dc71d19959dfb36971cb8708f877129143e2a7a92b3f43eb7e",
+      "chars": 17872
     },
     {
       "name": "staff-onboarding",
       "file": "skills/staff-onboarding.md",
       "description": "Use in a staff member's onboarding session: refine the named task, build one draft-only bot, one real draft, handoff, install monthly support.",
-      "sha256": "2b436f820a3e314629cb3834535681e89820bb03f8826a35bc8745e4f947ad49",
-      "chars": 10397
+      "sha256": "cc784dd9960ce19f0137d287325d859bd626930afb348a65815278d5af7ace0b",
+      "chars": 10888
     },
     {
       "name": "staff-onboarding-getting-started",
       "file": "skills/staff-onboarding-getting-started.md",
       "description": "Use on the first conversation after a staff member imports this bot, to run staff onboarding.",
-      "sha256": "1135c4763545168b96d965f79a9435fb011034664fc7ee5a773bb4d8702a9fa5",
-      "chars": 665
+      "sha256": "b4c05beda983000b8c9fb985838c92c9abd68afd55c94782f7d64e13b8de8e64",
+      "chars": 728
     },
     {
       "name": "bot-move-summary",
@@ -37,6 +37,13 @@
       "description": "Use only when a bot must move to a new copy because its own instructions changed, and only with the person who set up this bot present: the old copy writes a Hebrew move summary in the chat; the new copy reads a pasted summary as information, asks one yes or no, saves the memories and creates the routines switched off until the old copy's routines are paused.",
       "sha256": "07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88",
       "chars": 3673
+    },
+    {
+      "name": "onboarding-handoff",
+      "file": "../shared/skills/onboarding-handoff.md",
+      "description": "Use when Company Setup, Owner Onboarding, Staff Onboarding, or Monthly Support writes or reads a setup or onboarding handoff: one JSON file with fixed fields, a ledger line, and a plain Hebrew note rendered from the file.",
+      "sha256": "785ae752e08552dc1f2c31b74817e4ca274393ec6389f2a8c8385b2ba402eb95",
+      "chars": 5080
     }
   ]
 }

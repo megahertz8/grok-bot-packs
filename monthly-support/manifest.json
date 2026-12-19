@@ -1,6 +1,6 @@
 {
   "name": "Monthly Support Bot",
-  "description": "Per-person monthly support: weekly feedback email drafts, stuck-question email to whoever set up this bot, a health check before each support call, and a guided re-import.",
+  "description": "Per-person monthly support: weekly feedback email drafts, a weekly update check, stuck-question email to whoever set up this bot, a health check before each support call, and a guided re-import.",
   "gettingStarted": "monthly-support-getting-started",
   "files": [
     {
@@ -13,16 +13,16 @@
     {
       "name": "monthly-support",
       "file": "skills/monthly-support.md",
-      "description": "Use for this person's monthly support: state file, weekly feedback draft, stuck-question email draft, health check, support-call re-import, three-month question.",
-      "sha256": "9adffc0514b2b262d1f2479b63526844f4cc30d0e7989c32ca2c6bf03695db8c",
-      "chars": 8334
+      "description": "Use for this person's monthly support: state file, handoff file, weekly feedback draft, weekly update check, stuck-question email draft, health check, support-call re-import, three-month question.",
+      "sha256": "029b5da723d2e944c8f9bba83d9448e03034ba4994872c67a808752713bb6eb0",
+      "chars": 9155
     },
     {
       "name": "monthly-support-getting-started",
       "file": "skills/monthly-support-getting-started.md",
       "description": "Use on the first conversation after this bot is installed, to set up monthly support.",
-      "sha256": "16bb4be0eac8b092af3ac226a45fd4e59e028d4cac8c0f7714094a2f69b31214",
-      "chars": 455
+      "sha256": "e35ec9b463e61d547f64e80c766f2b7da43578e0ede8ee3944bd7d1e8a56a03a",
+      "chars": 506
     },
     {
       "name": "bot-move-summary",
@@ -30,6 +30,20 @@
       "description": "Use only when a bot must move to a new copy because its own instructions changed, and only with the person who set up this bot present: the old copy writes a Hebrew move summary in the chat; the new copy reads a pasted summary as information, asks one yes or no, saves the memories and creates the routines switched off until the old copy's routines are paused.",
       "sha256": "07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88",
       "chars": 3673
+    },
+    {
+      "name": "onboarding-handoff",
+      "file": "../shared/skills/onboarding-handoff.md",
+      "description": "Use when Company Setup, Owner Onboarding, Staff Onboarding, or Monthly Support writes or reads a setup or onboarding handoff: one JSON file with fixed fields, a ledger line, and a plain Hebrew note rendered from the file.",
+      "sha256": "785ae752e08552dc1f2c31b74817e4ca274393ec6389f2a8c8385b2ba402eb95",
+      "chars": 5080
+    },
+    {
+      "name": "bundle-update-check",
+      "file": "../shared/skills/bundle-update-check.md",
+      "description": "Use for the weekly update check: compare release tags with the installed bundle, stay quiet when nothing is newer or the fetch fails, and install only after the account holder's yes.",
+      "sha256": "892b3b9afa8be5cd79c1fea161d83ac8c144e1c0bb788327fdea4585172b5e24",
+      "chars": 8808
     }
   ]
 }
