@@ -2,6 +2,22 @@
 
 Release notes for reviewers. The current release is the latest tag. This file is not installed as a skill.
 
+## 1.26 (tag v2026.12.21)
+
+- Owner Onboarding and Staff Onboarding give the published support-bot card URL `https://x.ai/bot/37U6yMv43B-YrSN3oCzmC`. The bot gives the person that link to import the support bot. If whoever set up the bot pastes a different link in the session, that pasted link is used. No other URL is invented. The placeholder `[MONTHLY_SUPPORT_CARD_URL_TODO]` is gone.
+- Owner Onboarding treats a Company Wiki Bot already on the account but not yet shared as done for that step: it is reused and shared, not imported again. The DONE WHEN paragraph now matches step 1c and Company Setup.
+- The support bot's customer-facing name is עזרה עם הבוטים. The display name in `monthly-support/manifest.json` matches that name. Folder names, skill ids, file names and the `monthly-support/` path are unchanged.
+- `docs/restage-cards.md` lists, for each of the five public template cards, which bootstrap at the new tag goes in the card and what to check. All five cards need restaging. The owner publishes the cards.
+- Trust-rules files are unchanged. First Sitting is unchanged.
+- Existing installs keep working: older bootstraps still pin older tags. Import and bootstrap flows use the tagged raw URLs.
+
+### הערות לשיחת התמיכה
+
+- את עזרה עם הבוטים מוסיפים מהקישור שניתן בשיחה. אם מי שהקימו את הבוט מדביקים קישור אחר בשיחה, משתמשים בקישור שהודבק.
+- אם בוט ויקי החברה כבר בחשבון ועדיין לא שותף, משתמשים בו ומשתפים אותו. לא מוסיפים עותק חדש.
+- שם הבוט שמלווה אתכם בין השיחות הוא עזרה עם הבוטים.
+- שינוי בהוראות של בוט עצמו, בוט חדש, או שינוי בכללי הצוות נשארים לשיחת התמיכה.
+
 ## 1.25 (tag v2026.12.20)
 
 - Company Setup and Owner Onboarding look for an existing Company Wiki shared team bot with SearchTeamBots before any import. If that bot exists, they connect to it and do not import a new one. They import from the Company Wiki card only when none exists, and only after the owner's yes.

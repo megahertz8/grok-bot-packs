@@ -1,6 +1,6 @@
 {
   "name": "Owner Onboarding Bot",
-  "description": "The owner's onboarding session after Company setup: one draft-only bot, one real draft, a handoff file, and the monthly support bot installed.",
+  "description": "The owner's onboarding session after Company setup: one draft-only bot, one real draft, a handoff file, and the support bot (עזרה עם הבוטים) installed.",
   "gettingStarted": "owner-onboarding-getting-started",
   "files": [
     {
@@ -20,9 +20,9 @@
     {
       "name": "owner-onboarding",
       "file": "skills/owner-onboarding.md",
-      "description": "Use in the owner's onboarding session: confirm the first task, build one draft-only bot, one real draft, handoff, install monthly support, then extras.",
-      "sha256": "4a7d7d233efca5a80911caebba1ce0283decc62bb345f0e809a2d86ff63fa44c",
-      "chars": 21701
+      "description": "Use in the owner's onboarding session: confirm the first task, build one draft-only bot, one real draft, handoff, install the support bot (עזרה עם הבוטים), then extras.",
+      "sha256": "ebb53a672b6287f00f24d75d2ed6727c775fbb4da2e1e2463a698a6dc8e22bc9",
+      "chars": 21870
     },
     {
       "name": "owner-onboarding-getting-started",
@@ -41,9 +41,9 @@
     {
       "name": "onboarding-handoff",
       "file": "../shared/skills/onboarding-handoff.md",
-      "description": "Use when Company Setup, Owner Onboarding, Staff Onboarding, or Monthly Support writes or reads a setup or onboarding handoff: one JSON file with fixed fields, a ledger line, and a plain Hebrew note rendered from the file.",
-      "sha256": "785ae752e08552dc1f2c31b74817e4ca274393ec6389f2a8c8385b2ba402eb95",
-      "chars": 5080
+      "description": "Use when Company Setup, Owner Onboarding, Staff Onboarding, or the support bot (עזרה עם הבוטים) writes or reads a setup or onboarding handoff: one JSON file with fixed fields, a ledger line, and a plain Hebrew note rendered from the file.",
+      "sha256": "762bf37d5f0fb92f997a367812affc5d5ba6a3fd0d3a9f310b70a055bf03c2b2",
+      "chars": 5131
     }
   ]
 }

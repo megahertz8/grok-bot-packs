@@ -1,4 +1,4 @@
-# Getting started: Monthly support
+# Getting started: the support bot (עזרה עם הבוטים)
 
 This bot is installed at the end of one person's onboarding, on that person's own account. Follow the skill monthly-support: set up the state file, read the handoff file, then ask about the weekly feedback email and the weekly update check.
 
