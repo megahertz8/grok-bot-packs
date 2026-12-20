@@ -41,9 +41,9 @@
     {
       "name": "onboarding-handoff",
       "file": "../shared/skills/onboarding-handoff.md",
-      "description": "Use when Company Setup, Owner Onboarding, Staff Onboarding, or Monthly Support writes or reads a setup or onboarding handoff: one JSON file with fixed fields, a ledger line, and a plain Hebrew note rendered from the file.",
-      "sha256": "785ae752e08552dc1f2c31b74817e4ca274393ec6389f2a8c8385b2ba402eb95",
-      "chars": 5080
+      "description": "Use when Company Setup, Owner Onboarding, Staff Onboarding, or the support bot (עזרה עם הבוטים) writes or reads a setup or onboarding handoff: one JSON file with fixed fields, a ledger line, and a plain Hebrew note rendered from the file.",
+      "sha256": "762bf37d5f0fb92f997a367812affc5d5ba6a3fd0d3a9f310b70a055bf03c2b2",
+      "chars": 5131
     }
   ]
 }

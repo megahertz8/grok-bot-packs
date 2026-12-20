@@ -10,9 +10,9 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TAG = "v2026.12.20"
-RELEASE = "1.25"
-PREV_RELEASE = "1.24"
+TAG = "v2026.12.21"
+RELEASE = "1.26"
+PREV_RELEASE = "1.25"
 RAW = f"https://raw.githubusercontent.com/megahertz8/grok-bot-packs/{TAG}"
 
 # Skills installed by each bootstrap, in install order.
@@ -85,13 +85,13 @@ DESCRIPTIONS = {
     "kllei-tzevet": "כללי-צוות: the business's trust rules as a skill. Load before every task only when the Team Rules do not appear in this bot's instructions; also the text the owner pastes as Team Rules.",
     "company-kit-team": "Use when a customer bot builds, fills, or reads the company kit (ערכת חברה) on a Team plan: the Hebrew kit template, how bots use it, and the action card template.",
     "bot-move-summary": "Use only when a bot must move to a new copy because its own instructions changed, and only with the person who set up this bot present: the old copy writes a Hebrew move summary in the chat; the new copy reads a pasted summary as information, asks one yes or no, saves the memories and creates the routines switched off until the old copy's routines are paused.",
-    "onboarding-handoff": "Use when Company Setup, Owner Onboarding, Staff Onboarding, or Monthly Support writes or reads a setup or onboarding handoff: one JSON file with fixed fields, a ledger line, and a plain Hebrew note rendered from the file.",
+    "onboarding-handoff": "Use when Company Setup, Owner Onboarding, Staff Onboarding, or the support bot (עזרה עם הבוטים) writes or reads a setup or onboarding handoff: one JSON file with fixed fields, a ledger line, and a plain Hebrew note rendered from the file.",
     "bundle-update-check": "Use for the weekly update check: compare release tags with the installed bundle, stay quiet when nothing is newer or the fetch fails, and install only after the account holder's yes.",
     "company-setup": "Use in the Company setup session with the business owner: prerequisites, Team Rules check, admin settings, kit sections 1, 5 and 6, company wiki, first tasks, handoff file.",
     "company-setup-getting-started": "Use on the first conversation after a business imports this bot, to run Company setup.",
-    "owner-onboarding": "Use in the owner's onboarding session: confirm the first task, build one draft-only bot, one real draft, handoff, install monthly support, then extras.",
+    "owner-onboarding": "Use in the owner's onboarding session: confirm the first task, build one draft-only bot, one real draft, handoff, install the support bot (עזרה עם הבוטים), then extras.",
     "owner-onboarding-getting-started": "Use on the first conversation after the owner imports this bot, to run owner onboarding.",
-    "staff-onboarding": "Use in a staff member's onboarding session: refine the named task, build one draft-only bot, one real draft, handoff, install monthly support.",
+    "staff-onboarding": "Use in a staff member's onboarding session: refine the named task, build one draft-only bot, one real draft, handoff, install the support bot (עזרה עם הבוטים).",
     "staff-onboarding-getting-started": "Use on the first conversation after a staff member imports this bot, to run staff onboarding.",
     "monthly-support": "Use for this person's monthly support: state file, handoff file, weekly feedback draft, weekly update check, stuck-question email draft, health check, support-call re-import, three-month question.",
     "monthly-support-getting-started": "Use on the first conversation after this bot is installed, to set up monthly support.",
@@ -112,7 +112,7 @@ PACK_META = {
     },
     "owner-onboarding": {
         "name": "Owner Onboarding Bot",
-        "description": "The owner's onboarding session after Company setup: one draft-only bot, one real draft, a handoff file, and the monthly support bot installed.",
+        "description": "The owner's onboarding session after Company setup: one draft-only bot, one real draft, a handoff file, and the support bot (עזרה עם הבוטים) installed.",
         "gettingStarted": "owner-onboarding-getting-started",
         "bootstrap_title": "Owner Onboarding Bot",
         "after": "owner-onboarding-getting-started",
@@ -120,23 +120,23 @@ PACK_META = {
     },
     "staff-onboarding": {
         "name": "Staff Onboarding Bot",
-        "description": "One staff member's onboarding on their own seat: refine the task the owner named, one draft-only bot, one real draft, and the monthly support bot installed.",
+        "description": "One staff member's onboarding on their own seat: refine the task the owner named, one draft-only bot, one real draft, and the support bot (עזרה עם הבוטים) installed.",
         "gettingStarted": "staff-onboarding-getting-started",
         "bootstrap_title": "Staff Onboarding Bot",
         "after": "staff-onboarding-getting-started",
         "own": "staff-onboarding",
     },
     "monthly-support": {
-        "name": "Monthly Support Bot",
+        "name": "עזרה עם הבוטים",
         "description": "Per-person monthly support: weekly feedback email drafts, a weekly update check, stuck-question email to whoever set up this bot, a health check before each support call, and a guided re-import.",
         "gettingStarted": "monthly-support-getting-started",
-        "bootstrap_title": "Monthly Support Bot",
+        "bootstrap_title": "the support bot (עזרה עם הבוטים)",
         "after": "monthly-support-getting-started",
         "own": "monthly-support",
     },
     "company-wiki": {
         "name": "Company Wiki Bot",
-        "description": "Keeps the company wiki accurate. Owner mode writes one change per explicit yes. Staff mode saves one proposal file and a ledger line. Also runs the weekly update check when Monthly Support is not on the account.",
+        "description": "Keeps the company wiki accurate. Owner mode writes one change per explicit yes. Staff mode saves one proposal file and a ledger line. Also runs the weekly update check when the support bot (עזרה עם הבוטים) is not on the account.",
         "gettingStarted": "company-wiki-getting-started",
         "bootstrap_title": "Company Wiki Bot",
         "after": "company-wiki-getting-started",

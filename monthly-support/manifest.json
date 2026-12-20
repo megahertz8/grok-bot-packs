@@ -1,5 +1,5 @@
 {
-  "name": "Monthly Support Bot",
+  "name": "עזרה עם הבוטים",
   "description": "Per-person monthly support: weekly feedback email drafts, a weekly update check, stuck-question email to whoever set up this bot, a health check before each support call, and a guided re-import.",
   "gettingStarted": "monthly-support-getting-started",
   "files": [
@@ -14,15 +14,15 @@
       "name": "monthly-support",
       "file": "skills/monthly-support.md",
       "description": "Use for this person's monthly support: state file, handoff file, weekly feedback draft, weekly update check, stuck-question email draft, health check, support-call re-import, three-month question.",
-      "sha256": "a012baa8bf79965437bbe930eecc987748c50a901d230fde5ed154274df11e27",
-      "chars": 9648
+      "sha256": "724b9702dff857b262c4f4d1060d008228406c38f3a9c845f85ec457d7179ed9",
+      "chars": 9661
     },
     {
       "name": "monthly-support-getting-started",
       "file": "skills/monthly-support-getting-started.md",
       "description": "Use on the first conversation after this bot is installed, to set up monthly support.",
-      "sha256": "e35ec9b463e61d547f64e80c766f2b7da43578e0ede8ee3944bd7d1e8a56a03a",
-      "chars": 506
+      "sha256": "d6426acb4cae6fb0ac6a063359ef06a35a2ddfcc301e88423bdb7003138ef84e",
+      "chars": 523
     },
     {
       "name": "bot-move-summary",
@@ -34,16 +34,16 @@
     {
       "name": "onboarding-handoff",
       "file": "../shared/skills/onboarding-handoff.md",
-      "description": "Use when Company Setup, Owner Onboarding, Staff Onboarding, or Monthly Support writes or reads a setup or onboarding handoff: one JSON file with fixed fields, a ledger line, and a plain Hebrew note rendered from the file.",
-      "sha256": "785ae752e08552dc1f2c31b74817e4ca274393ec6389f2a8c8385b2ba402eb95",
-      "chars": 5080
+      "description": "Use when Company Setup, Owner Onboarding, Staff Onboarding, or the support bot (עזרה עם הבוטים) writes or reads a setup or onboarding handoff: one JSON file with fixed fields, a ledger line, and a plain Hebrew note rendered from the file.",
+      "sha256": "762bf37d5f0fb92f997a367812affc5d5ba6a3fd0d3a9f310b70a055bf03c2b2",
+      "chars": 5131
     },
     {
       "name": "bundle-update-check",
       "file": "../shared/skills/bundle-update-check.md",
       "description": "Use for the weekly update check: compare release tags with the installed bundle, stay quiet when nothing is newer or the fetch fails, and install only after the account holder's yes.",
-      "sha256": "29421507829fa2856a5d05be1aeb24c95947d97674b83a05850e8897cf11752b",
-      "chars": 11570
+      "sha256": "999a82b9843809e45ff1d8b4e7857e8d7f0066aaf66dd69c86aeaebaa2cfea5c",
+      "chars": 11634
     }
   ]
 }

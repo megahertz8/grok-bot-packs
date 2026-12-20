@@ -1,4 +1,4 @@
-Use for the weekly update check on Monthly Support Bot and on Company Wiki Bot. Compare this repo's release tags with the installed bundle. Stay quiet when nothing is newer, or when the fetch fails. Install only after the account holder's own yes in this chat. On a staff account, the staff member is the account holder and approves.
+Use for the weekly update check on the support bot (עזרה עם הבוטים) and on Company Wiki Bot. Compare this repo's release tags with the installed bundle. Stay quiet when nothing is newer, or when the fetch fails. Install only after the account holder's own yes in this chat. On a staff account, the staff member is the account holder and approves.
 
 ## LANGUAGE
 Hebrew, first person, plural address (אתם). Never mix Hebrew and English in one sentence. No em dash. Never say a version, a fingerprint, a file name, or a rule number to the person.
@@ -7,20 +7,20 @@ Hebrew, first person, plural address (אתם). Never mix Hebrew and English in o
 After a yes, this check may replace skills that every bot on the account shares, except the trust rules. It does not change a bot's own instructions, does not add a bot, and does not change the Team Rules or the trust rules. The skill kllei-tzevet is the trust-rules fallback. If that skill differs from the installed copy, do not download it for install, do not write it, and list the change for the support call. The same skip applies to any later trust-rules or Team Rules file. Those stay for the support call even when the release notes do not name them.
 
 ## ONE CHECK AND ONE STATE RECORD
-This account has exactly one weekly update check and one state record, whichever of Monthly Support or Company Wiki Bot is installed first. The state record lives in this account's own storage, in one file both bots read: `handoffs/update-check/state.md`. It holds the installed release tag, the last offered tag, the last outcome, and the routine that runs the check. Create it only after a yes. Never create a second state record.
+This account has exactly one weekly update check and one state record, whichever of the support bot (עזרה עם הבוטים) or Company Wiki Bot is installed first. The state record lives in this account's own storage, in one file both bots read: `handoffs/update-check/state.md`. It holds the installed release tag, the last offered tag, the last outcome, and the routine that runs the check. Create it only after a yes. Never create a second state record.
 Before asking, look for that state record and for a weekly update-check routine already on this account. If either exists, reuse it. Do not ask again, do not create a second routine, and do not create a second state record. A decline, a failure, or any other recorded outcome belongs to the account, so the other bot sees it too.
 The installed tag in the state record is the one this check compares. The tag written in this skill is only the tag of the release that installed this copy.
 
 ## INSTALLED BUNDLE
-The release tag of this copy is v2026.12.20. If the shared state record has no installed tag yet, write this tag there after the state record is created. Read the shared state record at the start of every check.
+The release tag of this copy is v2026.12.21. If the shared state record has no installed tag yet, write this tag there after the state record is created. Read the shared state record at the start of every check.
 
 ## WHEN IT RUNS
 First apply ONE CHECK AND ONE STATE RECORD. If a weekly update check already exists on this account, reuse it and do not ask.
-On Monthly Support, if no check exists yet: if the person opted in to the weekly feedback, this check rides on that same weekly run. Do not create a second weekly routine for it. If the person opted out of weekly feedback, ask once:
+On the support bot (עזרה עם הבוטים), if no check exists yet: if the person opted in to the weekly feedback, this check rides on that same weekly run. Do not create a second weekly routine for it. If the person opted out of weekly feedback, ask once:
 "אפשר לבדוק פעם בשבוע אם יש עדכון לבוטים? אם אין עדכון, לא אכתוב כלום. לעדכן רק אחרי כן שלכם. כתבו כן או לא."
 Create the separate weekly check only on that yes.
 On Company Wiki Bot, if no check exists yet: ask once, in the same words, and create the weekly check only on a yes.
-If Monthly Support is installed later and the person opts in to weekly feedback, move the check onto that weekly feedback run and stop any separate update-check routine, so the account still has exactly one weekly check. If the person stays opted out, keep the existing check.
+If the support bot (עזרה עם הבוטים) is installed later and the person opts in to weekly feedback, move the check onto that weekly feedback run and stop any separate update-check routine, so the account still has exactly one weekly check. If the person stays opted out, keep the existing check.
 A routine is created only after an explicit yes. Stop it at once if asked. Never two weekly check routines on one account.
 
 ## THE CHECK
@@ -51,24 +51,24 @@ sha256 is of the raw file bytes. chars is the character count of the UTF-8 text.
 When a newer release is installed, the expected values for that newer release are the ones written in that release's own copy of this skill, downloaded from that release's pinned tag. Use no other list. If that copy is missing, or a value in it is missing, save nothing.
 The trust-rules skill is not an install candidate. Do not put it in the install set, even if a newer copy of this check skill lists it. If the installed trust-rules skill differs from the newer release, leave it unchanged and list that change for the support call.
 
-This release, tag v2026.12.20:
+This release, tag v2026.12.21:
 - shared/skills/company-kit-team.md | company-kit-team | cfb58b5a464975dc71d19959dfb36971cb8708f877129143e2a7a92b3f43eb7e | 17872
 - shared/skills/bot-move-summary.md | bot-move-summary | 07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88 | 3673
-- shared/skills/onboarding-handoff.md | onboarding-handoff | 785ae752e08552dc1f2c31b74817e4ca274393ec6389f2a8c8385b2ba402eb95 | 5080
+- shared/skills/onboarding-handoff.md | onboarding-handoff | 762bf37d5f0fb92f997a367812affc5d5ba6a3fd0d3a9f310b70a055bf03c2b2 | 5131
 - company-setup/skills/company-setup.md | company-setup | bf0eed52c5a195bcf86bbc3391cd0f6a5647e27f8469c3ea9f1648b23bee10bf | 13799
 - company-setup/skills/company-setup-getting-started.md | company-setup-getting-started | e443b4da4f8d95e38d833c0c937e03c5e56c7fb177d4469d064e038fa2016ea5 | 754
-- owner-onboarding/skills/owner-onboarding.md | owner-onboarding | 4a7d7d233efca5a80911caebba1ce0283decc62bb345f0e809a2d86ff63fa44c | 21701
+- owner-onboarding/skills/owner-onboarding.md | owner-onboarding | ebb53a672b6287f00f24d75d2ed6727c775fbb4da2e1e2463a698a6dc8e22bc9 | 21870
 - owner-onboarding/skills/owner-onboarding-getting-started.md | owner-onboarding-getting-started | fc593a0ac30e7a06fb54ef2244d092105f12c6d4a5422f961205f09897bfd6b4 | 719
-- staff-onboarding/skills/staff-onboarding.md | staff-onboarding | 6dc22c7232f271813db80e7be62a606cf75e4a6ff48ab3f2131228400556dbc0 | 13319
+- staff-onboarding/skills/staff-onboarding.md | staff-onboarding | 6c725033909a1f1ab3620f7474e9bb3c791f88123a7efafbf794ae0d2ff8ab85 | 13381
 - staff-onboarding/skills/staff-onboarding-getting-started.md | staff-onboarding-getting-started | b4c05beda983000b8c9fb985838c92c9abd68afd55c94782f7d64e13b8de8e64 | 728
-- monthly-support/skills/monthly-support.md | monthly-support | a012baa8bf79965437bbe930eecc987748c50a901d230fde5ed154274df11e27 | 9648
-- monthly-support/skills/monthly-support-getting-started.md | monthly-support-getting-started | e35ec9b463e61d547f64e80c766f2b7da43578e0ede8ee3944bd7d1e8a56a03a | 506
-- company-wiki/skills/company-wiki.md | company-wiki | 84db601236423c4c0fcb85000c2eea3dfb972c6ea02b03c66e475cb851f1f738 | 7846
+- monthly-support/skills/monthly-support.md | monthly-support | 724b9702dff857b262c4f4d1060d008228406c38f3a9c845f85ec457d7179ed9 | 9661
+- monthly-support/skills/monthly-support-getting-started.md | monthly-support-getting-started | d6426acb4cae6fb0ac6a063359ef06a35a2ddfcc301e88423bdb7003138ef84e | 523
+- company-wiki/skills/company-wiki.md | company-wiki | a9f5702f3decabdcebdbe5e3dfdcf573bf89ef420e78035d146990bdafbc8225 | 7845
 - company-wiki/skills/company-wiki-getting-started.md | company-wiki-getting-started | 2dc867c736a6451987b43889cc36f4fbf38b6bb22573e3d4499ad0e6da97ec6e | 2941
 - company-wiki/skills/wiki-proposal-format.md | wiki-proposal-format | 0eed96d6f2bb62091f81289b704202d073c9a6ef0dd1e849fc9a25f8d1b7b286 | 2415
 - company-wiki/skills/wiki-untrusted-inbound.md | wiki-untrusted-inbound | 755c19ee4e4325a1d4ed34f45397315e9d6c1076e236de2c22d970cb30760184 | 707
-- shared/known-versions.md | known-versions | 1131dc5783fb394956ae52a0d06a48292e8119586d7466568f133018b15bac08 | 6678
-- shared/release-notes-he.md | release-notes-he | 7af95b7e5ecff4c18ad162e088be6c17556aa582bd295b14b769f1cdde61e032 | 499
+- shared/known-versions.md | known-versions | 71e128845e25ca089b1f8a71144acd745915f09fb4e16a89e215220c43e0fe30 | 7487
+- shared/release-notes-he.md | release-notes-he | 54915f47648a91e460f57d4a7b5f96a72b9baa02d1eac2db2a4db7f4a227d0ff | 392
 
 ## INSTALL AFTER YES
 Download only from the pinned tag of the newer release:
