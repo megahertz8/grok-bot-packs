@@ -2,6 +2,25 @@
 
 Release notes for reviewers. The current release is the latest tag. This file is not installed as a skill.
 
+## 1.27 (tag v2026.12.22)
+
+- Company Wiki Bot, the shared team bot in these packs, uses the team's shared memory. The approved memory rules sit in `company-wiki/skills/company-wiki.md`, right after the opening trust-rules lines and before the job. Wiki pages stay the source of truth: memory does not replace a wiki change proposal.
+- Company Setup step 5 and Owner Onboarding step 1c, after the owner shares Company Wiki Bot with the team, tell the owner to open that bot's chat and turn team shared memory on. The owner writes this line:
+"להפעיל זיכרון משותף לצוות"
+Wait until the bot confirms that shared memory is on, and approve a confirm card if one appears. Only then does the session continue. There is no app switch, no menu path, and no link for this step.
+- On the first conversation with the owner, Company Wiki Bot checks whether the team's shared memory is on. If it is not, the bot offers to turn it on, and turns it on only after the owner's yes. If a confirm card appears, the bot tells the owner to approve it. Then the bot confirms that shared memory is on.
+- Personal bots and installer bots do not get these shared-memory rules. Owner Onboarding, Staff Onboarding, Company Setup, and First Sitting keep their rule not to carry memory between customers. The support bot stays one copy per person and is never shared.
+- `docs/restage-cards.md` lists, for each of the five public template cards, which bootstrap at the new tag goes in the card and what to check. All five cards need restaging. The owner publishes the cards.
+- Trust-rules files are unchanged. First Sitting is unchanged.
+- Existing installs keep working: older bootstraps still pin older tags. Import and bootstrap flows use the tagged raw URLs.
+
+### הערות לשיחת התמיכה
+
+- בוט שמשותף לצוות משתמש בזיכרון המשותף של הצוות.
+- אחרי שמשתפים את בוט ויקי החברה, כותבים לו בצ'אט שלו להפעיל זיכרון משותף לצוות, ומחכים שהבוט יאשר. אם מופיע כרטיס אישור, מאשרים אותו.
+- בשיחה הראשונה עם בעל או בעלת העסק, בוט ויקי החברה בודק אם הזיכרון המשותף פועל, ומציע להפעיל אותו רק אחרי כן.
+- שינוי בהוראות של בוט עצמו, בוט חדש, או שינוי בכללי הצוות נשארים לשיחת התמיכה.
+
 ## 1.26 (tag v2026.12.21)
 
 - Owner Onboarding and Staff Onboarding give the published support-bot card URL `https://x.ai/bot/37U6yMv43B-YrSN3oCzmC`. The bot gives the person that link to import the support bot. If whoever set up the bot pastes a different link in the session, that pasted link is used. No other URL is invented. The placeholder `[MONTHLY_SUPPORT_CARD_URL_TODO]` is gone.

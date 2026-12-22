@@ -12,7 +12,7 @@ Before asking, look for that state record and for a weekly update-check routine 
 The installed tag in the state record is the one this check compares. The tag written in this skill is only the tag of the release that installed this copy.
 
 ## INSTALLED BUNDLE
-The release tag of this copy is v2026.12.21. If the shared state record has no installed tag yet, write this tag there after the state record is created. Read the shared state record at the start of every check.
+The release tag of this copy is v2026.12.22. If the shared state record has no installed tag yet, write this tag there after the state record is created. Read the shared state record at the start of every check.
 
 ## WHEN IT RUNS
 First apply ONE CHECK AND ONE STATE RECORD. If a weekly update check already exists on this account, reuse it and do not ask.
@@ -51,24 +51,24 @@ sha256 is of the raw file bytes. chars is the character count of the UTF-8 text.
 When a newer release is installed, the expected values for that newer release are the ones written in that release's own copy of this skill, downloaded from that release's pinned tag. Use no other list. If that copy is missing, or a value in it is missing, save nothing.
 The trust-rules skill is not an install candidate. Do not put it in the install set, even if a newer copy of this check skill lists it. If the installed trust-rules skill differs from the newer release, leave it unchanged and list that change for the support call.
 
-This release, tag v2026.12.21:
+This release, tag v2026.12.22:
 - shared/skills/company-kit-team.md | company-kit-team | cfb58b5a464975dc71d19959dfb36971cb8708f877129143e2a7a92b3f43eb7e | 17872
 - shared/skills/bot-move-summary.md | bot-move-summary | 07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88 | 3673
 - shared/skills/onboarding-handoff.md | onboarding-handoff | 762bf37d5f0fb92f997a367812affc5d5ba6a3fd0d3a9f310b70a055bf03c2b2 | 5131
-- company-setup/skills/company-setup.md | company-setup | bf0eed52c5a195bcf86bbc3391cd0f6a5647e27f8469c3ea9f1648b23bee10bf | 13799
+- company-setup/skills/company-setup.md | company-setup | da3c0e87bbd3df7c18299cbe49a5eb856cf0f4c60d247f760b9c71b0cb021259 | 14528
 - company-setup/skills/company-setup-getting-started.md | company-setup-getting-started | e443b4da4f8d95e38d833c0c937e03c5e56c7fb177d4469d064e038fa2016ea5 | 754
-- owner-onboarding/skills/owner-onboarding.md | owner-onboarding | ebb53a672b6287f00f24d75d2ed6727c775fbb4da2e1e2463a698a6dc8e22bc9 | 21870
+- owner-onboarding/skills/owner-onboarding.md | owner-onboarding | b6defffd658b16c5233d7dd5085515ad600d88155da3efefe3a66eb3b3fdd159 | 22559
 - owner-onboarding/skills/owner-onboarding-getting-started.md | owner-onboarding-getting-started | fc593a0ac30e7a06fb54ef2244d092105f12c6d4a5422f961205f09897bfd6b4 | 719
 - staff-onboarding/skills/staff-onboarding.md | staff-onboarding | 6c725033909a1f1ab3620f7474e9bb3c791f88123a7efafbf794ae0d2ff8ab85 | 13381
 - staff-onboarding/skills/staff-onboarding-getting-started.md | staff-onboarding-getting-started | b4c05beda983000b8c9fb985838c92c9abd68afd55c94782f7d64e13b8de8e64 | 728
 - monthly-support/skills/monthly-support.md | monthly-support | 724b9702dff857b262c4f4d1060d008228406c38f3a9c845f85ec457d7179ed9 | 9661
 - monthly-support/skills/monthly-support-getting-started.md | monthly-support-getting-started | d6426acb4cae6fb0ac6a063359ef06a35a2ddfcc301e88423bdb7003138ef84e | 523
-- company-wiki/skills/company-wiki.md | company-wiki | a9f5702f3decabdcebdbe5e3dfdcf573bf89ef420e78035d146990bdafbc8225 | 7845
-- company-wiki/skills/company-wiki-getting-started.md | company-wiki-getting-started | 2dc867c736a6451987b43889cc36f4fbf38b6bb22573e3d4499ad0e6da97ec6e | 2941
+- company-wiki/skills/company-wiki.md | company-wiki | 410da71eb97dd6ff16d0bab836685629adb54e859473dbddec54a3bb55fb9b07 | 8898
+- company-wiki/skills/company-wiki-getting-started.md | company-wiki-getting-started | deb43f3f3c424b3882ddab7e958145defe82c46ea76726a692b6e7727b5477f3 | 3452
 - company-wiki/skills/wiki-proposal-format.md | wiki-proposal-format | 0eed96d6f2bb62091f81289b704202d073c9a6ef0dd1e849fc9a25f8d1b7b286 | 2415
 - company-wiki/skills/wiki-untrusted-inbound.md | wiki-untrusted-inbound | 755c19ee4e4325a1d4ed34f45397315e9d6c1076e236de2c22d970cb30760184 | 707
-- shared/known-versions.md | known-versions | 71e128845e25ca089b1f8a71144acd745915f09fb4e16a89e215220c43e0fe30 | 7487
-- shared/release-notes-he.md | release-notes-he | 54915f47648a91e460f57d4a7b5f96a72b9baa02d1eac2db2a4db7f4a227d0ff | 392
+- shared/known-versions.md | known-versions | 6fe77271c058799e1e6769f3bef7e3d2becbe7148894d95fa63512182fa13920 | 8072
+- shared/release-notes-he.md | release-notes-he | 1673c109e81f0a4f774153e2fbb19c77ea539c13dd955c4496e394254aac2c48 | 383
 
 ## INSTALL AFTER YES
 Download only from the pinned tag of the newer release:

@@ -52,9 +52,9 @@ def main() -> int:
                     fail(errors, f"update check missing pin for {item['name']}")
             if item["name"] == "kllei-tzevet" and item["sha256"] in check:
                 fail(errors, "update check must not pin kllei-tzevet as an install candidate")
-            row = f"| {item['name']} | 1.26 | 1.26 | {item['sha256']} | {item['chars']} |"
+            row = f"| {item['name']} | 1.27 | 1.27 | {item['sha256']} | {item['chars']} |"
             if item["name"] == "wiki-untrusted-inbound":
-                row = f"| wiki-untrusted-inbound | 1.20 | 1.26 | {item['sha256']} | {item['chars']} |"
+                row = f"| wiki-untrusted-inbound | 1.20 | 1.27 | {item['sha256']} | {item['chars']} |"
             if item["name"] in {"kllei-tzevet", "bot-move-summary", "bundle-update-check"}:
                 # Unchanged skills keep their earlier row. The check skill cannot
                 # list its own current hash in known-versions without a cycle,
@@ -66,8 +66,8 @@ def main() -> int:
         known_sha, known_chars = fingerprint(ROOT / "shared/known-versions.md")
         if known_sha not in bootstrap or str(known_chars) not in bootstrap:
             fail(errors, f"bootstrap {pack} known-versions pin mismatch")
-        if "v2026.12.21" not in bootstrap:
-            fail(errors, f"bootstrap {pack} is not pinned to v2026.12.21")
+        if "v2026.12.22" not in bootstrap:
+            fail(errors, f"bootstrap {pack} is not pinned to v2026.12.22")
         if "manifest.json" not in bootstrap or "never read them from manifest.json" not in bootstrap:
             fail(errors, f"bootstrap {pack} does not forbid reading manifest.json")
         if "before any write" not in bootstrap or "One yes covers this whole run" not in bootstrap:
