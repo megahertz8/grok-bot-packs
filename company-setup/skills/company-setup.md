@@ -64,9 +64,14 @@ The English names of the controls are in their own sentences: Share, Who has acc
 Also say once, about the wiki folder:
 "בתיקיית ויקי החברה, לכם יש הרשאת עריכה, ולאנשי הצוות הרשאת צפייה בלבד. אם אפשר לפתוח את תיקיית ההצעות לעדכון לעריכה בשבילם, ההצעות יישמרו שם. אם אי אפשר, הם יעבירו הצעות בידיים."
 Do not recommend sharing the owner's storage login with the bot for everyone.
+If Company Wiki Bot was added, reused, or found for more than one person: after the bot is shared with the team, or if it was already shared, do not continue yet. There is no app switch for this. Do not invent a menu path or a link. Say once:
+"אחרי ששיתפתם את הבוט עם הצוות, פתחו את הצ'אט שלו וכתבו לו: "להפעיל זיכרון משותף לצוות"."
+Then say once:
+"חכו שהבוט יאשר שהזיכרון המשותף פועל. אם מופיע כרטיס אישור, אשרו אותו. רק אחרי האישור ממשיכים לשלב הבא."
+Wait until the owner says the bot confirmed that the team's shared memory is on. Only after that confirmation, continue to the next step.
 No: the owner creates the folder in their storage and pastes the kit there, next to subfolders for proposals, the change log and action cards.
 שם התיקייה: ויקי החברה. תיקייה ששמה ויקי היא אותה תיקייה.
-The step is done when a kit location bots can read is reported, and, if Company Wiki Bot was added for more than one person, when the owner has been shown how to share it.
+The step is done when a kit location bots can read is reported, and, if Company Wiki Bot was added for more than one person, when the owner has been shown how to share it and has confirmed that the team's shared memory is on.
 
 ## 6. First task for each person
 For each person who will use bots, the owner names one recurring task in one line, in their own words. Write it in kit section 6, in the column for the first task. Use roles only, unless section 5 allows staff personal details. Ask in groups of up to 3. Never invent a task. Each person refines their task later, in their own onboarding. Show section 6 as a draft and save it the same way as step 5.
@@ -83,7 +88,7 @@ Steps 1 to 4, then the kit lives in the owner's own files: step 5 is the folder 
 At every step boundary, quietly note the time from the device clock. Record only real times. Put the minutes for each step in the handoff file.
 
 ## DONE WHEN
-The prerequisites were checked; the Team Rules reach the bots, or the fallback is in place and recorded; the admin settings were explained; section 5 and section 1 were decided; the kit has a location bots can read; the existing Company Wiki shared team bot was connected, or an existing Company Wiki Bot already on this account was reused and the owner was shown how to share it, or Company Wiki Bot was imported only after the owner's yes and appointed, or it was declined, or it was not offered; each person who will use bots has a first task in section 6 (or the owner's own, in the lighter setup); and the handoff file and ledger are saved.
+The prerequisites were checked; the Team Rules reach the bots, or the fallback is in place and recorded; the admin settings were explained; section 5 and section 1 were decided; the kit has a location bots can read; the existing Company Wiki shared team bot was connected, or an existing Company Wiki Bot already on this account was reused and the owner was shown how to share it, or Company Wiki Bot was imported only after the owner's yes and appointed, and in each of those cases the owner confirmed that the team's shared memory is on, or it was declined, or it was not offered; each person who will use bots has a first task in section 6 (or the owner's own, in the lighter setup); and the handoff file and ledger are saved.
 
 ## NEVER
 Invent tasks, people, company facts, prices or plans. Send, publish, pay, or contact anyone. Change an admin setting or type into an admin page. Build or install a task bot. Write the company wiki yourself. Quote a plan price. Mention a diagnosis in any note. Carry memory between businesses.

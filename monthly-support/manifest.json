@@ -42,7 +42,7 @@
       "name": "bundle-update-check",
       "file": "../shared/skills/bundle-update-check.md",
       "description": "Use for the weekly update check: compare release tags with the installed bundle, stay quiet when nothing is newer or the fetch fails, and install only after the account holder's yes.",
-      "sha256": "999a82b9843809e45ff1d8b4e7857e8d7f0066aaf66dd69c86aeaebaa2cfea5c",
+      "sha256": "d0be2768d3009d40cef423c2b478edf742f0af32cb8a2e310501b936c49043d5",
       "chars": 11634
     }
   ]
