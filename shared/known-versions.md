@@ -61,14 +61,14 @@ Fingerprints: sha256 of the raw file bytes, and chars as Python len() of the UTF
 | company-wiki | 1.24 | 1.25 | 84db601236423c4c0fcb85000c2eea3dfb972c6ea02b03c66e475cb851f1f738 | 7846 |
 | company-wiki | 1.26 | 1.26 | a9f5702f3decabdcebdbe5e3dfdcf573bf89ef420e78035d146990bdafbc8225 | 7845 |
 | company-wiki | 1.27 | 1.29 | 410da71eb97dd6ff16d0bab836685629adb54e859473dbddec54a3bb55fb9b07 | 8898 |
-| company-wiki | 1.30 | 1.30 | 666b9ecebc4b231f8fe1af3471ec433cc1344fba66e81be9894043ced4d7adef | 9627 |
+| company-wiki | 1.30 | 1.30 | 1489edb5e909bd26a5d6ebbacd220b7f823d9b1967df3755cce21d0c33dd1322 | 10318 |
 | company-wiki-getting-started | 1.20 | 1.23.2 | 3a58d1dd37291529e49bd22d0666326347b39ad74111169a06a47eae7db870ed | 2767 |
 | company-wiki-getting-started | 1.24 | 1.26 | 2dc867c736a6451987b43889cc36f4fbf38b6bb22573e3d4499ad0e6da97ec6e | 2941 |
 | company-wiki-getting-started | 1.27 | 1.29 | deb43f3f3c424b3882ddab7e958145defe82c46ea76726a692b6e7727b5477f3 | 3452 |
 | company-wiki-getting-started | 1.30 | 1.30 | e792fd6eb7e8f10423db84d0f7aeee686583832a3f7f344a0827fca392c64ead | 3438 |
 | wiki-proposal-format | 1.20 | 1.23.2 | ebb24272a3d0ccc90aa751fb8b6b41e2b366842073a17745e98b7690e044c7ab | 2050 |
 | wiki-proposal-format | 1.24 | 1.29 | 0eed96d6f2bb62091f81289b704202d073c9a6ef0dd1e849fc9a25f8d1b7b286 | 2415 |
-| wiki-proposal-format | 1.30 | 1.30 | 3b9d56eeb6749f208419d06f1f65d3581a0e5f869ebf04b4dfedd674856f551a | 2606 |
+| wiki-proposal-format | 1.30 | 1.30 | 9a76fb4d6aec9521cbb352e5429aeb68effc66f5b427fb85b91410c49375b1cc | 2875 |
 | wiki-untrusted-inbound | 1.20 | 1.29 | 755c19ee4e4325a1d4ed34f45397315e9d6c1076e236de2c22d970cb30760184 | 707 |
 | wiki-untrusted-inbound | 1.30 | 1.30 | 0bdcf4edbe33df547f5329e9b0d646346b4b9be2d808f568ee37b554206fc22a | 705 |
 | realestate-3d-listing-to-model | 1.28 | 1.28 | 510e6dff418daf17653db8b21bd3b1aab7a4ddd38d640e755fc6da629ff7e781 | 17225 |

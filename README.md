@@ -38,7 +38,7 @@ Tags v2026.11.09b and v2026.11.09c: do not use.
 
 The expected sha256 and character count for each file are written in the bootstrap skill that installs it, and repeated in each pack's `manifest.json`. The weekly update check carries the same expected values in `shared/skills/bundle-update-check.md`. Do not install a skill that fails either check. Never read the expected values from a downloaded manifest.
 
-When a skill is already installed on the account (private skills are shared by every bot on an account) and differs from the pin, the bootstrap fetches `shared/known-versions.md`, itself pinned by sha256 and chars in the bootstrap. If the installed copy matches an earlier release listed there, the bootstrap asks the account holder for an explicit yes, replaces it with the pinned version, and checks it again; a failed check writes the earlier copy back. Any other installed copy is unknown, and the install stops without changing anything. The customer never sees a version, a fingerprint or a rule number.
+When a skill is already installed on the account (private skills are shared by every bot on an account) and differs from the pin, the bootstrap fetches `shared/known-versions.md`, itself pinned by sha256 and chars in the bootstrap. If the installed copy matches an earlier release listed there, the bootstrap asks the account holder for an explicit yes, replaces it with the pinned version, and checks it again; a failed check writes the earlier copy back. Any other installed copy is unknown, and the install stops without changing anything. The exception is `kllei-tzevet`: if the installed copy differs from the pin and its sha256 and chars match a known older row, the bootstrap leaves that copy unchanged and does not replace it. The new Team Rules text stays for the support call. If the installed `kllei-tzevet` matches no known older row, the install stops without changing anything. A fresh install still writes `kllei-tzevet` when it is not on the account. The customer never sees a version, a fingerprint or a rule number.
 
 `python3 scripts/verify-fingerprints.py` checks every pinned hash and character count in the manifests, the bootstraps, the update-check skill, known-versions, and this README.
 
@@ -50,12 +50,12 @@ When a skill is already installed on the account (private skills are shared by e
 | `shared/skills/company-kit-team.md` | company-setup, owner-onboarding, staff-onboarding, company-wiki | `5cfd5bd2d39dde4f8a76e1ac1a9124824c79a4ff9282374128731cb4ec139eef` | 18545 |
 | `shared/skills/bot-move-summary.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support, company-wiki | `07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88` | 3673 |
 | `shared/skills/onboarding-handoff.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support | `762bf37d5f0fb92f997a367812affc5d5ba6a3fd0d3a9f310b70a055bf03c2b2` | 5131 |
-| `shared/skills/bundle-update-check.md` | monthly-support, company-wiki | `af0da774c5e5224c8c90a8c1574ad2d4a430e22521724965faa75ba9cbd5c67e` | 12318 |
+| `shared/skills/bundle-update-check.md` | monthly-support, company-wiki | `029d05372c1e7fbe05137f3751da70e1f83c053c45e5855a70cd70bcff659f7c` | 12319 |
 | `company-setup/skills/company-setup.md` | company-setup | `da3c0e87bbd3df7c18299cbe49a5eb856cf0f4c60d247f760b9c71b0cb021259` | 14528 |
 | `company-setup/skills/company-setup-getting-started.md` | company-setup | `e443b4da4f8d95e38d833c0c937e03c5e56c7fb177d4469d064e038fa2016ea5` | 754 |
-| `company-wiki/skills/company-wiki.md` | company-wiki | `666b9ecebc4b231f8fe1af3471ec433cc1344fba66e81be9894043ced4d7adef` | 9627 |
+| `company-wiki/skills/company-wiki.md` | company-wiki | `1489edb5e909bd26a5d6ebbacd220b7f823d9b1967df3755cce21d0c33dd1322` | 10318 |
 | `company-wiki/skills/company-wiki-getting-started.md` | company-wiki | `e792fd6eb7e8f10423db84d0f7aeee686583832a3f7f344a0827fca392c64ead` | 3438 |
-| `company-wiki/skills/wiki-proposal-format.md` | company-wiki | `3b9d56eeb6749f208419d06f1f65d3581a0e5f869ebf04b4dfedd674856f551a` | 2606 |
+| `company-wiki/skills/wiki-proposal-format.md` | company-wiki | `9a76fb4d6aec9521cbb352e5429aeb68effc66f5b427fb85b91410c49375b1cc` | 2875 |
 | `company-wiki/skills/wiki-untrusted-inbound.md` | company-wiki | `0bdcf4edbe33df547f5329e9b0d646346b4b9be2d808f568ee37b554206fc22a` | 705 |
 | `owner-onboarding/skills/owner-onboarding.md` | owner-onboarding | `b6defffd658b16c5233d7dd5085515ad600d88155da3efefe3a66eb3b3fdd159` | 22559 |
 | `owner-onboarding/skills/owner-onboarding-getting-started.md` | owner-onboarding | `fc593a0ac30e7a06fb54ef2244d092105f12c6d4a5422f961205f09897bfd6b4` | 719 |
@@ -67,7 +67,7 @@ When a skill is already installed on the account (private skills are shared by e
 | `realestate-3d/skills/realestate-3d-walkthrough-measurements.md` | realestate-3d | `763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2` | 6471 |
 | `realestate-3d/skills/realestate-3d-tel-aviv-building-file.md` | realestate-3d | `4bd23bf3c595464c4af024aea92ae2a6181121bf24e7c78d5a0bbe4ee3dfadd1` | 3437 |
 | `realestate-3d/skills/realestate-3d-getting-started.md` | realestate-3d | `da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297` | 489 |
-| `shared/known-versions.md` (data, not a skill) | all six bootstraps, fetched only when an installed skill differs | `3017d806bad047743a7eead9128fdf845f6c4a2cfd18f0952fa46da065005f0d` | 9795 |
+| `shared/known-versions.md` (data, not a skill) | all six bootstraps, fetched only when an installed skill differs | `c6530ecb654a82b1162658e24aac24a1a23bae9f66ae91f06c69de4f8ca45c24` | 9796 |
 
 First Sitting files changed in v2026.11.18 (the pack is superseded):
 

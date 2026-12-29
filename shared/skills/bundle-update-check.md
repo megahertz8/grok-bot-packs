@@ -63,16 +63,16 @@ This release, tag v2026.12.29c:
 - staff-onboarding/skills/staff-onboarding-getting-started.md | staff-onboarding-getting-started | b4c05beda983000b8c9fb985838c92c9abd68afd55c94782f7d64e13b8de8e64 | 728
 - monthly-support/skills/monthly-support.md | monthly-support | 724b9702dff857b262c4f4d1060d008228406c38f3a9c845f85ec457d7179ed9 | 9661
 - monthly-support/skills/monthly-support-getting-started.md | monthly-support-getting-started | d6426acb4cae6fb0ac6a063359ef06a35a2ddfcc301e88423bdb7003138ef84e | 523
-- company-wiki/skills/company-wiki.md | company-wiki | 666b9ecebc4b231f8fe1af3471ec433cc1344fba66e81be9894043ced4d7adef | 9627
+- company-wiki/skills/company-wiki.md | company-wiki | 1489edb5e909bd26a5d6ebbacd220b7f823d9b1967df3755cce21d0c33dd1322 | 10318
 - company-wiki/skills/company-wiki-getting-started.md | company-wiki-getting-started | e792fd6eb7e8f10423db84d0f7aeee686583832a3f7f344a0827fca392c64ead | 3438
-- company-wiki/skills/wiki-proposal-format.md | wiki-proposal-format | 3b9d56eeb6749f208419d06f1f65d3581a0e5f869ebf04b4dfedd674856f551a | 2606
+- company-wiki/skills/wiki-proposal-format.md | wiki-proposal-format | 9a76fb4d6aec9521cbb352e5429aeb68effc66f5b427fb85b91410c49375b1cc | 2875
 - company-wiki/skills/wiki-untrusted-inbound.md | wiki-untrusted-inbound | 0bdcf4edbe33df547f5329e9b0d646346b4b9be2d808f568ee37b554206fc22a | 705
 - realestate-3d/skills/realestate-3d-listing-to-model.md | realestate-3d-listing-to-model | 65fd58f3b75e5d1c655759240a9bce75ce0b581c20a6a05302066e306e931c46 | 17387
 - realestate-3d/skills/realestate-3d-walkthrough-measurements.md | realestate-3d-walkthrough-measurements | 763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2 | 6471
 - realestate-3d/skills/realestate-3d-tel-aviv-building-file.md | realestate-3d-tel-aviv-building-file | 4bd23bf3c595464c4af024aea92ae2a6181121bf24e7c78d5a0bbe4ee3dfadd1 | 3437
 - realestate-3d/skills/realestate-3d-getting-started.md | realestate-3d-getting-started | da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297 | 489
-- shared/known-versions.md | known-versions | 3017d806bad047743a7eead9128fdf845f6c4a2cfd18f0952fa46da065005f0d | 9795
-- shared/release-notes-he.md | release-notes-he | e013ff276cc1d0aca2f811ff778e6bf698c07bd105e691b3069b22799a14850e | 522
+- shared/known-versions.md | known-versions | c6530ecb654a82b1162658e24aac24a1a23bae9f66ae91f06c69de4f8ca45c24 | 9796
+- shared/release-notes-he.md | release-notes-he | 8327315f898f803f7a09eebcff7fb1085cedf904f8f2e615fb301c094fb9ee16 | 528
 
 ## INSTALL AFTER YES
 Download only from the pinned tag of the newer release:

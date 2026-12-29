@@ -77,8 +77,10 @@ def main() -> int:
             fail(errors, f"bootstrap {pack} does not roll back every skill changed in the run")
         if "for every skill this run created, remove that new skill" not in bootstrap:
             fail(errors, f"bootstrap {pack} does not undo skills created in the run")
-        if pack != "realestate-3d" and "if the differing skill is kllei-tzevet and it is already installed, do not mark it for replacement" not in bootstrap:
-            fail(errors, f"bootstrap {pack} still replaces an installed kllei-tzevet outside a support call")
+        if pack != "realestate-3d" and "If there is such a row and the skill is kllei-tzevet, do not mark it for replacement" not in bootstrap:
+            fail(errors, f"bootstrap {pack} does not leave a known older kllei-tzevet unchanged")
+        if pack != "realestate-3d" and "If the list fails its check, or there is no such row, the installed copy is unknown" not in bootstrap:
+            fail(errors, f"bootstrap {pack} does not stop on an unknown installed skill")
 
     # First Sitting pins in the README must still match the files.
     for rel, sha, chars in [
