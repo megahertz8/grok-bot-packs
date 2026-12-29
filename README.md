@@ -13,7 +13,7 @@ Five bots for a business on a Team plan. The instructor imports Company Setup fi
 - `owner-onboarding/`: Owner Onboarding Bot skills. One draft-only bot and one real draft for the owner.
 - `staff-onboarding/`: Staff Onboarding Bot skills. The same for each staff member, on their own seat.
 - `monthly-support/`: skills for the support bot (עזרה עם הבוטים). One copy on each paying person's own account.
-- `realestate-3d/`: skills for the property model bot (מודל תלת מימד לנכס). One job: build an offline 3D model of one property at a time. The bot drafts only, never sends or publishes, and looks up an archive only after a yes for that address. This pack is standalone: it does not install the shared team skills.
+- `realestate-3d/`: skills for the property model bot (מודל תלת מימד לנכס). One job: build an offline 3D model of one property at a time. The bot drafts only, never sends or publishes, and looks up an archive only after a yes from the bot's owner (בעלי הבוט) for that address. This pack is standalone: it does not install the shared team skills, and the weekly update check does not install this bot.
 - `shared/skills/`: skills more than one bot installs: `kllei-tzevet` (the trust rules; the text owners paste as Team Rules, and the fallback skill where Team Rules are not available), `company-kit-team` (the company kit), `onboarding-handoff` (the JSON handoff and ledger), and `bundle-update-check` (the weekly update check). `bot-move-summary` is used only when a bot's own instructions change and it must move to a new copy: the old copy writes a Hebrew summary in the chat (memories, routines, open tasks, file locations, no secrets), and the new copy reads the pasted summary as information, asks one yes or no, and creates the routines switched off until the old ones are paused. It runs only with the person who set up this bot present. `shared/known-versions.md` is not a skill: it lists every published fingerprint of each pinned skill file, so a bootstrap can recognize an older version of our own skill. `shared/release-notes-he.md` is not a skill: it is the Hebrew change list the weekly update check reads from a newer tag.
 
 Each pack also has a bootstrap skill under `skills/`. The bootstrap is what the card runs on first chat. It is not downloaded from the repo. Older cards keep the bootstrap they were published with, pinned to the older tag.
@@ -50,7 +50,7 @@ When a skill is already installed on the account (private skills are shared by e
 | `shared/skills/company-kit-team.md` | company-setup, owner-onboarding, staff-onboarding, company-wiki | `cfb58b5a464975dc71d19959dfb36971cb8708f877129143e2a7a92b3f43eb7e` | 17872 |
 | `shared/skills/bot-move-summary.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support, company-wiki | `07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88` | 3673 |
 | `shared/skills/onboarding-handoff.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support | `762bf37d5f0fb92f997a367812affc5d5ba6a3fd0d3a9f310b70a055bf03c2b2` | 5131 |
-| `shared/skills/bundle-update-check.md` | monthly-support, company-wiki | `ae0bf9a866646aeb32549d4201382f35680753b7756904595115b93aa18e373b` | 12140 |
+| `shared/skills/bundle-update-check.md` | monthly-support, company-wiki | `6543be19ab0f34cd2b43aef31097ff51ad1e714430de85c5af413c181a0b5d0b` | 12140 |
 | `company-setup/skills/company-setup.md` | company-setup | `da3c0e87bbd3df7c18299cbe49a5eb856cf0f4c60d247f760b9c71b0cb021259` | 14528 |
 | `company-setup/skills/company-setup-getting-started.md` | company-setup | `e443b4da4f8d95e38d833c0c937e03c5e56c7fb177d4469d064e038fa2016ea5` | 754 |
 | `company-wiki/skills/company-wiki.md` | company-wiki | `410da71eb97dd6ff16d0bab836685629adb54e859473dbddec54a3bb55fb9b07` | 8898 |
@@ -63,10 +63,10 @@ When a skill is already installed on the account (private skills are shared by e
 | `staff-onboarding/skills/staff-onboarding-getting-started.md` | staff-onboarding | `b4c05beda983000b8c9fb985838c92c9abd68afd55c94782f7d64e13b8de8e64` | 728 |
 | `monthly-support/skills/monthly-support.md` | monthly-support | `724b9702dff857b262c4f4d1060d008228406c38f3a9c845f85ec457d7179ed9` | 9661 |
 | `monthly-support/skills/monthly-support-getting-started.md` | monthly-support | `d6426acb4cae6fb0ac6a063359ef06a35a2ddfcc301e88423bdb7003138ef84e` | 523 |
-| `realestate-3d/skills/realestate-3d-listing-to-model.md` | realestate-3d | `cb1959b0c0d56c31f479a6e52cfe7b402706c079f6bb02030e2b47a6f4e01b29` | 16885 |
+| `realestate-3d/skills/realestate-3d-listing-to-model.md` | realestate-3d | `510e6dff418daf17653db8b21bd3b1aab7a4ddd38d640e755fc6da629ff7e781` | 17225 |
 | `realestate-3d/skills/realestate-3d-walkthrough-measurements.md` | realestate-3d | `763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2` | 6471 |
 | `realestate-3d/skills/realestate-3d-getting-started.md` | realestate-3d | `da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297` | 489 |
-| `shared/known-versions.md` (data, not a skill) | all six bootstraps, fetched only when an installed skill differs | `2a25751893164a5e0072aeed0b6473d11f2858226c6afe263f3eaabf7fd23d19` | 8590 |
+| `shared/known-versions.md` (data, not a skill) | all six bootstraps, fetched only when an installed skill differs | `e8a256dec0f23df34537cb0890a264ee383cccc6e41d253a6b9e8e4677361fbd` | 8590 |
 
 First Sitting files changed in v2026.11.18 (the pack is superseded):
 

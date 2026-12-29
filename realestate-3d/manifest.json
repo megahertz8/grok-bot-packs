@@ -7,8 +7,8 @@
       "name": "realestate-3d-listing-to-model",
       "file": "skills/realestate-3d-listing-to-model.md",
       "description": "Use to build an offline interactive 3D model of one property from photos, plans and optional walkthrough videos, for agencies, investors and urban-renewal teams.",
-      "sha256": "cb1959b0c0d56c31f479a6e52cfe7b402706c079f6bb02030e2b47a6f4e01b29",
-      "chars": 16885
+      "sha256": "510e6dff418daf17653db8b21bd3b1aab7a4ddd38d640e755fc6da629ff7e781",
+      "chars": 17225
     },
     {
       "name": "realestate-3d-walkthrough-measurements",

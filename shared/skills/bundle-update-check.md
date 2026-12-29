@@ -67,11 +67,11 @@ This release, tag v2026.12.29:
 - company-wiki/skills/company-wiki-getting-started.md | company-wiki-getting-started | deb43f3f3c424b3882ddab7e958145defe82c46ea76726a692b6e7727b5477f3 | 3452
 - company-wiki/skills/wiki-proposal-format.md | wiki-proposal-format | 0eed96d6f2bb62091f81289b704202d073c9a6ef0dd1e849fc9a25f8d1b7b286 | 2415
 - company-wiki/skills/wiki-untrusted-inbound.md | wiki-untrusted-inbound | 755c19ee4e4325a1d4ed34f45397315e9d6c1076e236de2c22d970cb30760184 | 707
-- realestate-3d/skills/realestate-3d-listing-to-model.md | realestate-3d-listing-to-model | cb1959b0c0d56c31f479a6e52cfe7b402706c079f6bb02030e2b47a6f4e01b29 | 16885
+- realestate-3d/skills/realestate-3d-listing-to-model.md | realestate-3d-listing-to-model | 510e6dff418daf17653db8b21bd3b1aab7a4ddd38d640e755fc6da629ff7e781 | 17225
 - realestate-3d/skills/realestate-3d-walkthrough-measurements.md | realestate-3d-walkthrough-measurements | 763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2 | 6471
 - realestate-3d/skills/realestate-3d-getting-started.md | realestate-3d-getting-started | da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297 | 489
-- shared/known-versions.md | known-versions | 2a25751893164a5e0072aeed0b6473d11f2858226c6afe263f3eaabf7fd23d19 | 8590
-- shared/release-notes-he.md | release-notes-he | 56cb0299d9ef1f78bdeb7fd2aed71ba195858cead38e87723602b069d120e310 | 302
+- shared/known-versions.md | known-versions | e8a256dec0f23df34537cb0890a264ee383cccc6e41d253a6b9e8e4677361fbd | 8590
+- shared/release-notes-he.md | release-notes-he | adcf492f0c3004a9ce6abd49bbca81df34623b8eeab8765683f4106251c42482 | 382
 
 ## INSTALL AFTER YES
 Download only from the pinned tag of the newer release:

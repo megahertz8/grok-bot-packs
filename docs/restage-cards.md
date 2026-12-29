@@ -72,8 +72,8 @@ Wait until the bot confirms that the team's shared memory is on, and approve a c
 - Check: the sha256 and character counts in the bootstrap match the files at that tag.
 - Check: the card display name is מודל תלת מימד לנכס, matching `realestate-3d/manifest.json`.
 - Check: the installed skill `realestate-3d-listing-to-model` has one job: build an offline 3D model of one property at a time.
-- Check: the bot drafts only, and never sends, shares, uploads, or publishes. The account holder publishes to a website themselves.
-- Check: an archive lookup or download waits for the account holder's yes for that specific address. A yes for one address does not cover another.
+- Check: the bot drafts only, and never sends, shares, uploads, or publishes. The bot's owner (בעלי הבוט) publishes to a website themselves.
+- Check: an archive lookup or download waits for a yes from the bot's owner (בעלי הבוט) for that specific address. A yes for one address does not cover another. No other person can give that yes.
 - Check: the Tel Aviv archive covers Tel Aviv only. Other cities, and properties abroad, need another plan source.
 - Card description, Hebrew, for the owner to paste when publishing:
 
@@ -81,9 +81,9 @@ Wait until the bot confirms that the team's shared memory is on, and approve a c
 
 הבוט בונה מודל תלת מימד של נכס אחד בכל פעם, מתמונות, מסרטונים ומתוכניות. הוא מתאים למשרדי תיווך, למשקיעים ולצוותי התחדשות עירונית.
 
-הבוט מכין רק טיוטה מקומית ולא שולח כלום. שום דבר לא מתפרסם באתר בלי שבעלי החשבון ילחצו בעצמם על פרסום.
+הבוט מכין רק טיוטה מקומית ולא שולח כלום. שום דבר לא מתפרסם באתר בלי שבעלי הבוט ילחצו בעצמם על פרסום.
 
-חיפוש בארכיון נעשה רק אחרי אישור של בעלי החשבון לכל כתובת בנפרד. סריקות וסרטונים נשארים פרטיים, ואין במודל מידע אישי.
+חיפוש בארכיון נעשה רק אחרי אישור של בעלי הבוט לכל כתובת בנפרד. סריקות וסרטונים נשארים פרטיים, ואין במודל מידע אישי.
 
 הבוט לעולם לא ממציא מידות, וכל הערכה מסומנת במילה אומדן.
 

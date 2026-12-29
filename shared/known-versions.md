@@ -65,7 +65,7 @@ Fingerprints: sha256 of the raw file bytes, and chars as Python len() of the UTF
 | wiki-proposal-format | 1.20 | 1.23.2 | ebb24272a3d0ccc90aa751fb8b6b41e2b366842073a17745e98b7690e044c7ab | 2050 |
 | wiki-proposal-format | 1.24 | 1.28 | 0eed96d6f2bb62091f81289b704202d073c9a6ef0dd1e849fc9a25f8d1b7b286 | 2415 |
 | wiki-untrusted-inbound | 1.20 | 1.28 | 755c19ee4e4325a1d4ed34f45397315e9d6c1076e236de2c22d970cb30760184 | 707 |
-| realestate-3d-listing-to-model | 1.28 | 1.28 | cb1959b0c0d56c31f479a6e52cfe7b402706c079f6bb02030e2b47a6f4e01b29 | 16885 |
+| realestate-3d-listing-to-model | 1.28 | 1.28 | 510e6dff418daf17653db8b21bd3b1aab7a4ddd38d640e755fc6da629ff7e781 | 17225 |
 | realestate-3d-walkthrough-measurements | 1.28 | 1.28 | 763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2 | 6471 |
 | realestate-3d-getting-started | 1.28 | 1.28 | da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297 | 489 |
 | bundle-update-check | 1.24 | 1.24 | 617059604275c3203ebd87985dece0b86b62002082a08008d2a900856abf3761 | 11570 |
