@@ -28,6 +28,6 @@ Inputs: {street} in Hebrew, {house_number}, optional {entrance} (כניסה).
 
 ## Notes
 - There's a reCAPTCHA; attempt it once like any captcha.
-- Read only. Don't submit any request form (e.g. פניה מקוונת לארכיון) without a yes from the bot's owner (בעלי הבוט).
+- Read only. This pack never submits archive request forms (e.g. פניה מקוונת לארכיון). If a form would be needed, stop and tell the owner.
 - Respect the site's terms of use (תנאי שימוש): manual lookups for a specific home, no bulk scraping.
 - Keep every downloaded file private. Do not upload or publish it.

@@ -74,7 +74,7 @@ Wait until the bot confirms that the team's shared memory is on, and approve a c
 - Check: the installed skill `realestate-3d-listing-to-model` has one job: build an offline 3D model of one property at a time.
 - Check: the bot drafts only, and never sends, shares, uploads, or publishes. The bot's owner (בעלי הבוט) publishes to a website themselves.
 - Check: an archive lookup or download waits for a yes from the bot's owner (בעלי הבוט) for that specific address. A yes for one address does not cover another. No other person can give that yes.
-- Check: the bootstrap installs `realestate-3d-tel-aviv-building-file`, and the listing skill loads that bundled skill for a Tel Aviv address.
+- Check: the bootstrap installs `realestate-3d-tel-aviv-building-file`, and the listing skill loads only that bundled skill for a Tel Aviv address, not an older separately installed copy.
 - Check: the Tel Aviv archive covers Tel Aviv only. Other cities, and properties abroad, need another plan source.
 - Card description, Hebrew, for the owner to paste when publishing:
 

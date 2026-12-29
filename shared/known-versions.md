@@ -66,10 +66,10 @@ Fingerprints: sha256 of the raw file bytes, and chars as Python len() of the UTF
 | wiki-proposal-format | 1.24 | 1.29 | 0eed96d6f2bb62091f81289b704202d073c9a6ef0dd1e849fc9a25f8d1b7b286 | 2415 |
 | wiki-untrusted-inbound | 1.20 | 1.29 | 755c19ee4e4325a1d4ed34f45397315e9d6c1076e236de2c22d970cb30760184 | 707 |
 | realestate-3d-listing-to-model | 1.28 | 1.28 | 510e6dff418daf17653db8b21bd3b1aab7a4ddd38d640e755fc6da629ff7e781 | 17225 |
-| realestate-3d-listing-to-model | 1.29 | 1.29 | a1bfb6440598fc034d2e6ae0bed33442fda200a2ea4e5d59c644095651702b10 | 17198 |
+| realestate-3d-listing-to-model | 1.29 | 1.29 | 65fd58f3b75e5d1c655759240a9bce75ce0b581c20a6a05302066e306e931c46 | 17387 |
 | realestate-3d-walkthrough-measurements | 1.28 | 1.29 | 763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2 | 6471 |
 | realestate-3d-getting-started | 1.28 | 1.29 | da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297 | 489 |
-| realestate-3d-tel-aviv-building-file | 1.29 | 1.29 | c51850d14fe08372385c89bde7cb40e9dff2d3ee2cf26dc9e7469118c58ae205 | 3416 |
+| realestate-3d-tel-aviv-building-file | 1.29 | 1.29 | 4bd23bf3c595464c4af024aea92ae2a6181121bf24e7c78d5a0bbe4ee3dfadd1 | 3437 |
 | bundle-update-check | 1.24 | 1.24 | 617059604275c3203ebd87985dece0b86b62002082a08008d2a900856abf3761 | 11570 |
 | bundle-update-check | 1.25 | 1.25 | 29421507829fa2856a5d05be1aeb24c95947d97674b83a05850e8897cf11752b | 11570 |
 | bundle-update-check | 1.26 | 1.26 | 999a82b9843809e45ff1d8b4e7857e8d7f0066aaf66dd69c86aeaebaa2cfea5c | 11634 |

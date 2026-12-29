@@ -67,12 +67,12 @@ This release, tag v2026.12.29b:
 - company-wiki/skills/company-wiki-getting-started.md | company-wiki-getting-started | deb43f3f3c424b3882ddab7e958145defe82c46ea76726a692b6e7727b5477f3 | 3452
 - company-wiki/skills/wiki-proposal-format.md | wiki-proposal-format | 0eed96d6f2bb62091f81289b704202d073c9a6ef0dd1e849fc9a25f8d1b7b286 | 2415
 - company-wiki/skills/wiki-untrusted-inbound.md | wiki-untrusted-inbound | 755c19ee4e4325a1d4ed34f45397315e9d6c1076e236de2c22d970cb30760184 | 707
-- realestate-3d/skills/realestate-3d-listing-to-model.md | realestate-3d-listing-to-model | a1bfb6440598fc034d2e6ae0bed33442fda200a2ea4e5d59c644095651702b10 | 17198
+- realestate-3d/skills/realestate-3d-listing-to-model.md | realestate-3d-listing-to-model | 65fd58f3b75e5d1c655759240a9bce75ce0b581c20a6a05302066e306e931c46 | 17387
 - realestate-3d/skills/realestate-3d-walkthrough-measurements.md | realestate-3d-walkthrough-measurements | 763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2 | 6471
-- realestate-3d/skills/realestate-3d-tel-aviv-building-file.md | realestate-3d-tel-aviv-building-file | c51850d14fe08372385c89bde7cb40e9dff2d3ee2cf26dc9e7469118c58ae205 | 3416
+- realestate-3d/skills/realestate-3d-tel-aviv-building-file.md | realestate-3d-tel-aviv-building-file | 4bd23bf3c595464c4af024aea92ae2a6181121bf24e7c78d5a0bbe4ee3dfadd1 | 3437
 - realestate-3d/skills/realestate-3d-getting-started.md | realestate-3d-getting-started | da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297 | 489
-- shared/known-versions.md | known-versions | 201197aef5800444929c0c63c181e487c6bdc004c751800fe5b6fac7d2edd2af | 8985
-- shared/release-notes-he.md | release-notes-he | fa6f873885319ee919bd22b818d1b59e435b74136133502fb9940ce6f04ea0d5 | 333
+- shared/known-versions.md | known-versions | 2199c2162ed967c87059f88ab8fc341b06bf1251adc3fa10e27edbeb030ca38a | 8985
+- shared/release-notes-he.md | release-notes-he | f03a51052f8e92b4f6d34d39bdfee746545e6f279224f74647b959fa930f14ae | 454
 
 ## INSTALL AFTER YES
 Download only from the pinned tag of the newer release:

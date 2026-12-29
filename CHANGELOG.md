@@ -5,9 +5,9 @@ Release notes for reviewers. The current release is the latest tag. This file is
 ## 1.29 (tag v2026.12.29b)
 
 - The property model pack now installs a pinned copy of the Tel Aviv archive skill, `realestate-3d-tel-aviv-building-file`. The listing skill loads that bundled skill for a Tel Aviv address. The old "if it is installed" check is gone, and the inline fallback is one manual read-only lookup.
-- The bundled skill stays read-only, does not submit a request form without a yes from the bot's owner (בעלי הבוט), keeps the archive rate limits, prefers existing-state documents over a newest permit that shows proposed work, notes DWF/DWFx drawings, attempts reCAPTCHA once, does no bulk scraping, and keeps files private. Each address still needs a yes from בעלי הבוט first.
+- The bundled skill stays read-only and never submits an archive request form. It keeps the archive rate limits, prefers existing-state documents over a newest permit that shows proposed work, notes DWF/DWFx drawings, attempts reCAPTCHA once, does no bulk scraping, and keeps files private. Each address still needs a yes from בעלי הבוט first. The listing skill loads only this bundled skill, not an older separately installed copy. The newest signed permit shows the planned state. The existing-state survey from earlier submissions, plus photos and video, give the current state.
 - Bootstraps, manifests, README, `shared/known-versions.md`, and `bundle-update-check` are pinned to `v2026.12.29b`. In the five Team-plan packs, the skill bodies other than `bundle-update-check` are unchanged. `bundle-update-check` changed: it pins the new tag, the new known-versions fingerprint, the new Hebrew release notes, and the new property-model skill fingerprints. Company Wiki and the support bot pin that updated check skill. The five Team-plan bootstraps move with the new tag and the new known-versions fingerprint.
-- The weekly update check does not install the property model bot. It stays a separate import.
+- The weekly update check does not install the property model bot, and it does not add the bundled archive skill to an existing property-model bot. Existing property-model bots must reimport the card to get that skill. The bot stays a separate import.
 - `docs/restage-cards.md` lists the cards to restage after the tag exists. The owner publishes the cards.
 - Trust-rules files are unchanged. First Sitting is unchanged.
 - Existing installs keep working: older bootstraps still pin older tags. Import and bootstrap flows use the tagged raw URLs.
@@ -16,8 +16,9 @@ Release notes for reviewers. The current release is the latest tag. This file is
 
 - בוט מודל הנכס מתקין גם כישור לחיפוש תיק בניין בתל אביב.
 - החיפוש בארכיון נשאר לקריאה בלבד, ורק אחרי אישור של בעלי הבוט לכל כתובת בנפרד.
+- בוטים קיימים של מודל הנכס צריכים לייבא מחדש את הכרטיס כדי לקבל את כישור הארכיון. בדיקת העדכון השבועית לא מוסיפה אותו.
 - בוט מודל הנכס מיובא בנפרד, ובדיקת העדכון השבועית לא מתקינה אותו.
-- שינוי בהוראות של בוט עצמו, בוט חדש, או שינוי בכללי הצוות נשארים לשיחת התמיכה.
+- שינוי בהוראות של הבוט עצמו, בוט חדש, או שינוי בכללי הצוות נשארים לשיחת התמיכה.
 
 ## 1.28 (tag v2026.12.29)
 
