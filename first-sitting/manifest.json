@@ -28,8 +28,8 @@
       "name": "company-kit",
       "file": "skills/company-kit.md",
       "description": "Use when a First Sitting or any customer bot builds, fills, or reads a customer's company kit (ערכת חברה): the Hebrew template at bundle 27 (גרסה 27) and how bots use it.",
-      "sha256": "659812e6c1685e6f5d571709f71e08c5fa432d8513e7f1ea25f82997c1c4c891",
-      "chars": 18566
+      "sha256": "cfdadf098403980673acf29f23a92768e23f68f020f96aa356709dead68dca02",
+      "chars": 18609
     }
   ]
 }

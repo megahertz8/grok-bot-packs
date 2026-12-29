@@ -47,15 +47,15 @@ When a skill is already installed on the account (private skills are shared by e
 | File | Installed by | sha256 | chars |
 | --- | --- | --- | --- |
 | `shared/skills/kllei-tzevet.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support, company-wiki | `f87e1b9d9de1c865cc561cf822c22766ca321470c63cc5156eee44be9b2b3186` | 3765 |
-| `shared/skills/company-kit-team.md` | company-setup, owner-onboarding, staff-onboarding, company-wiki | `5cfd5bd2d39dde4f8a76e1ac1a9124824c79a4ff9282374128731cb4ec139eef` | 18545 |
+| `shared/skills/company-kit-team.md` | company-setup, owner-onboarding, staff-onboarding, company-wiki | `3c21905ed27d3ad07ca71bfa2a744408ce98de28af327b0614896bc6d532ead8` | 18588 |
 | `shared/skills/bot-move-summary.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support, company-wiki | `07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88` | 3673 |
 | `shared/skills/onboarding-handoff.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support | `762bf37d5f0fb92f997a367812affc5d5ba6a3fd0d3a9f310b70a055bf03c2b2` | 5131 |
-| `shared/skills/bundle-update-check.md` | monthly-support, company-wiki | `029d05372c1e7fbe05137f3751da70e1f83c053c45e5855a70cd70bcff659f7c` | 12319 |
+| `shared/skills/bundle-update-check.md` | monthly-support, company-wiki | `3b0dcf754dabab7de003cc075a0ab6b5120caa4705d081f15fbdaeb626d4eaa7` | 12319 |
 | `company-setup/skills/company-setup.md` | company-setup | `da3c0e87bbd3df7c18299cbe49a5eb856cf0f4c60d247f760b9c71b0cb021259` | 14528 |
 | `company-setup/skills/company-setup-getting-started.md` | company-setup | `e443b4da4f8d95e38d833c0c937e03c5e56c7fb177d4469d064e038fa2016ea5` | 754 |
-| `company-wiki/skills/company-wiki.md` | company-wiki | `1489edb5e909bd26a5d6ebbacd220b7f823d9b1967df3755cce21d0c33dd1322` | 10318 |
+| `company-wiki/skills/company-wiki.md` | company-wiki | `8e6066824905f06e02499e18ad8aff48ad5d78cebffb6890b7b0d7535e5214e6` | 10634 |
 | `company-wiki/skills/company-wiki-getting-started.md` | company-wiki | `e792fd6eb7e8f10423db84d0f7aeee686583832a3f7f344a0827fca392c64ead` | 3438 |
-| `company-wiki/skills/wiki-proposal-format.md` | company-wiki | `9a76fb4d6aec9521cbb352e5429aeb68effc66f5b427fb85b91410c49375b1cc` | 2875 |
+| `company-wiki/skills/wiki-proposal-format.md` | company-wiki | `f17c19f7be77abb7f1df34d1ef7b45577c6646f288ab9c177db8db7837e4a452` | 3129 |
 | `company-wiki/skills/wiki-untrusted-inbound.md` | company-wiki | `0bdcf4edbe33df547f5329e9b0d646346b4b9be2d808f568ee37b554206fc22a` | 705 |
 | `owner-onboarding/skills/owner-onboarding.md` | owner-onboarding | `b6defffd658b16c5233d7dd5085515ad600d88155da3efefe3a66eb3b3fdd159` | 22559 |
 | `owner-onboarding/skills/owner-onboarding-getting-started.md` | owner-onboarding | `fc593a0ac30e7a06fb54ef2244d092105f12c6d4a5422f961205f09897bfd6b4` | 719 |
@@ -67,7 +67,7 @@ When a skill is already installed on the account (private skills are shared by e
 | `realestate-3d/skills/realestate-3d-walkthrough-measurements.md` | realestate-3d | `763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2` | 6471 |
 | `realestate-3d/skills/realestate-3d-tel-aviv-building-file.md` | realestate-3d | `4bd23bf3c595464c4af024aea92ae2a6181121bf24e7c78d5a0bbe4ee3dfadd1` | 3437 |
 | `realestate-3d/skills/realestate-3d-getting-started.md` | realestate-3d | `da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297` | 489 |
-| `shared/known-versions.md` (data, not a skill) | all six bootstraps, fetched only when an installed skill differs | `c6530ecb654a82b1162658e24aac24a1a23bae9f66ae91f06c69de4f8ca45c24` | 9796 |
+| `shared/known-versions.md` (data, not a skill) | all six bootstraps, fetched only when an installed skill differs | `79bca5b191441a6f76f7e44b60c77fbee922bf325da611b5405d29b90e637eee` | 9796 |
 
 First Sitting files changed in v2026.11.18 (the pack is superseded):
 
@@ -89,6 +89,6 @@ First Sitting files changed in v2026.12.29c (release 1.30):
 | File | Installed by | sha256 | chars |
 | --- | --- | --- | --- |
 | `first-sitting/skills/trust-rules-kllei-emun.md` | first-sitting | `c12adf866c079c5eac1d83a74c8a0ca6a5b4edd345ff08bb6625aa271738dedc` | 9817 |
-| `first-sitting/skills/company-kit.md` | first-sitting | `659812e6c1685e6f5d571709f71e08c5fa432d8513e7f1ea25f82997c1c4c891` | 18566 |
+| `first-sitting/skills/company-kit.md` | first-sitting | `cfdadf098403980673acf29f23a92768e23f68f020f96aa356709dead68dca02` | 18609 |
 | `first-sitting/skills/first-sitting-v7.md` | first-sitting | `6756ea1fcd4fbe66a00851703524c5f3f7ed51f9f336a07295fd03803768a952` | 37327 |
 | `first-sitting/skills/getting-started.md` | first-sitting | `6b1150ceb3157b8c6a9e99537aa87b4b554a154d29686b91e14337ac8da9d1c8` | 910 |

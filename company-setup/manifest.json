@@ -14,8 +14,8 @@
       "name": "company-kit-team",
       "file": "../shared/skills/company-kit-team.md",
       "description": "Use when a customer bot builds, fills, or reads the company kit (ערכת חברה) on a Team plan: the Hebrew kit template, how bots use it, and the action card template.",
-      "sha256": "5cfd5bd2d39dde4f8a76e1ac1a9124824c79a4ff9282374128731cb4ec139eef",
-      "chars": 18545
+      "sha256": "3c21905ed27d3ad07ca71bfa2a744408ce98de28af327b0614896bc6d532ead8",
+      "chars": 18588
     },
     {
       "name": "company-setup",
