@@ -77,13 +77,15 @@ def main() -> int:
             fail(errors, f"bootstrap {pack} does not roll back every skill changed in the run")
         if "for every skill this run created, remove that new skill" not in bootstrap:
             fail(errors, f"bootstrap {pack} does not undo skills created in the run")
+        if pack != "realestate-3d" and "if the differing skill is kllei-tzevet and it is already installed, do not mark it for replacement" not in bootstrap:
+            fail(errors, f"bootstrap {pack} still replaces an installed kllei-tzevet outside a support call")
 
     # First Sitting pins in the README must still match the files.
     for rel, sha, chars in [
-        ("first-sitting/skills/trust-rules-kllei-emun.md", "8af2aebee3ffd2e0680983be7cecc8f396848ce19d9c729d71f2a21ad2e25f79", 9697),
-        ("first-sitting/skills/company-kit.md", "9ae73d941e41f68004eea61b00766e6f86bcb5e3e811aed3d49bc462f975e861", 18165),
+        ("first-sitting/skills/trust-rules-kllei-emun.md", "c12adf866c079c5eac1d83a74c8a0ca6a5b4edd345ff08bb6625aa271738dedc", 9817),
+        ("first-sitting/skills/company-kit.md", "659812e6c1685e6f5d571709f71e08c5fa432d8513e7f1ea25f82997c1c4c891", 18566),
         ("first-sitting/skills/getting-started.md", "6b1150ceb3157b8c6a9e99537aa87b4b554a154d29686b91e14337ac8da9d1c8", 910),
-        ("first-sitting/skills/first-sitting-v7.md", "0b04d51006b6bbfd0e40827ccdb9d95455ef38fd91eeadbf39f226abac968189", 37327),
+        ("first-sitting/skills/first-sitting-v7.md", "6756ea1fcd4fbe66a00851703524c5f3f7ed51f9f336a07295fd03803768a952", 37327),
     ]:
         got_sha, got_chars = fingerprint(ROOT / rel)
         if (got_sha, got_chars) != (sha, chars):

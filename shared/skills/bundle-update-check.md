@@ -52,7 +52,7 @@ When a newer release is installed, the expected values for that newer release ar
 The trust-rules skill is not an install candidate. Do not put it in the install set, even if a newer copy of this check skill lists it. If the installed trust-rules skill differs from the newer release, leave it unchanged and list that change for the support call.
 
 This release, tag v2026.12.29c:
-- shared/skills/company-kit-team.md | company-kit-team | 6868d9f70f7388c2e36134825c801e43d6ae123974f48a9ecc13e5966872258f | 18144
+- shared/skills/company-kit-team.md | company-kit-team | 5cfd5bd2d39dde4f8a76e1ac1a9124824c79a4ff9282374128731cb4ec139eef | 18545
 - shared/skills/bot-move-summary.md | bot-move-summary | 07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88 | 3673
 - shared/skills/onboarding-handoff.md | onboarding-handoff | 762bf37d5f0fb92f997a367812affc5d5ba6a3fd0d3a9f310b70a055bf03c2b2 | 5131
 - company-setup/skills/company-setup.md | company-setup | da3c0e87bbd3df7c18299cbe49a5eb856cf0f4c60d247f760b9c71b0cb021259 | 14528
@@ -63,16 +63,16 @@ This release, tag v2026.12.29c:
 - staff-onboarding/skills/staff-onboarding-getting-started.md | staff-onboarding-getting-started | b4c05beda983000b8c9fb985838c92c9abd68afd55c94782f7d64e13b8de8e64 | 728
 - monthly-support/skills/monthly-support.md | monthly-support | 724b9702dff857b262c4f4d1060d008228406c38f3a9c845f85ec457d7179ed9 | 9661
 - monthly-support/skills/monthly-support-getting-started.md | monthly-support-getting-started | d6426acb4cae6fb0ac6a063359ef06a35a2ddfcc301e88423bdb7003138ef84e | 523
-- company-wiki/skills/company-wiki.md | company-wiki | c72dfb66081e2fa4195125d56f088c85ceb3a7a14b57a6dc09133e163452a5f3 | 9178
-- company-wiki/skills/company-wiki-getting-started.md | company-wiki-getting-started | deb43f3f3c424b3882ddab7e958145defe82c46ea76726a692b6e7727b5477f3 | 3452
-- company-wiki/skills/wiki-proposal-format.md | wiki-proposal-format | 0eed96d6f2bb62091f81289b704202d073c9a6ef0dd1e849fc9a25f8d1b7b286 | 2415
-- company-wiki/skills/wiki-untrusted-inbound.md | wiki-untrusted-inbound | 755c19ee4e4325a1d4ed34f45397315e9d6c1076e236de2c22d970cb30760184 | 707
+- company-wiki/skills/company-wiki.md | company-wiki | 666b9ecebc4b231f8fe1af3471ec433cc1344fba66e81be9894043ced4d7adef | 9627
+- company-wiki/skills/company-wiki-getting-started.md | company-wiki-getting-started | e792fd6eb7e8f10423db84d0f7aeee686583832a3f7f344a0827fca392c64ead | 3438
+- company-wiki/skills/wiki-proposal-format.md | wiki-proposal-format | 3b9d56eeb6749f208419d06f1f65d3581a0e5f869ebf04b4dfedd674856f551a | 2606
+- company-wiki/skills/wiki-untrusted-inbound.md | wiki-untrusted-inbound | 0bdcf4edbe33df547f5329e9b0d646346b4b9be2d808f568ee37b554206fc22a | 705
 - realestate-3d/skills/realestate-3d-listing-to-model.md | realestate-3d-listing-to-model | 65fd58f3b75e5d1c655759240a9bce75ce0b581c20a6a05302066e306e931c46 | 17387
 - realestate-3d/skills/realestate-3d-walkthrough-measurements.md | realestate-3d-walkthrough-measurements | 763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2 | 6471
 - realestate-3d/skills/realestate-3d-tel-aviv-building-file.md | realestate-3d-tel-aviv-building-file | 4bd23bf3c595464c4af024aea92ae2a6181121bf24e7c78d5a0bbe4ee3dfadd1 | 3437
 - realestate-3d/skills/realestate-3d-getting-started.md | realestate-3d-getting-started | da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297 | 489
-- shared/known-versions.md | known-versions | 211d3e3b839278133765cabd336d298fefeb0835b57993d4b58715c7ce9fd8df | 9447
-- shared/release-notes-he.md | release-notes-he | a10dd98a1047821284c05be15683e175de75fa17531904642bf117ceac4bd6f1 | 437
+- shared/known-versions.md | known-versions | 3017d806bad047743a7eead9128fdf845f6c4a2cfd18f0952fa46da065005f0d | 9795
+- shared/release-notes-he.md | release-notes-he | e013ff276cc1d0aca2f811ff778e6bf698c07bd105e691b3069b22799a14850e | 522
 
 ## INSTALL AFTER YES
 Download only from the pinned tag of the newer release:

@@ -7,8 +7,8 @@
       "name": "kllei-tzevet",
       "file": "../shared/skills/kllei-tzevet.md",
       "description": "כללי-צוות: the business's trust rules as a skill. Load before every task only when the Team Rules do not appear in this bot's instructions; also the text the owner pastes as Team Rules.",
-      "sha256": "6e554580d2e6f84051140801560bb7918cc21c3849b9e03a8bb81cf1d025007d",
-      "chars": 3664
+      "sha256": "f87e1b9d9de1c865cc561cf822c22766ca321470c63cc5156eee44be9b2b3186",
+      "chars": 3765
     },
     {
       "name": "monthly-support",
@@ -42,7 +42,7 @@
       "name": "bundle-update-check",
       "file": "../shared/skills/bundle-update-check.md",
       "description": "Use for the weekly update check: compare release tags with the installed bundle, stay quiet when nothing is newer or the fetch fails, and install only after the account holder's yes.",
-      "sha256": "e04ebb781298e30b60c858a1911f5119320bdfeb1ecb49a6390e16731ebcfb99",
+      "sha256": "af0da774c5e5224c8c90a8c1574ad2d4a430e22521724965faa75ba9cbd5c67e",
       "chars": 12318
     }
   ]
