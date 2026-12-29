@@ -2,6 +2,25 @@
 
 Release notes for reviewers. The current release is the latest tag. This file is not installed as a skill.
 
+## 1.28 (tag v2026.12.29)
+
+- New pack `realestate-3d/`: the property model bot, customer-facing name מודל תלת מימד לנכס. One job: build an offline 3D model of one property at a time from photos, plans, and optional walkthrough videos.
+- The bot drafts only. It never sends, shares, uploads, or publishes. The account holder publishes to a website themselves.
+- Archive lookups and downloads need the account holder's yes for that specific address, before any lookup. A yes for one address does not cover another.
+- The pack is standalone. It installs `realestate-3d-listing-to-model`, `realestate-3d-walkthrough-measurements`, and `realestate-3d-getting-started`. It does not install the shared team skills.
+- The Tel Aviv engineering archive covers Tel Aviv only. Other cities, and properties abroad, need another plan source. The model never invents a measurement. Every estimate is marked אומדן.
+- Bootstraps, manifests, README, `shared/known-versions.md`, and `bundle-update-check` are pinned to `v2026.12.29`. The five Team-plan packs keep the same skill bodies. Their bootstraps move with the new tag and the new known-versions fingerprint.
+- `docs/restage-cards.md` lists the five Team-plan cards to restage, and the new property model card to publish after the tag exists. The owner publishes the cards.
+- Trust-rules files are unchanged. First Sitting is unchanged.
+- Existing installs keep working: older bootstraps still pin older tags. Import and bootstrap flows use the tagged raw URLs.
+
+### הערות לשיחת התמיכה
+
+- נוסף בוט שבונה מודל תלת מימד של נכס אחד בכל פעם, מתמונות, מסרטונים ומתוכניות.
+- הבוט מכין רק טיוטה, ולא שולח ולא מפרסם.
+- חיפוש בארכיון נעשה רק אחרי אישור לכל כתובת בנפרד.
+- שינוי בהוראות של בוט עצמו, בוט חדש, או שינוי בכללי הצוות נשארים לשיחת התמיכה.
+
 ## 1.27 (tag v2026.12.22)
 
 - Company Wiki Bot, the shared team bot in these packs, uses the team's shared memory. The approved memory rules sit in `company-wiki/skills/company-wiki.md`, right after the opening trust-rules lines and before the job. Wiki pages stay the source of truth: memory does not replace a wiki change proposal.
