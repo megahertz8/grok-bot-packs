@@ -7,8 +7,8 @@
       "name": "realestate-3d-listing-to-model",
       "file": "skills/realestate-3d-listing-to-model.md",
       "description": "Use to build an offline interactive 3D model of one property from photos, plans and optional walkthrough videos, for agencies, investors and urban-renewal teams.",
-      "sha256": "510e6dff418daf17653db8b21bd3b1aab7a4ddd38d640e755fc6da629ff7e781",
-      "chars": 17225
+      "sha256": "a1bfb6440598fc034d2e6ae0bed33442fda200a2ea4e5d59c644095651702b10",
+      "chars": 17198
     },
     {
       "name": "realestate-3d-walkthrough-measurements",
@@ -16,6 +16,13 @@
       "description": "Use when the owner provides walkthrough videos of the property: extract checked measurements and compare them with the plans before building or updating its 3D model.",
       "sha256": "763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2",
       "chars": 6471
+    },
+    {
+      "name": "realestate-3d-tel-aviv-building-file",
+      "file": "skills/realestate-3d-tel-aviv-building-file.md",
+      "description": "Use when the property model bot needs permits, plans or scanned building documents for a Tel Aviv-Yafo address, from the municipal engineering archive.",
+      "sha256": "c51850d14fe08372385c89bde7cb40e9dff2d3ee2cf26dc9e7469118c58ae205",
+      "chars": 3416
     },
     {
       "name": "realestate-3d-getting-started",
