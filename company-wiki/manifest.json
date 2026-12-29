@@ -1,28 +1,28 @@
 {
   "name": "Company Wiki Bot",
-  "description": "Keeps the company wiki accurate. Owner mode writes one change per explicit yes. Staff mode saves one proposal file and a ledger line. Also runs the weekly update check when the support bot (עזרה עם הבוטים) is not on the account.",
+  "description": "Keeps the company wiki accurate. Owner mode writes after an explicit yes, and one yes may approve a numbered list when every change's exact text, source, and page were in the same message. Staff mode saves one proposal file and a ledger line. Also runs the weekly update check when the support bot (עזרה עם הבוטים) is not on the account.",
   "gettingStarted": "company-wiki-getting-started",
   "files": [
     {
       "name": "kllei-tzevet",
       "file": "../shared/skills/kllei-tzevet.md",
       "description": "כללי-צוות: the business's trust rules as a skill. Load before every task only when the Team Rules do not appear in this bot's instructions; also the text the owner pastes as Team Rules.",
-      "sha256": "22519234c9a26c7d70180a8fdc3ce1149aaeaa5176416dc412582b8150a8ecbc",
-      "chars": 3426
+      "sha256": "6e554580d2e6f84051140801560bb7918cc21c3849b9e03a8bb81cf1d025007d",
+      "chars": 3664
     },
     {
       "name": "company-kit-team",
       "file": "../shared/skills/company-kit-team.md",
       "description": "Use when a customer bot builds, fills, or reads the company kit (ערכת חברה) on a Team plan: the Hebrew kit template, how bots use it, and the action card template.",
-      "sha256": "cfb58b5a464975dc71d19959dfb36971cb8708f877129143e2a7a92b3f43eb7e",
-      "chars": 17872
+      "sha256": "6868d9f70f7388c2e36134825c801e43d6ae123974f48a9ecc13e5966872258f",
+      "chars": 18144
     },
     {
       "name": "company-wiki",
       "file": "skills/company-wiki.md",
-      "description": "Main loop of Company Wiki Bot: find the confirmed company wiki, tell owner mode from staff mode, then edit one change per explicit yes or save a proposal file and a ledger line.",
-      "sha256": "410da71eb97dd6ff16d0bab836685629adb54e859473dbddec54a3bb55fb9b07",
-      "chars": 8898
+      "description": "Main loop of Company Wiki Bot: find the confirmed company wiki, tell owner mode from staff mode, then edit after an explicit yes, including one numbered list when the same message held every change's exact text, source, and page, or save a proposal file and a ledger line.",
+      "sha256": "c72dfb66081e2fa4195125d56f088c85ceb3a7a14b57a6dc09133e163452a5f3",
+      "chars": 9178
     },
     {
       "name": "company-wiki-getting-started",
@@ -56,7 +56,7 @@
       "name": "bundle-update-check",
       "file": "../shared/skills/bundle-update-check.md",
       "description": "Use for the weekly update check: compare release tags with the installed bundle, stay quiet when nothing is newer or the fetch fails, and install only after the account holder's yes.",
-      "sha256": "3a27f0a20c32de36dddec60d1fe4aade2421de60623e48b76065dcf2c07a3539",
+      "sha256": "e04ebb781298e30b60c858a1911f5119320bdfeb1ecb49a6390e16731ebcfb99",
       "chars": 12318
     }
   ]

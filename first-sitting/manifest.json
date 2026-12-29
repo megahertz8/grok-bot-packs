@@ -7,29 +7,29 @@
       "name": "getting-started",
       "file": "skills/getting-started.md",
       "description": "Use on the first conversation after a customer imports this bot, to run the first-meeting flow (60-minute core, then extras).",
-      "sha256": "a732237320592f862c3d65944ccc303d57b0a1f5c29eb451a05ccc8ce99800d2",
+      "sha256": "6b1150ceb3157b8c6a9e99537aa87b4b554a154d29686b91e14337ac8da9d1c8",
       "chars": 910
     },
     {
       "name": "first-sitting-v7",
       "file": "skills/first-sitting-v7.md",
       "description": "Use in every first meeting with a new customer: the 60-minute core, extras, handoff, weekly feedback and never-list.",
-      "sha256": "fd66182da3f9938d21d7eb1079345c3ad73af9fc443b6de4003b5489984e1585",
+      "sha256": "0b04d51006b6bbfd0e40827ccdb9d95455ef38fd91eeadbf39f226abac968189",
       "chars": 37327
     },
     {
       "name": "trust-rules-kllei-emun",
       "file": "skills/trust-rules-kllei-emun.md",
-      "description": "כללי-אמון, גרסה 26: use before every task by any bot on a customer account whoever set up this bot set up; the trust rulebook (permanent rules, permits, how permits work).",
-      "sha256": "e63812e86b16305e6a168ca645a0f6d5068fe6d3022ac95ff1b5a84eb1c80ce7",
-      "chars": 9362
+      "description": "כללי-אמון, גרסה 27: use before every task by any bot on a customer account whoever set up this bot set up; the trust rulebook (permanent rules, permits, how permits work).",
+      "sha256": "8af2aebee3ffd2e0680983be7cecc8f396848ce19d9c729d71f2a21ad2e25f79",
+      "chars": 9697
     },
     {
       "name": "company-kit",
       "file": "skills/company-kit.md",
-      "description": "Use when a First Sitting or any customer bot builds, fills, or reads a customer's company kit (ערכת חברה): the Hebrew template at bundle 26 (גרסה 26) and how bots use it.",
-      "sha256": "5b3296002d7b945a8904ef174f4f61970a93e3a24cb975913003d168c82dc31e",
-      "chars": 17893
+      "description": "Use when a First Sitting or any customer bot builds, fills, or reads a customer's company kit (ערכת חברה): the Hebrew template at bundle 27 (גרסה 27) and how bots use it.",
+      "sha256": "9ae73d941e41f68004eea61b00766e6f86bcb5e3e811aed3d49bc462f975e861",
+      "chars": 18165
     }
   ]
 }

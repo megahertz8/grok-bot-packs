@@ -12,7 +12,7 @@ Before asking, look for that state record and for a weekly update-check routine 
 The installed tag in the state record is the one this check compares. The tag written in this skill is only the tag of the release that installed this copy.
 
 ## INSTALLED BUNDLE
-The release tag of this copy is v2026.12.29b. If the shared state record has no installed tag yet, write this tag there after the state record is created. Read the shared state record at the start of every check.
+The release tag of this copy is v2026.12.29c. If the shared state record has no installed tag yet, write this tag there after the state record is created. Read the shared state record at the start of every check.
 
 ## WHEN IT RUNS
 First apply ONE CHECK AND ONE STATE RECORD. If a weekly update check already exists on this account, reuse it and do not ask.
@@ -51,8 +51,8 @@ sha256 is of the raw file bytes. chars is the character count of the UTF-8 text.
 When a newer release is installed, the expected values for that newer release are the ones written in that release's own copy of this skill, downloaded from that release's pinned tag. Use no other list. If that copy is missing, or a value in it is missing, save nothing.
 The trust-rules skill is not an install candidate. Do not put it in the install set, even if a newer copy of this check skill lists it. If the installed trust-rules skill differs from the newer release, leave it unchanged and list that change for the support call.
 
-This release, tag v2026.12.29b:
-- shared/skills/company-kit-team.md | company-kit-team | cfb58b5a464975dc71d19959dfb36971cb8708f877129143e2a7a92b3f43eb7e | 17872
+This release, tag v2026.12.29c:
+- shared/skills/company-kit-team.md | company-kit-team | 6868d9f70f7388c2e36134825c801e43d6ae123974f48a9ecc13e5966872258f | 18144
 - shared/skills/bot-move-summary.md | bot-move-summary | 07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88 | 3673
 - shared/skills/onboarding-handoff.md | onboarding-handoff | 762bf37d5f0fb92f997a367812affc5d5ba6a3fd0d3a9f310b70a055bf03c2b2 | 5131
 - company-setup/skills/company-setup.md | company-setup | da3c0e87bbd3df7c18299cbe49a5eb856cf0f4c60d247f760b9c71b0cb021259 | 14528
@@ -63,7 +63,7 @@ This release, tag v2026.12.29b:
 - staff-onboarding/skills/staff-onboarding-getting-started.md | staff-onboarding-getting-started | b4c05beda983000b8c9fb985838c92c9abd68afd55c94782f7d64e13b8de8e64 | 728
 - monthly-support/skills/monthly-support.md | monthly-support | 724b9702dff857b262c4f4d1060d008228406c38f3a9c845f85ec457d7179ed9 | 9661
 - monthly-support/skills/monthly-support-getting-started.md | monthly-support-getting-started | d6426acb4cae6fb0ac6a063359ef06a35a2ddfcc301e88423bdb7003138ef84e | 523
-- company-wiki/skills/company-wiki.md | company-wiki | 410da71eb97dd6ff16d0bab836685629adb54e859473dbddec54a3bb55fb9b07 | 8898
+- company-wiki/skills/company-wiki.md | company-wiki | c72dfb66081e2fa4195125d56f088c85ceb3a7a14b57a6dc09133e163452a5f3 | 9178
 - company-wiki/skills/company-wiki-getting-started.md | company-wiki-getting-started | deb43f3f3c424b3882ddab7e958145defe82c46ea76726a692b6e7727b5477f3 | 3452
 - company-wiki/skills/wiki-proposal-format.md | wiki-proposal-format | 0eed96d6f2bb62091f81289b704202d073c9a6ef0dd1e849fc9a25f8d1b7b286 | 2415
 - company-wiki/skills/wiki-untrusted-inbound.md | wiki-untrusted-inbound | 755c19ee4e4325a1d4ed34f45397315e9d6c1076e236de2c22d970cb30760184 | 707
@@ -71,8 +71,8 @@ This release, tag v2026.12.29b:
 - realestate-3d/skills/realestate-3d-walkthrough-measurements.md | realestate-3d-walkthrough-measurements | 763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2 | 6471
 - realestate-3d/skills/realestate-3d-tel-aviv-building-file.md | realestate-3d-tel-aviv-building-file | 4bd23bf3c595464c4af024aea92ae2a6181121bf24e7c78d5a0bbe4ee3dfadd1 | 3437
 - realestate-3d/skills/realestate-3d-getting-started.md | realestate-3d-getting-started | da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297 | 489
-- shared/known-versions.md | known-versions | 2199c2162ed967c87059f88ab8fc341b06bf1251adc3fa10e27edbeb030ca38a | 8985
-- shared/release-notes-he.md | release-notes-he | f03a51052f8e92b4f6d34d39bdfee746545e6f279224f74647b959fa930f14ae | 454
+- shared/known-versions.md | known-versions | 211d3e3b839278133765cabd336d298fefeb0835b57993d4b58715c7ce9fd8df | 9447
+- shared/release-notes-he.md | release-notes-he | a10dd98a1047821284c05be15683e175de75fa17531904642bf117ceac4bd6f1 | 437
 
 ## INSTALL AFTER YES
 Download only from the pinned tag of the newer release:

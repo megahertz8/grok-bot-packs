@@ -53,9 +53,9 @@ def main() -> int:
                     fail(errors, f"update check missing pin for {item['name']}")
             if item["name"] == "kllei-tzevet" and item["sha256"] in check:
                 fail(errors, "update check must not pin kllei-tzevet as an install candidate")
-            row = f"| {item['name']} | 1.29 | 1.29 | {item['sha256']} | {item['chars']} |"
+            row = f"| {item['name']} | 1.30 | 1.30 | {item['sha256']} | {item['chars']} |"
             if item["name"] == "wiki-untrusted-inbound":
-                row = f"| wiki-untrusted-inbound | 1.20 | 1.29 | {item['sha256']} | {item['chars']} |"
+                row = f"| wiki-untrusted-inbound | 1.20 | 1.30 | {item['sha256']} | {item['chars']} |"
             if item["name"] in {"kllei-tzevet", "bot-move-summary", "bundle-update-check"}:
                 # Unchanged skills keep their earlier row. The check skill cannot
                 # list its own current hash in known-versions without a cycle,
@@ -67,8 +67,8 @@ def main() -> int:
         known_sha, known_chars = fingerprint(ROOT / "shared/known-versions.md")
         if known_sha not in bootstrap or str(known_chars) not in bootstrap:
             fail(errors, f"bootstrap {pack} known-versions pin mismatch")
-        if "v2026.12.29b" not in bootstrap:
-            fail(errors, f"bootstrap {pack} is not pinned to v2026.12.29b")
+        if "v2026.12.29c" not in bootstrap:
+            fail(errors, f"bootstrap {pack} is not pinned to v2026.12.29c")
         if "manifest.json" not in bootstrap or "never read them from manifest.json" not in bootstrap:
             fail(errors, f"bootstrap {pack} does not forbid reading manifest.json")
         if "before any write" not in bootstrap or "One yes covers this whole run" not in bootstrap:
@@ -80,10 +80,10 @@ def main() -> int:
 
     # First Sitting pins in the README must still match the files.
     for rel, sha, chars in [
-        ("first-sitting/skills/trust-rules-kllei-emun.md", "e63812e86b16305e6a168ca645a0f6d5068fe6d3022ac95ff1b5a84eb1c80ce7", 9362),
-        ("first-sitting/skills/company-kit.md", "5b3296002d7b945a8904ef174f4f61970a93e3a24cb975913003d168c82dc31e", 17893),
-        ("first-sitting/skills/getting-started.md", "a732237320592f862c3d65944ccc303d57b0a1f5c29eb451a05ccc8ce99800d2", 910),
-        ("first-sitting/skills/first-sitting-v7.md", "fd66182da3f9938d21d7eb1079345c3ad73af9fc443b6de4003b5489984e1585", 37327),
+        ("first-sitting/skills/trust-rules-kllei-emun.md", "8af2aebee3ffd2e0680983be7cecc8f396848ce19d9c729d71f2a21ad2e25f79", 9697),
+        ("first-sitting/skills/company-kit.md", "9ae73d941e41f68004eea61b00766e6f86bcb5e3e811aed3d49bc462f975e861", 18165),
+        ("first-sitting/skills/getting-started.md", "6b1150ceb3157b8c6a9e99537aa87b4b554a154d29686b91e14337ac8da9d1c8", 910),
+        ("first-sitting/skills/first-sitting-v7.md", "0b04d51006b6bbfd0e40827ccdb9d95455ef38fd91eeadbf39f226abac968189", 37327),
     ]:
         got_sha, got_chars = fingerprint(ROOT / rel)
         if (got_sha, got_chars) != (sha, chars):

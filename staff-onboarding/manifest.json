@@ -7,15 +7,15 @@
       "name": "kllei-tzevet",
       "file": "../shared/skills/kllei-tzevet.md",
       "description": "כללי-צוות: the business's trust rules as a skill. Load before every task only when the Team Rules do not appear in this bot's instructions; also the text the owner pastes as Team Rules.",
-      "sha256": "22519234c9a26c7d70180a8fdc3ce1149aaeaa5176416dc412582b8150a8ecbc",
-      "chars": 3426
+      "sha256": "6e554580d2e6f84051140801560bb7918cc21c3849b9e03a8bb81cf1d025007d",
+      "chars": 3664
     },
     {
       "name": "company-kit-team",
       "file": "../shared/skills/company-kit-team.md",
       "description": "Use when a customer bot builds, fills, or reads the company kit (ערכת חברה) on a Team plan: the Hebrew kit template, how bots use it, and the action card template.",
-      "sha256": "cfb58b5a464975dc71d19959dfb36971cb8708f877129143e2a7a92b3f43eb7e",
-      "chars": 17872
+      "sha256": "6868d9f70f7388c2e36134825c801e43d6ae123974f48a9ecc13e5966872258f",
+      "chars": 18144
     },
     {
       "name": "staff-onboarding",
