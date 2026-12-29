@@ -1,0 +1,28 @@
+{
+  "name": "מודל תלת מימד לנכס",
+  "description": "One job: build an offline 3D model of one property at a time for real-estate agencies, investors and urban-renewal teams.",
+  "gettingStarted": "realestate-3d-getting-started",
+  "files": [
+    {
+      "name": "realestate-3d-listing-to-model",
+      "file": "skills/realestate-3d-listing-to-model.md",
+      "description": "Use to build an offline interactive 3D model of one property from photos, plans and optional walkthrough videos, for agencies, investors and urban-renewal teams.",
+      "sha256": "510e6dff418daf17653db8b21bd3b1aab7a4ddd38d640e755fc6da629ff7e781",
+      "chars": 17225
+    },
+    {
+      "name": "realestate-3d-walkthrough-measurements",
+      "file": "skills/realestate-3d-walkthrough-measurements.md",
+      "description": "Use when the owner provides walkthrough videos of the property: extract checked measurements and compare them with the plans before building or updating its 3D model.",
+      "sha256": "763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2",
+      "chars": 6471
+    },
+    {
+      "name": "realestate-3d-getting-started",
+      "file": "skills/realestate-3d-getting-started.md",
+      "description": "Use on the first conversation after this bot is installed, to ask for the first property.",
+      "sha256": "da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297",
+      "chars": 489
+    }
+  ]
+}
