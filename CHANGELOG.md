@@ -4,7 +4,7 @@ Release notes for reviewers. The current release is the latest tag. This file is
 
 ## 1.32 (tag v2027.01.02c)
 
-- Trust rules move from version 28 to version 29. The sentence that no permit is given to the business owner's bot or to another person's bot applies to people who are not the business owner. It does not stop the business owner from granting a permit to a bot on their own account. The same clarification is in `kllei-tzevet`.
+- Trust rules move from version 28 to version 29. The sentence that no permit is given to the business owner's bot or to another person's bot applies to people who are not the business owner. It does not stop the business owner from granting a permit to a bot on their own account. No one, including the business owner, can grant a permit for a permanent rule. The same clarification is in `kllei-tzevet` and in First Sitting.
 - `kllei-tzevet` now states the ordinary send-permit limits that rule 7 already states: a send permit applies only to the message type and to the addresses or domains named in it, and a public mail domain accepts only named addresses.
 - The weekly update check does not install the trust rules. Each owner installs them after a fingerprint check. Team rules are pasted again in the support call.
 - Bootstraps, manifests, README, `shared/known-versions.md`, and `bundle-update-check` are pinned to `v2027.01.02c`. The published 1.31 rows stay in `shared/known-versions.md`.

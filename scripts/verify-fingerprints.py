@@ -81,12 +81,18 @@ def main() -> int:
         if pack != "realestate-3d" and "If the list fails its check, or there is no such row, the installed copy is unknown" not in bootstrap:
             fail(errors, f"bootstrap {pack} does not stop on an unknown installed skill")
 
+    rules = (ROOT / "first-sitting/skills/trust-rules-kllei-emun.md").read_text(encoding="utf-8")
+    title = re.search(r"^# כללי אמון, גרסה (\d+)\s*$", rules, re.M)
+    version = re.search(r"^גרסה: (\d+)\s*$", rules, re.M)
+    if not title or not version or title.group(1) != version.group(1):
+        fail(errors, "trust-rules version line does not match its title")
+
     # First Sitting pins in the README must still match the files.
     for rel, sha, chars in [
-        ("first-sitting/skills/trust-rules-kllei-emun.md", "9fb33098751dda3038c26c80d3d1d1775a4057400dc7054e6626ccd785c39ea1", 11175),
+        ("first-sitting/skills/trust-rules-kllei-emun.md", "90237e658028f79a66bae2637c629b3aea32b3ca557f148a6b7d9bfa63a7d315", 11270),
         ("first-sitting/skills/company-kit.md", "28d908aa790b5ae5cd608619e24670dc0a91080a5a36d383c89f87ab283a5efd", 19834),
         ("first-sitting/skills/getting-started.md", "6d326221cdb4bfbc190e17a36d626ad73023cf2ec8ae5d94d470c1bc02e4f432", 910),
-        ("first-sitting/skills/first-sitting-v7.md", "ff9babb9d385a19d701da86d67ad4d245493b40a1ba0a4fd925869400fe34635", 38087),
+        ("first-sitting/skills/first-sitting-v7.md", "c99f9fa49f17d5fae7de1e562c8d03e29cd0622a073f3ac3c1ae9fe9a3e97db2", 38261),
     ]:
         got_sha, got_chars = fingerprint(ROOT / rel)
         if (got_sha, got_chars) != (sha, chars):

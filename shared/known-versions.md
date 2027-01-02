@@ -12,7 +12,7 @@ Fingerprints: sha256 of the raw file bytes, and chars as Python len() of the UTF
 | kllei-tzevet | 1.23.1 | 1.29 | 22519234c9a26c7d70180a8fdc3ce1149aaeaa5176416dc412582b8150a8ecbc | 3426 |
 | kllei-tzevet | 1.30 | 1.30.1 | f87e1b9d9de1c865cc561cf822c22766ca321470c63cc5156eee44be9b2b3186 | 3765 |
 | kllei-tzevet | 1.31 | 1.31 | 1e819316fa614fecc72b1ede49e0bda7a28fd5957a4a0e243f9d2a9f3f24b206 | 7707 |
-| kllei-tzevet | 1.32 | 1.32 | 9756225050842dc2d6dfce5842015a6d25330f4cf162e843ae7d3f169850cfe1 | 7919 |
+| kllei-tzevet | 1.32 | 1.32 | 7ba07ad5bbc7d46c5cafdef733384a8c7ce5c1bb6d191c0d6635175f3a5b05d1 | 7959 |
 | company-kit-team | 1.19 | 1.22 | 8a858bf3d0bfe4144922ed9b35bcdeed05d929201f9fd45c27922ae47a768037 | 17096 |
 | company-kit-team | 1.23 | 1.23.2 | 99a377ebbce1489f2a12446cb1f872c039ee137688d4cc7ab0d3f2009abe2bb1 | 17684 |
 | company-kit-team | 1.24 | 1.29 | cfb58b5a464975dc71d19959dfb36971cb8708f877129143e2a7a92b3f43eb7e | 17872 |

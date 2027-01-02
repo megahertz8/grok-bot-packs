@@ -14,15 +14,15 @@
       "name": "first-sitting-v7",
       "file": "skills/first-sitting-v7.md",
       "description": "Use in every first meeting with a new customer: the 60-minute core, extras, handoff, weekly feedback and never-list.",
-      "sha256": "ff9babb9d385a19d701da86d67ad4d245493b40a1ba0a4fd925869400fe34635",
-      "chars": 38087
+      "sha256": "c99f9fa49f17d5fae7de1e562c8d03e29cd0622a073f3ac3c1ae9fe9a3e97db2",
+      "chars": 38261
     },
     {
       "name": "trust-rules-kllei-emun",
       "file": "skills/trust-rules-kllei-emun.md",
       "description": "כללי-אמון, גרסה 29: use before every task by any bot on a customer account whoever set up this bot set up; the trust rulebook (permanent rules, permits, how permits work).",
-      "sha256": "9fb33098751dda3038c26c80d3d1d1775a4057400dc7054e6626ccd785c39ea1",
-      "chars": 11175
+      "sha256": "90237e658028f79a66bae2637c629b3aea32b3ca557f148a6b7d9bfa63a7d315",
+      "chars": 11270
     },
     {
       "name": "company-kit",

@@ -71,8 +71,8 @@ This release, tag v2027.01.02c:
 - realestate-3d/skills/realestate-3d-walkthrough-measurements.md | realestate-3d-walkthrough-measurements | 763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2 | 6471
 - realestate-3d/skills/realestate-3d-tel-aviv-building-file.md | realestate-3d-tel-aviv-building-file | 4bd23bf3c595464c4af024aea92ae2a6181121bf24e7c78d5a0bbe4ee3dfadd1 | 3437
 - realestate-3d/skills/realestate-3d-getting-started.md | realestate-3d-getting-started | da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297 | 489
-- shared/known-versions.md | known-versions | 9c6934cc3bbe3e97b192c91d1e272a46688d4432addd33c94936097f38b70076 | 11217
-- shared/release-notes-he.md | release-notes-he | e45015d69f36155af6a5388de9724b6a74446f77b0607d26b0c12151d26698ef | 522
+- shared/known-versions.md | known-versions | 0009d215c5e35043e61e599a6d67b8e312bd048bd087d09b70664be5fc363053 | 11217
+- shared/release-notes-he.md | release-notes-he | 29340b9d8e8d9dcc1adef629485a943c934ffa35076c800c7f13b9824cb80a8c | 577
 
 ## INSTALL AFTER YES
 Download only from the pinned tag of the newer release:
