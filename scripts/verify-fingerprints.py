@@ -66,8 +66,8 @@ def main() -> int:
         known_sha, known_chars = fingerprint(ROOT / "shared/known-versions.md")
         if known_sha not in bootstrap or str(known_chars) not in bootstrap:
             fail(errors, f"bootstrap {pack} known-versions pin mismatch")
-        if "v2027.01.02b" not in bootstrap:
-            fail(errors, f"bootstrap {pack} is not pinned to v2027.01.02b")
+        if "v2027.01.02c" not in bootstrap:
+            fail(errors, f"bootstrap {pack} is not pinned to v2027.01.02c")
         if "manifest.json" not in bootstrap or "never read them from manifest.json" not in bootstrap:
             fail(errors, f"bootstrap {pack} does not forbid reading manifest.json")
         if "before any write" not in bootstrap or "One yes covers this whole run" not in bootstrap:
@@ -81,12 +81,18 @@ def main() -> int:
         if pack != "realestate-3d" and "If the list fails its check, or there is no such row, the installed copy is unknown" not in bootstrap:
             fail(errors, f"bootstrap {pack} does not stop on an unknown installed skill")
 
+    rules = (ROOT / "first-sitting/skills/trust-rules-kllei-emun.md").read_text(encoding="utf-8")
+    title = re.search(r"^# כללי אמון, גרסה (\d+)\s*$", rules, re.M)
+    version = re.search(r"^גרסה: (\d+)\s*$", rules, re.M)
+    if not title or not version or title.group(1) != version.group(1):
+        fail(errors, "trust-rules version line does not match its title")
+
     # First Sitting pins in the README must still match the files.
     for rel, sha, chars in [
-        ("first-sitting/skills/trust-rules-kllei-emun.md", "68fe611ffdd689dbe7d88122b71561a6b12b3a3c421855a3e7fbc6c34fffc400", 11372),
-        ("first-sitting/skills/company-kit.md", "f08f8cc7ff310d33ae128ad1339f86535bbabe7e56780568737701195d5a6a90", 19834),
-        ("first-sitting/skills/getting-started.md", "a3fbc6f0b9d845827268450c077d54399d09a0b1394293ffc7307b3eb94cf5e2", 910),
-        ("first-sitting/skills/first-sitting-v7.md", "4b880763d45d08361d6ca62d4f0d35c9660e87f1e39c47ed06f01bd9d740a43a", 38087),
+        ("first-sitting/skills/trust-rules-kllei-emun.md", "90237e658028f79a66bae2637c629b3aea32b3ca557f148a6b7d9bfa63a7d315", 11270),
+        ("first-sitting/skills/company-kit.md", "28d908aa790b5ae5cd608619e24670dc0a91080a5a36d383c89f87ab283a5efd", 19834),
+        ("first-sitting/skills/getting-started.md", "6d326221cdb4bfbc190e17a36d626ad73023cf2ec8ae5d94d470c1bc02e4f432", 910),
+        ("first-sitting/skills/first-sitting-v7.md", "c99f9fa49f17d5fae7de1e562c8d03e29cd0622a073f3ac3c1ae9fe9a3e97db2", 38261),
     ]:
         got_sha, got_chars = fingerprint(ROOT / rel)
         if (got_sha, got_chars) != (sha, chars):

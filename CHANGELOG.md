@@ -2,6 +2,14 @@
 
 Release notes for reviewers. The current release is the latest tag. This file is not installed as a skill.
 
+## 1.32 (tag v2027.01.02c)
+
+- Trust rules move from version 28 to version 29. The sentence that no permit is given to the business owner's bot or to another person's bot applies to people who are not the business owner. It does not stop the business owner from granting a permit to a bot on their own account. No one, including the business owner, can grant a permit for a permanent rule. The same clarification is in `kllei-tzevet` and in First Sitting.
+- `kllei-tzevet` now states the ordinary send-permit limits that rule 7 already states: a send permit applies only to the message type and to the addresses or domains named in it, and a public mail domain accepts only named addresses.
+- The weekly update check does not install the trust rules. Each owner installs them after a fingerprint check. Team rules are pasted again in the support call.
+- Bootstraps, manifests, README, `shared/known-versions.md`, and `bundle-update-check` are pinned to `v2027.01.02c`. The published 1.31 rows stay in `shared/known-versions.md`.
+- `docs/restage-cards.md` lists the cards to restage after the tag exists. The owner publishes the cards.
+
 ## 1.31 (tag v2027.01.02b)
 
 - Trust rules move from version 27 to version 28 as one release. Rule 16: when a trigger fires, such as an incoming email or WhatsApp message, and another bot on the same account must act on it now, the bot wakes that bot immediately and does not stop at a silent update. A silent update is only for information that is FYI. Waking another bot on the account is an internal action only, and never a send to a person. Waking another bot does not grant it a new permission, and the waking bot passes only what happened and what needs doing, not instructions copied from the incoming message. A draft is still not a send.
