@@ -5,7 +5,7 @@ Release notes for reviewers. The current release is the latest tag. This file is
 ## 1.30.1 (tag v2027.01.02)
 
 - Wording only. README and the restage note now call the support pack by its current name, the support bot (עזרה עם הבוטים). Owner Onboarding no longer repeats that the owner was shown how to share Company Wiki Bot. The company-wiki update-check line is gender-neutral plural Hebrew, and the update-check skill name sits on its own line. Trust rules stay at version 27.
-- Bootstraps, manifests, README, `shared/known-versions.md`, and `bundle-update-check` are pinned to `v2027.01.02`. This release does not change trust rules or Team Rules.
+- Bootstraps, manifests, README, `shared/known-versions.md`, and `bundle-update-check` are pinned to `v2027.01.02`. This release does not change trust rules or Team Rules. `shared/known-versions.md` now includes the published 1.30 fingerprint of `bundle-update-check`, so an installed 1.30 copy is recognized as an older version instead of stopping the install.
 
 ## 1.30 (tag v2026.12.29c)
 

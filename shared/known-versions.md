@@ -84,3 +84,4 @@ Fingerprints: sha256 of the raw file bytes, and chars as Python len() of the UTF
 | bundle-update-check | 1.27 | 1.27 | d0be2768d3009d40cef423c2b478edf742f0af32cb8a2e310501b936c49043d5 | 11634 |
 | bundle-update-check | 1.28 | 1.28 | 6543be19ab0f34cd2b43aef31097ff51ad1e714430de85c5af413c181a0b5d0b | 12140 |
 | bundle-update-check | 1.29 | 1.29 | 3a27f0a20c32de36dddec60d1fe4aade2421de60623e48b76065dcf2c07a3539 | 12318 |
+| bundle-update-check | 1.30 | 1.30 | 3b0dcf754dabab7de003cc075a0ab6b5120caa4705d081f15fbdaeb626d4eaa7 | 12319 |

@@ -50,7 +50,7 @@ When a skill is already installed on the account (private skills are shared by e
 | `shared/skills/company-kit-team.md` | company-setup, owner-onboarding, staff-onboarding, company-wiki | `3c21905ed27d3ad07ca71bfa2a744408ce98de28af327b0614896bc6d532ead8` | 18588 |
 | `shared/skills/bot-move-summary.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support, company-wiki | `07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88` | 3673 |
 | `shared/skills/onboarding-handoff.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support | `762bf37d5f0fb92f997a367812affc5d5ba6a3fd0d3a9f310b70a055bf03c2b2` | 5131 |
-| `shared/skills/bundle-update-check.md` | monthly-support, company-wiki | `39320989cc094f42186f4140d41d8c074176a4eee9aeee85f95cd47ee526fe44` | 12318 |
+| `shared/skills/bundle-update-check.md` | monthly-support, company-wiki | `cd06499d68f6d57853dcd0d4aa46cd6fc3020b6fb31ae7ca1d477521e413cde0` | 12318 |
 | `company-setup/skills/company-setup.md` | company-setup | `da3c0e87bbd3df7c18299cbe49a5eb856cf0f4c60d247f760b9c71b0cb021259` | 14528 |
 | `company-setup/skills/company-setup-getting-started.md` | company-setup | `e443b4da4f8d95e38d833c0c937e03c5e56c7fb177d4469d064e038fa2016ea5` | 754 |
 | `company-wiki/skills/company-wiki.md` | company-wiki | `958dc035818813c88f53168bbcbf4245a25c915df87658e6db7b6b6a08220e16` | 10683 |
@@ -67,7 +67,7 @@ When a skill is already installed on the account (private skills are shared by e
 | `realestate-3d/skills/realestate-3d-walkthrough-measurements.md` | realestate-3d | `763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2` | 6471 |
 | `realestate-3d/skills/realestate-3d-tel-aviv-building-file.md` | realestate-3d | `4bd23bf3c595464c4af024aea92ae2a6181121bf24e7c78d5a0bbe4ee3dfadd1` | 3437 |
 | `realestate-3d/skills/realestate-3d-getting-started.md` | realestate-3d | `da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297` | 489 |
-| `shared/known-versions.md` (data, not a skill) | all six bootstraps, fetched only when an installed skill differs | `0f0c313b3930c07ce1430242725365d2aee97bbf8ccae5ababd6d20f770d4943` | 10087 |
+| `shared/known-versions.md` (data, not a skill) | all six bootstraps, fetched only when an installed skill differs | `c359c847cb09633e33375f753d8e3b5fdcabfe10f915309da1e46a3e1dab9e1e` | 10200 |
 
 First Sitting files changed in v2026.11.18 (the pack is superseded):
 
