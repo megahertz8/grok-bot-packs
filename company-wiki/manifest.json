@@ -21,8 +21,8 @@
       "name": "company-wiki",
       "file": "skills/company-wiki.md",
       "description": "Main loop of Company Wiki Bot: find the confirmed company wiki, tell owner mode from staff mode, then edit after an explicit yes, including one numbered list when the same message held every change's exact text, source, and page, or save a proposal file and a ledger line.",
-      "sha256": "8e6066824905f06e02499e18ad8aff48ad5d78cebffb6890b7b0d7535e5214e6",
-      "chars": 10634
+      "sha256": "958dc035818813c88f53168bbcbf4245a25c915df87658e6db7b6b6a08220e16",
+      "chars": 10683
     },
     {
       "name": "company-wiki-getting-started",
@@ -56,8 +56,8 @@
       "name": "bundle-update-check",
       "file": "../shared/skills/bundle-update-check.md",
       "description": "Use for the weekly update check: compare release tags with the installed bundle, stay quiet when nothing is newer or the fetch fails, and install only after the account holder's yes.",
-      "sha256": "3b0dcf754dabab7de003cc075a0ab6b5120caa4705d081f15fbdaeb626d4eaa7",
-      "chars": 12319
+      "sha256": "39320989cc094f42186f4140d41d8c074176a4eee9aeee85f95cd47ee526fe44",
+      "chars": 12318
     }
   ]
 }

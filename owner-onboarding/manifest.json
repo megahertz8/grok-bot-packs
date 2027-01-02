@@ -21,8 +21,8 @@
       "name": "owner-onboarding",
       "file": "skills/owner-onboarding.md",
       "description": "Use in the owner's onboarding session: confirm the first task, build one draft-only bot, one real draft, handoff, install the support bot (עזרה עם הבוטים), then extras.",
-      "sha256": "b6defffd658b16c5233d7dd5085515ad600d88155da3efefe3a66eb3b3fdd159",
-      "chars": 22559
+      "sha256": "3ad041d7788a431167648a513443818389c70e97c7ac8ab2473bb6c80009d2ea",
+      "chars": 22519
     },
     {
       "name": "owner-onboarding-getting-started",

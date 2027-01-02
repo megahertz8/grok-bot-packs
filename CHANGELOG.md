@@ -2,6 +2,11 @@
 
 Release notes for reviewers. The current release is the latest tag. This file is not installed as a skill.
 
+## 1.30.1 (tag v2027.01.02)
+
+- Wording only. README and the restage note now call the support pack by its current name, the support bot (עזרה עם הבוטים). Owner Onboarding no longer repeats that the owner was shown how to share Company Wiki Bot. The company-wiki update-check line is gender-neutral plural Hebrew, and the update-check skill name sits on its own line. Trust rules stay at version 27.
+- Bootstraps, manifests, README, `shared/known-versions.md`, and `bundle-update-check` are pinned to `v2027.01.02`. This release does not change trust rules or Team Rules.
+
 ## 1.30 (tag v2026.12.29c)
 
 - Trust rules move from version 26 to version 27. Rule 6 now lets one explicit yes from the business owner approve a numbered list of company-wiki changes, only when that same message held the exact text, source, and page of every change, and the yes refers to that list. A change whose text was edited after the list was shown is shown again. Each change is logged separately, with the date and the list number. Rule 15 treats a wiki save after that yes, or after a yes to the list that includes the change, as not sending.
