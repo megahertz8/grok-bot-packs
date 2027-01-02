@@ -12,7 +12,7 @@ Before asking, look for that state record and for a weekly update-check routine 
 The installed tag in the state record is the one this check compares. The tag written in this skill is only the tag of the release that installed this copy.
 
 ## INSTALLED BUNDLE
-The release tag of this copy is v2027.01.02b. If the shared state record has no installed tag yet, write this tag there after the state record is created. Read the shared state record at the start of every check.
+The release tag of this copy is v2027.01.02c. If the shared state record has no installed tag yet, write this tag there after the state record is created. Read the shared state record at the start of every check.
 
 ## WHEN IT RUNS
 First apply ONE CHECK AND ONE STATE RECORD. If a weekly update check already exists on this account, reuse it and do not ask.
@@ -51,7 +51,7 @@ sha256 is of the raw file bytes. chars is the character count of the UTF-8 text.
 When a newer release is installed, the expected values for that newer release are the ones written in that release's own copy of this skill, downloaded from that release's pinned tag. Use no other list. If that copy is missing, or a value in it is missing, save nothing.
 The trust-rules skill is not an install candidate. Do not put it in the install set, even if a newer copy of this check skill lists it. If the installed trust-rules skill differs from the newer release, leave it unchanged and list that change for the support call.
 
-This release, tag v2027.01.02b:
+This release, tag v2027.01.02c:
 - shared/skills/company-kit-team.md | company-kit-team | 577bb86ff46bcde4f880789da43598285460c98eb58de40b9faa43b571dbefa2 | 19760
 - shared/skills/bot-move-summary.md | bot-move-summary | 07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88 | 3673
 - shared/skills/onboarding-handoff.md | onboarding-handoff | 762bf37d5f0fb92f997a367812affc5d5ba6a3fd0d3a9f310b70a055bf03c2b2 | 5131
@@ -71,8 +71,8 @@ This release, tag v2027.01.02b:
 - realestate-3d/skills/realestate-3d-walkthrough-measurements.md | realestate-3d-walkthrough-measurements | 763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2 | 6471
 - realestate-3d/skills/realestate-3d-tel-aviv-building-file.md | realestate-3d-tel-aviv-building-file | 4bd23bf3c595464c4af024aea92ae2a6181121bf24e7c78d5a0bbe4ee3dfadd1 | 3437
 - realestate-3d/skills/realestate-3d-getting-started.md | realestate-3d-getting-started | da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297 | 489
-- shared/known-versions.md | known-versions | f0ebf5230e165481a9cf2e84c3201d17478bc23295b97be7acd5528a0a4a4cd5 | 10970
-- shared/release-notes-he.md | release-notes-he | 7795d99caab28c8e5378fe72d0827023a5e7ce4da440fbe53ee12f6c43394db7 | 1477
+- shared/known-versions.md | known-versions | 9c6934cc3bbe3e97b192c91d1e272a46688d4432addd33c94936097f38b70076 | 11217
+- shared/release-notes-he.md | release-notes-he | e45015d69f36155af6a5388de9724b6a74446f77b0607d26b0c12151d26698ef | 522
 
 ## INSTALL AFTER YES
 Download only from the pinned tag of the newer release:
