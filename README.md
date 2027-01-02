@@ -46,11 +46,11 @@ When a skill is already installed on the account (private skills are shared by e
 
 | File | Installed by | sha256 | chars |
 | --- | --- | --- | --- |
-| `shared/skills/kllei-tzevet.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support, company-wiki | `7e07dac43fec43d003615e4f58239d2c09a9ac148bbe880925d37a227c395580` | 5570 |
+| `shared/skills/kllei-tzevet.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support, company-wiki | `e62e31b4d3de7cd89f36b9ae51294dfc1637267c40a96317deaf3c5300622e2e` | 5936 |
 | `shared/skills/company-kit-team.md` | company-setup, owner-onboarding, staff-onboarding, company-wiki | `577bb86ff46bcde4f880789da43598285460c98eb58de40b9faa43b571dbefa2` | 19760 |
 | `shared/skills/bot-move-summary.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support, company-wiki | `07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88` | 3673 |
 | `shared/skills/onboarding-handoff.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support | `762bf37d5f0fb92f997a367812affc5d5ba6a3fd0d3a9f310b70a055bf03c2b2` | 5131 |
-| `shared/skills/bundle-update-check.md` | monthly-support, company-wiki | `3043aff12e5fa41069da8125972556077e53aef51820f5f89705d1994e075a48` | 12322 |
+| `shared/skills/bundle-update-check.md` | monthly-support, company-wiki | `292f3695e4465693e309d8dd4d1e299f820226a9a6ae1aa5d3ab39e228551b7e` | 12322 |
 | `company-setup/skills/company-setup.md` | company-setup | `da3c0e87bbd3df7c18299cbe49a5eb856cf0f4c60d247f760b9c71b0cb021259` | 14528 |
 | `company-setup/skills/company-setup-getting-started.md` | company-setup | `e443b4da4f8d95e38d833c0c937e03c5e56c7fb177d4469d064e038fa2016ea5` | 754 |
 | `company-wiki/skills/company-wiki.md` | company-wiki | `d804bda37f65a4929c2e59150da1cf0c7021020ee17c319a84b1ab29b172b171` | 11395 |
@@ -67,7 +67,7 @@ When a skill is already installed on the account (private skills are shared by e
 | `realestate-3d/skills/realestate-3d-walkthrough-measurements.md` | realestate-3d | `763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2` | 6471 |
 | `realestate-3d/skills/realestate-3d-tel-aviv-building-file.md` | realestate-3d | `4bd23bf3c595464c4af024aea92ae2a6181121bf24e7c78d5a0bbe4ee3dfadd1` | 3437 |
 | `realestate-3d/skills/realestate-3d-getting-started.md` | realestate-3d | `da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297` | 489 |
-| `shared/known-versions.md` (data, not a skill) | all six bootstraps, fetched only when an installed skill differs | `eb63bb4c020aad2657c9140d6ccc2785281a81e908b83f9d9cdf76de6cca8c8e` | 10970 |
+| `shared/known-versions.md` (data, not a skill) | all six bootstraps, fetched only when an installed skill differs | `c082d9f079d90185e0f60d5c98ce221187190223f93843e42d024ce1a236e04e` | 10970 |
 
 First Sitting files changed in v2026.11.18 (the pack is superseded):
 
