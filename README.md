@@ -46,11 +46,11 @@ When a skill is already installed on the account (private skills are shared by e
 
 | File | Installed by | sha256 | chars |
 | --- | --- | --- | --- |
-| `shared/skills/kllei-tzevet.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support, company-wiki | `2bb204d58da998e3d99c64e22540a0de7b3715cd939a171b08589455a5f66820` | 5402 |
-| `shared/skills/company-kit-team.md` | company-setup, owner-onboarding, staff-onboarding, company-wiki | `2f9a65eb97979333c170006c6111e8c3a4077dfc7001fdd24d78a41f9167e1b8` | 19701 |
+| `shared/skills/kllei-tzevet.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support, company-wiki | `7e07dac43fec43d003615e4f58239d2c09a9ac148bbe880925d37a227c395580` | 5570 |
+| `shared/skills/company-kit-team.md` | company-setup, owner-onboarding, staff-onboarding, company-wiki | `577bb86ff46bcde4f880789da43598285460c98eb58de40b9faa43b571dbefa2` | 19760 |
 | `shared/skills/bot-move-summary.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support, company-wiki | `07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88` | 3673 |
 | `shared/skills/onboarding-handoff.md` | company-setup, owner-onboarding, staff-onboarding, monthly-support | `762bf37d5f0fb92f997a367812affc5d5ba6a3fd0d3a9f310b70a055bf03c2b2` | 5131 |
-| `shared/skills/bundle-update-check.md` | monthly-support, company-wiki | `c0c85b46e625baeabd2cc8e1e56ce43823355d93258c1562c3616c6c25fda135` | 12322 |
+| `shared/skills/bundle-update-check.md` | monthly-support, company-wiki | `3043aff12e5fa41069da8125972556077e53aef51820f5f89705d1994e075a48` | 12322 |
 | `company-setup/skills/company-setup.md` | company-setup | `da3c0e87bbd3df7c18299cbe49a5eb856cf0f4c60d247f760b9c71b0cb021259` | 14528 |
 | `company-setup/skills/company-setup-getting-started.md` | company-setup | `e443b4da4f8d95e38d833c0c937e03c5e56c7fb177d4469d064e038fa2016ea5` | 754 |
 | `company-wiki/skills/company-wiki.md` | company-wiki | `d804bda37f65a4929c2e59150da1cf0c7021020ee17c319a84b1ab29b172b171` | 11395 |
@@ -67,7 +67,7 @@ When a skill is already installed on the account (private skills are shared by e
 | `realestate-3d/skills/realestate-3d-walkthrough-measurements.md` | realestate-3d | `763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2` | 6471 |
 | `realestate-3d/skills/realestate-3d-tel-aviv-building-file.md` | realestate-3d | `4bd23bf3c595464c4af024aea92ae2a6181121bf24e7c78d5a0bbe4ee3dfadd1` | 3437 |
 | `realestate-3d/skills/realestate-3d-getting-started.md` | realestate-3d | `da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297` | 489 |
-| `shared/known-versions.md` (data, not a skill) | all six bootstraps, fetched only when an installed skill differs | `01344d7702f7edcb174a3182e41c25a561bfb45c67bc1d12018e7d220d3837c7` | 10970 |
+| `shared/known-versions.md` (data, not a skill) | all six bootstraps, fetched only when an installed skill differs | `eb63bb4c020aad2657c9140d6ccc2785281a81e908b83f9d9cdf76de6cca8c8e` | 10970 |
 
 First Sitting files changed in v2026.11.18 (the pack is superseded):
 
@@ -98,6 +98,6 @@ First Sitting files changed in v2027.01.02b (release 1.31):
 | File | Installed by | sha256 | chars |
 | --- | --- | --- | --- |
 | `first-sitting/skills/trust-rules-kllei-emun.md` | first-sitting | `68fe611ffdd689dbe7d88122b71561a6b12b3a3c421855a3e7fbc6c34fffc400` | 11372 |
-| `first-sitting/skills/company-kit.md` | first-sitting | `11f553a34e7a0ebeae6062ac7f9ecf3a147224de74a31d2851fa6fe7cab069fc` | 19775 |
+| `first-sitting/skills/company-kit.md` | first-sitting | `f08f8cc7ff310d33ae128ad1339f86535bbabe7e56780568737701195d5a6a90` | 19834 |
 | `first-sitting/skills/first-sitting-v7.md` | first-sitting | `4b880763d45d08361d6ca62d4f0d35c9660e87f1e39c47ed06f01bd9d740a43a` | 38087 |
 | `first-sitting/skills/getting-started.md` | first-sitting | `a3fbc6f0b9d845827268450c077d54399d09a0b1394293ffc7307b3eb94cf5e2` | 910 |

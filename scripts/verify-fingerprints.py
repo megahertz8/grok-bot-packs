@@ -84,7 +84,7 @@ def main() -> int:
     # First Sitting pins in the README must still match the files.
     for rel, sha, chars in [
         ("first-sitting/skills/trust-rules-kllei-emun.md", "68fe611ffdd689dbe7d88122b71561a6b12b3a3c421855a3e7fbc6c34fffc400", 11372),
-        ("first-sitting/skills/company-kit.md", "11f553a34e7a0ebeae6062ac7f9ecf3a147224de74a31d2851fa6fe7cab069fc", 19775),
+        ("first-sitting/skills/company-kit.md", "f08f8cc7ff310d33ae128ad1339f86535bbabe7e56780568737701195d5a6a90", 19834),
         ("first-sitting/skills/getting-started.md", "a3fbc6f0b9d845827268450c077d54399d09a0b1394293ffc7307b3eb94cf5e2", 910),
         ("first-sitting/skills/first-sitting-v7.md", "4b880763d45d08361d6ca62d4f0d35c9660e87f1e39c47ed06f01bd9d740a43a", 38087),
     ]:

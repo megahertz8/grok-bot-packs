@@ -11,12 +11,12 @@ Fingerprints: sha256 of the raw file bytes, and chars as Python len() of the UTF
 | kllei-tzevet | 1.23 | 1.23 | 1f54c991273833670181418bac2689b833d9fc15f5ae844dd821a08f90bc8559 | 3384 |
 | kllei-tzevet | 1.23.1 | 1.29 | 22519234c9a26c7d70180a8fdc3ce1149aaeaa5176416dc412582b8150a8ecbc | 3426 |
 | kllei-tzevet | 1.30 | 1.30.1 | f87e1b9d9de1c865cc561cf822c22766ca321470c63cc5156eee44be9b2b3186 | 3765 |
-| kllei-tzevet | 1.31 | 1.31 | 2bb204d58da998e3d99c64e22540a0de7b3715cd939a171b08589455a5f66820 | 5402 |
+| kllei-tzevet | 1.31 | 1.31 | 7e07dac43fec43d003615e4f58239d2c09a9ac148bbe880925d37a227c395580 | 5570 |
 | company-kit-team | 1.19 | 1.22 | 8a858bf3d0bfe4144922ed9b35bcdeed05d929201f9fd45c27922ae47a768037 | 17096 |
 | company-kit-team | 1.23 | 1.23.2 | 99a377ebbce1489f2a12446cb1f872c039ee137688d4cc7ab0d3f2009abe2bb1 | 17684 |
 | company-kit-team | 1.24 | 1.29 | cfb58b5a464975dc71d19959dfb36971cb8708f877129143e2a7a92b3f43eb7e | 17872 |
 | company-kit-team | 1.30 | 1.30.1 | 3c21905ed27d3ad07ca71bfa2a744408ce98de28af327b0614896bc6d532ead8 | 18588 |
-| company-kit-team | 1.31 | 1.31 | 2f9a65eb97979333c170006c6111e8c3a4077dfc7001fdd24d78a41f9167e1b8 | 19701 |
+| company-kit-team | 1.31 | 1.31 | 577bb86ff46bcde4f880789da43598285460c98eb58de40b9faa43b571dbefa2 | 19760 |
 | bot-move-summary | 1.23 | 1.23 | fbef11de72bc7671af1bee0a58bea68156e8b7caf14e803c339872e84c7778ef | 3576 |
 | bot-move-summary | 1.23.1 | 1.31 | 07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88 | 3673 |
 | onboarding-handoff | 1.24 | 1.25 | 785ae752e08552dc1f2c31b74817e4ca274393ec6389f2a8c8385b2ba402eb95 | 5080 |

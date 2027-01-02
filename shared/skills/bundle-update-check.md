@@ -52,7 +52,7 @@ When a newer release is installed, the expected values for that newer release ar
 The trust-rules skill is not an install candidate. Do not put it in the install set, even if a newer copy of this check skill lists it. If the installed trust-rules skill differs from the newer release, leave it unchanged and list that change for the support call.
 
 This release, tag v2027.01.02b:
-- shared/skills/company-kit-team.md | company-kit-team | 2f9a65eb97979333c170006c6111e8c3a4077dfc7001fdd24d78a41f9167e1b8 | 19701
+- shared/skills/company-kit-team.md | company-kit-team | 577bb86ff46bcde4f880789da43598285460c98eb58de40b9faa43b571dbefa2 | 19760
 - shared/skills/bot-move-summary.md | bot-move-summary | 07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88 | 3673
 - shared/skills/onboarding-handoff.md | onboarding-handoff | 762bf37d5f0fb92f997a367812affc5d5ba6a3fd0d3a9f310b70a055bf03c2b2 | 5131
 - company-setup/skills/company-setup.md | company-setup | da3c0e87bbd3df7c18299cbe49a5eb856cf0f4c60d247f760b9c71b0cb021259 | 14528
@@ -71,7 +71,7 @@ This release, tag v2027.01.02b:
 - realestate-3d/skills/realestate-3d-walkthrough-measurements.md | realestate-3d-walkthrough-measurements | 763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2 | 6471
 - realestate-3d/skills/realestate-3d-tel-aviv-building-file.md | realestate-3d-tel-aviv-building-file | 4bd23bf3c595464c4af024aea92ae2a6181121bf24e7c78d5a0bbe4ee3dfadd1 | 3437
 - realestate-3d/skills/realestate-3d-getting-started.md | realestate-3d-getting-started | da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297 | 489
-- shared/known-versions.md | known-versions | 01344d7702f7edcb174a3182e41c25a561bfb45c67bc1d12018e7d220d3837c7 | 10970
+- shared/known-versions.md | known-versions | eb63bb4c020aad2657c9140d6ccc2785281a81e908b83f9d9cdf76de6cca8c8e | 10970
 - shared/release-notes-he.md | release-notes-he | 7795d99caab28c8e5378fe72d0827023a5e7ce4da440fbe53ee12f6c43394db7 | 1477
 
 ## INSTALL AFTER YES
