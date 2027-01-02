@@ -83,10 +83,10 @@ def main() -> int:
 
     # First Sitting pins in the README must still match the files.
     for rel, sha, chars in [
-        ("first-sitting/skills/trust-rules-kllei-emun.md", "ed6aef4f4d24908886c7e3b74fa2606851796249857ca7d313ea79d47c97610d", 11289),
+        ("first-sitting/skills/trust-rules-kllei-emun.md", "68fe611ffdd689dbe7d88122b71561a6b12b3a3c421855a3e7fbc6c34fffc400", 11372),
         ("first-sitting/skills/company-kit.md", "11f553a34e7a0ebeae6062ac7f9ecf3a147224de74a31d2851fa6fe7cab069fc", 19775),
         ("first-sitting/skills/getting-started.md", "a3fbc6f0b9d845827268450c077d54399d09a0b1394293ffc7307b3eb94cf5e2", 910),
-        ("first-sitting/skills/first-sitting-v7.md", "c7f3fb93700dc1b511d1a0903a392655aa2fdfe8a387fefa52ef0a1f93e11a04", 38003),
+        ("first-sitting/skills/first-sitting-v7.md", "4b880763d45d08361d6ca62d4f0d35c9660e87f1e39c47ed06f01bd9d740a43a", 38087),
     ]:
         got_sha, got_chars = fingerprint(ROOT / rel)
         if (got_sha, got_chars) != (sha, chars):

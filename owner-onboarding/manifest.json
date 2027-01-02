@@ -7,8 +7,8 @@
       "name": "kllei-tzevet",
       "file": "../shared/skills/kllei-tzevet.md",
       "description": "כללי-צוות: the business's trust rules as a skill. Load before every task only when the Team Rules do not appear in this bot's instructions; also the text the owner pastes as Team Rules.",
-      "sha256": "9266f66a52a62b944d8b84e3e9b984c907a685bbfaea7e4ec0790493e3e5ffc8",
-      "chars": 5008
+      "sha256": "2bb204d58da998e3d99c64e22540a0de7b3715cd939a171b08589455a5f66820",
+      "chars": 5402
     },
     {
       "name": "company-kit-team",
