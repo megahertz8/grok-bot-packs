@@ -12,7 +12,7 @@ Before asking, look for that state record and for a weekly update-check routine 
 The installed tag in the state record is the one this check compares. The tag written in this skill is only the tag of the release that installed this copy.
 
 ## INSTALLED BUNDLE
-The release tag of this copy is v2027.01.02. If the shared state record has no installed tag yet, write this tag there after the state record is created. Read the shared state record at the start of every check.
+The release tag of this copy is v2027.01.02b. If the shared state record has no installed tag yet, write this tag there after the state record is created. Read the shared state record at the start of every check.
 
 ## WHEN IT RUNS
 First apply ONE CHECK AND ONE STATE RECORD. If a weekly update check already exists on this account, reuse it and do not ask.
@@ -51,19 +51,19 @@ sha256 is of the raw file bytes. chars is the character count of the UTF-8 text.
 When a newer release is installed, the expected values for that newer release are the ones written in that release's own copy of this skill, downloaded from that release's pinned tag. Use no other list. If that copy is missing, or a value in it is missing, save nothing.
 The trust-rules skill is not an install candidate. Do not put it in the install set, even if a newer copy of this check skill lists it. If the installed trust-rules skill differs from the newer release, leave it unchanged and list that change for the support call.
 
-This release, tag v2027.01.02:
-- shared/skills/company-kit-team.md | company-kit-team | 3c21905ed27d3ad07ca71bfa2a744408ce98de28af327b0614896bc6d532ead8 | 18588
+This release, tag v2027.01.02b:
+- shared/skills/company-kit-team.md | company-kit-team | 2f9a65eb97979333c170006c6111e8c3a4077dfc7001fdd24d78a41f9167e1b8 | 19701
 - shared/skills/bot-move-summary.md | bot-move-summary | 07e0621eb95f30e64d123e80a77be6095762a5a54b6d6c4aebf16eb2fb4baa88 | 3673
 - shared/skills/onboarding-handoff.md | onboarding-handoff | 762bf37d5f0fb92f997a367812affc5d5ba6a3fd0d3a9f310b70a055bf03c2b2 | 5131
 - company-setup/skills/company-setup.md | company-setup | da3c0e87bbd3df7c18299cbe49a5eb856cf0f4c60d247f760b9c71b0cb021259 | 14528
 - company-setup/skills/company-setup-getting-started.md | company-setup-getting-started | e443b4da4f8d95e38d833c0c937e03c5e56c7fb177d4469d064e038fa2016ea5 | 754
-- owner-onboarding/skills/owner-onboarding.md | owner-onboarding | 3ad041d7788a431167648a513443818389c70e97c7ac8ab2473bb6c80009d2ea | 22519
+- owner-onboarding/skills/owner-onboarding.md | owner-onboarding | 269ff74ea758baeff521285423af04a0d0cad9e8266dcd7c1f0231f0d340d337 | 23257
 - owner-onboarding/skills/owner-onboarding-getting-started.md | owner-onboarding-getting-started | fc593a0ac30e7a06fb54ef2244d092105f12c6d4a5422f961205f09897bfd6b4 | 719
-- staff-onboarding/skills/staff-onboarding.md | staff-onboarding | 6c725033909a1f1ab3620f7474e9bb3c791f88123a7efafbf794ae0d2ff8ab85 | 13381
+- staff-onboarding/skills/staff-onboarding.md | staff-onboarding | 12469567a145bfce94c410c54d08cace1d2f5157337889ffa37938058b9a4694 | 14016
 - staff-onboarding/skills/staff-onboarding-getting-started.md | staff-onboarding-getting-started | b4c05beda983000b8c9fb985838c92c9abd68afd55c94782f7d64e13b8de8e64 | 728
-- monthly-support/skills/monthly-support.md | monthly-support | 724b9702dff857b262c4f4d1060d008228406c38f3a9c845f85ec457d7179ed9 | 9661
+- monthly-support/skills/monthly-support.md | monthly-support | 0eaa537a485b94865f8ca6b3b3d61a658328bcf1aad76d4c97cbdbd78e5441a0 | 10065
 - monthly-support/skills/monthly-support-getting-started.md | monthly-support-getting-started | d6426acb4cae6fb0ac6a063359ef06a35a2ddfcc301e88423bdb7003138ef84e | 523
-- company-wiki/skills/company-wiki.md | company-wiki | 958dc035818813c88f53168bbcbf4245a25c915df87658e6db7b6b6a08220e16 | 10683
+- company-wiki/skills/company-wiki.md | company-wiki | d804bda37f65a4929c2e59150da1cf0c7021020ee17c319a84b1ab29b172b171 | 11395
 - company-wiki/skills/company-wiki-getting-started.md | company-wiki-getting-started | e792fd6eb7e8f10423db84d0f7aeee686583832a3f7f344a0827fca392c64ead | 3438
 - company-wiki/skills/wiki-proposal-format.md | wiki-proposal-format | f17c19f7be77abb7f1df34d1ef7b45577c6646f288ab9c177db8db7837e4a452 | 3129
 - company-wiki/skills/wiki-untrusted-inbound.md | wiki-untrusted-inbound | 0bdcf4edbe33df547f5329e9b0d646346b4b9be2d808f568ee37b554206fc22a | 705
@@ -71,8 +71,8 @@ This release, tag v2027.01.02:
 - realestate-3d/skills/realestate-3d-walkthrough-measurements.md | realestate-3d-walkthrough-measurements | 763921e5777da5424e865724265e5046435b616709a9ec93e9f800d60c8fd5b2 | 6471
 - realestate-3d/skills/realestate-3d-tel-aviv-building-file.md | realestate-3d-tel-aviv-building-file | 4bd23bf3c595464c4af024aea92ae2a6181121bf24e7c78d5a0bbe4ee3dfadd1 | 3437
 - realestate-3d/skills/realestate-3d-getting-started.md | realestate-3d-getting-started | da50f6a6693b51cb1aef87d42d4e6f2f8747fd270a42763a916c139b054e8297 | 489
-- shared/known-versions.md | known-versions | c359c847cb09633e33375f753d8e3b5fdcabfe10f915309da1e46a3e1dab9e1e | 10200
-- shared/release-notes-he.md | release-notes-he | 1d8646c4cd5200ed8d6da92796238a707aee4b48e52b99eb2135f8f890456a23 | 229
+- shared/known-versions.md | known-versions | 27385da2385334a355f08e8a288849fb66ff6c41d5ae7f97a7a1c8f6f208eb62 | 10970
+- shared/release-notes-he.md | release-notes-he | 7795d99caab28c8e5378fe72d0827023a5e7ce4da440fbe53ee12f6c43394db7 | 1477
 
 ## INSTALL AFTER YES
 Download only from the pinned tag of the newer release:

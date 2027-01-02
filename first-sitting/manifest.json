@@ -7,29 +7,29 @@
       "name": "getting-started",
       "file": "skills/getting-started.md",
       "description": "Use on the first conversation after a customer imports this bot, to run the first-meeting flow (60-minute core, then extras).",
-      "sha256": "6b1150ceb3157b8c6a9e99537aa87b4b554a154d29686b91e14337ac8da9d1c8",
+      "sha256": "a3fbc6f0b9d845827268450c077d54399d09a0b1394293ffc7307b3eb94cf5e2",
       "chars": 910
     },
     {
       "name": "first-sitting-v7",
       "file": "skills/first-sitting-v7.md",
       "description": "Use in every first meeting with a new customer: the 60-minute core, extras, handoff, weekly feedback and never-list.",
-      "sha256": "6756ea1fcd4fbe66a00851703524c5f3f7ed51f9f336a07295fd03803768a952",
-      "chars": 37327
+      "sha256": "c7f3fb93700dc1b511d1a0903a392655aa2fdfe8a387fefa52ef0a1f93e11a04",
+      "chars": 38003
     },
     {
       "name": "trust-rules-kllei-emun",
       "file": "skills/trust-rules-kllei-emun.md",
-      "description": "כללי-אמון, גרסה 27: use before every task by any bot on a customer account whoever set up this bot set up; the trust rulebook (permanent rules, permits, how permits work).",
-      "sha256": "c12adf866c079c5eac1d83a74c8a0ca6a5b4edd345ff08bb6625aa271738dedc",
-      "chars": 9817
+      "description": "כללי-אמון, גרסה 28: use before every task by any bot on a customer account whoever set up this bot set up; the trust rulebook (permanent rules, permits, how permits work).",
+      "sha256": "ed6aef4f4d24908886c7e3b74fa2606851796249857ca7d313ea79d47c97610d",
+      "chars": 11289
     },
     {
       "name": "company-kit",
       "file": "skills/company-kit.md",
-      "description": "Use when a First Sitting or any customer bot builds, fills, or reads a customer's company kit (ערכת חברה): the Hebrew template at bundle 27 (גרסה 27) and how bots use it.",
-      "sha256": "cfdadf098403980673acf29f23a92768e23f68f020f96aa356709dead68dca02",
-      "chars": 18609
+      "description": "Use when a First Sitting or any customer bot builds, fills, or reads a customer's company kit (ערכת חברה): the Hebrew template at bundle 28 (גרסה 28) and how bots use it.",
+      "sha256": "11f553a34e7a0ebeae6062ac7f9ecf3a147224de74a31d2851fa6fe7cab069fc",
+      "chars": 19775
     }
   ]
 }

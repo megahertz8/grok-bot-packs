@@ -10,9 +10,9 @@ import json
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-TAG = "v2027.01.02"
-RELEASE = "1.30.1"
-PREV_RELEASE = "1.30"
+TAG = "v2027.01.02b"
+RELEASE = "1.31"
+PREV_RELEASE = "1.30.1"
 RAW = f"https://raw.githubusercontent.com/megahertz8/grok-bot-packs/{TAG}"
 
 # Skills installed by each bootstrap, in install order.

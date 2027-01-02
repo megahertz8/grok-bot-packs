@@ -7,15 +7,15 @@
       "name": "kllei-tzevet",
       "file": "../shared/skills/kllei-tzevet.md",
       "description": "כללי-צוות: the business's trust rules as a skill. Load before every task only when the Team Rules do not appear in this bot's instructions; also the text the owner pastes as Team Rules.",
-      "sha256": "f87e1b9d9de1c865cc561cf822c22766ca321470c63cc5156eee44be9b2b3186",
-      "chars": 3765
+      "sha256": "9266f66a52a62b944d8b84e3e9b984c907a685bbfaea7e4ec0790493e3e5ffc8",
+      "chars": 5008
     },
     {
       "name": "monthly-support",
       "file": "skills/monthly-support.md",
       "description": "Use for this person's monthly support: state file, handoff file, weekly feedback draft, weekly update check, stuck-question email draft, health check, support-call re-import, three-month question.",
-      "sha256": "724b9702dff857b262c4f4d1060d008228406c38f3a9c845f85ec457d7179ed9",
-      "chars": 9661
+      "sha256": "0eaa537a485b94865f8ca6b3b3d61a658328bcf1aad76d4c97cbdbd78e5441a0",
+      "chars": 10065
     },
     {
       "name": "monthly-support-getting-started",
@@ -42,8 +42,8 @@
       "name": "bundle-update-check",
       "file": "../shared/skills/bundle-update-check.md",
       "description": "Use for the weekly update check: compare release tags with the installed bundle, stay quiet when nothing is newer or the fetch fails, and install only after the account holder's yes.",
-      "sha256": "cd06499d68f6d57853dcd0d4aa46cd6fc3020b6fb31ae7ca1d477521e413cde0",
-      "chars": 12318
+      "sha256": "47420f03a8866113dafb29fb3ac2c309d958cd34b3b9178788da5006ec8694ee",
+      "chars": 12322
     }
   ]
 }

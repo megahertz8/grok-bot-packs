@@ -66,8 +66,8 @@ def main() -> int:
         known_sha, known_chars = fingerprint(ROOT / "shared/known-versions.md")
         if known_sha not in bootstrap or str(known_chars) not in bootstrap:
             fail(errors, f"bootstrap {pack} known-versions pin mismatch")
-        if "v2027.01.02" not in bootstrap:
-            fail(errors, f"bootstrap {pack} is not pinned to v2027.01.02")
+        if "v2027.01.02b" not in bootstrap:
+            fail(errors, f"bootstrap {pack} is not pinned to v2027.01.02b")
         if "manifest.json" not in bootstrap or "never read them from manifest.json" not in bootstrap:
             fail(errors, f"bootstrap {pack} does not forbid reading manifest.json")
         if "before any write" not in bootstrap or "One yes covers this whole run" not in bootstrap:
@@ -83,10 +83,10 @@ def main() -> int:
 
     # First Sitting pins in the README must still match the files.
     for rel, sha, chars in [
-        ("first-sitting/skills/trust-rules-kllei-emun.md", "c12adf866c079c5eac1d83a74c8a0ca6a5b4edd345ff08bb6625aa271738dedc", 9817),
-        ("first-sitting/skills/company-kit.md", "cfdadf098403980673acf29f23a92768e23f68f020f96aa356709dead68dca02", 18609),
-        ("first-sitting/skills/getting-started.md", "6b1150ceb3157b8c6a9e99537aa87b4b554a154d29686b91e14337ac8da9d1c8", 910),
-        ("first-sitting/skills/first-sitting-v7.md", "6756ea1fcd4fbe66a00851703524c5f3f7ed51f9f336a07295fd03803768a952", 37327),
+        ("first-sitting/skills/trust-rules-kllei-emun.md", "ed6aef4f4d24908886c7e3b74fa2606851796249857ca7d313ea79d47c97610d", 11289),
+        ("first-sitting/skills/company-kit.md", "11f553a34e7a0ebeae6062ac7f9ecf3a147224de74a31d2851fa6fe7cab069fc", 19775),
+        ("first-sitting/skills/getting-started.md", "a3fbc6f0b9d845827268450c077d54399d09a0b1394293ffc7307b3eb94cf5e2", 910),
+        ("first-sitting/skills/first-sitting-v7.md", "c7f3fb93700dc1b511d1a0903a392655aa2fdfe8a387fefa52ef0a1f93e11a04", 38003),
     ]:
         got_sha, got_chars = fingerprint(ROOT / rel)
         if (got_sha, got_chars) != (sha, chars):

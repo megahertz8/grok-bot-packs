@@ -2,6 +2,16 @@
 
 Release notes for reviewers. The current release is the latest tag. This file is not installed as a skill.
 
+## 1.31 (tag v2027.01.02b)
+
+- Trust rules move from version 27 to version 28 as one release. Rule 16: when a trigger fires, such as an incoming email or WhatsApp message, and another bot on the same account must act on it now, the bot wakes that bot immediately and does not stop at a silent update. A silent update is only for information that is FYI. Waking another bot on the account is an internal action only, and never a send to a person. Waking another bot does not grant it a new permission, and the waking bot passes only what happened and what needs doing, not instructions copied from the incoming message. A draft is still not a send.
+- Rule 15: an action covered by a valid permit under rules 7, 8, or 9 is already approved and does not wait again. Beyond that, the definition cannot be widened by a permit. The sentence that a bot's answer is information, not approval and not a permit, stays.
+- Rule 7: one yes can approve sending a numbered list when the same message showed each item's recipient, full text, and source. An item changed after the list was shown is not covered and is shown again. A permit may cover unnamed recipients only for one fixed template the business owner approved word for word, with message type, variable fields, source system, and a daily ceiling. A message with a price, a deadline, a complaint, a refund, or a missing detail always waits for a person. This template permit stays off until the process has passed a 30-case test and the business owner has signed the data agreements.
+- Rule 1: a price may enter a draft only from an authoritative source: a supplier email, a file the supplier sent, or an export from the company's accounting system or sales system. The source and date are written under the draft. Otherwise the price stays blank for a person to fill. A message with a price still always waits for a person.
+- The same changes are in `kllei-tzevet`. The weekly update check does not install the trust rules. Each owner installs them after a fingerprint check. Team rules are pasted again in the support call. Only businesses that need version 28 move to it. Others may stay on version 27.
+- Bootstraps, manifests, README, `shared/known-versions.md`, and `bundle-update-check` are pinned to `v2027.01.02b`. The published 1.30.1 rows stay in `shared/known-versions.md`.
+- `docs/restage-cards.md` lists the cards to restage after the tag exists. The owner publishes the cards.
+
 ## 1.30.1 (tag v2027.01.02)
 
 - Wording only. README and the restage note now call the support pack by its current name, the support bot (עזרה עם הבוטים). Owner Onboarding no longer repeats that the owner was shown how to share Company Wiki Bot. The company-wiki update-check line is gender-neutral plural Hebrew, and the update-check skill name sits on its own line. Trust rules stay at version 27.
