@@ -5,6 +5,7 @@ from __future__ import annotations
 import hashlib
 import json
 import re
+import subprocess
 import sys
 from pathlib import Path
 
@@ -53,13 +54,11 @@ def main() -> int:
                     fail(errors, f"update check missing pin for {item['name']}")
             if item["name"] == "kllei-tzevet" and item["sha256"] in check:
                 fail(errors, "update check must not pin kllei-tzevet as an install candidate")
-            row = f"| {item['name']} | 1.30 | 1.30 | {item['sha256']} | {item['chars']} |"
-            if item["name"] == "wiki-untrusted-inbound":
-                row = f"| wiki-untrusted-inbound | 1.20 | 1.30 | {item['sha256']} | {item['chars']} |"
-            if item["name"] in {"kllei-tzevet", "bot-move-summary", "bundle-update-check"}:
-                # Unchanged skills keep their earlier row. The check skill cannot
-                # list its own current hash in known-versions without a cycle,
-                # because the check skill pins the known-versions hash.
+            if item["name"] == "bundle-update-check":
+                # The check skill pins the known-versions hash, so its own
+                # current fingerprint cannot be listed there without a cycle.
+                # Every previously released copy must still be listed, or a
+                # bootstrap treats that installed copy as unknown and stops.
                 continue
             if f"| {item['sha256']} | {item['chars']} |" not in known:
                 fail(errors, f"known-versions missing current fingerprint for {item['name']}")
@@ -67,8 +66,8 @@ def main() -> int:
         known_sha, known_chars = fingerprint(ROOT / "shared/known-versions.md")
         if known_sha not in bootstrap or str(known_chars) not in bootstrap:
             fail(errors, f"bootstrap {pack} known-versions pin mismatch")
-        if "v2026.12.29c" not in bootstrap:
-            fail(errors, f"bootstrap {pack} is not pinned to v2026.12.29c")
+        if "v2027.01.02" not in bootstrap:
+            fail(errors, f"bootstrap {pack} is not pinned to v2027.01.02")
         if "manifest.json" not in bootstrap or "never read them from manifest.json" not in bootstrap:
             fail(errors, f"bootstrap {pack} does not forbid reading manifest.json")
         if "before any write" not in bootstrap or "One yes covers this whole run" not in bootstrap:
@@ -115,6 +114,61 @@ def main() -> int:
     ]:
         if needle not in check:
             fail(errors, f"update check missing required rule: {needle}")
+
+    # Every fingerprint published on a release tag, for a skill a bootstrap
+    # installs, must be in known-versions. The current unreleased
+    # bundle-update-check hash is the one exception, because of the cycle above.
+    bootstrap_skills = {
+        "kllei-tzevet",
+        "company-kit-team",
+        "bot-move-summary",
+        "onboarding-handoff",
+        "bundle-update-check",
+        "company-setup",
+        "company-setup-getting-started",
+        "owner-onboarding",
+        "owner-onboarding-getting-started",
+        "staff-onboarding",
+        "staff-onboarding-getting-started",
+        "monthly-support",
+        "monthly-support-getting-started",
+        "company-wiki",
+        "company-wiki-getting-started",
+        "wiki-proposal-format",
+        "wiki-untrusted-inbound",
+        "realestate-3d-listing-to-model",
+        "realestate-3d-walkthrough-measurements",
+        "realestate-3d-tel-aviv-building-file",
+        "realestate-3d-getting-started",
+    }
+    tags = subprocess.check_output(["git", "tag", "--list"], cwd=ROOT, text=True).split()
+    if "v2026.12.29c" not in tags:
+        fail(errors, "release tags are missing; cannot check published fingerprints")
+    current_check_sha, current_check_chars = fingerprint(ROOT / "shared/skills/bundle-update-check.md")
+    seen: set[tuple[str, str, int]] = set()
+    for tag in tags:
+        listing = subprocess.check_output(["git", "ls-tree", "-r", "--name-only", tag], cwd=ROOT, text=True)
+        for rel in listing.splitlines():
+            if "/skills/" not in rel or not rel.endswith(".md") or rel.endswith("-bootstrap.md"):
+                continue
+            name = Path(rel).stem
+            if name not in bootstrap_skills:
+                continue
+            data = subprocess.check_output(["git", "show", f"{tag}:{rel}"], cwd=ROOT)
+            sha = hashlib.sha256(data).hexdigest()
+            chars = len(data.decode("utf-8"))
+            key = (name, sha, chars)
+            if key in seen:
+                continue
+            seen.add(key)
+            if name == "bundle-update-check" and sha == current_check_sha and chars == current_check_chars:
+                continue
+            if f"| {sha} | {chars} |" not in known:
+                fail(errors, f"known-versions missing published fingerprint for {name} at {tag}")
+
+    required_prev = "| bundle-update-check | 1.30 | 1.30 | 3b0dcf754dabab7de003cc075a0ab6b5120caa4705d081f15fbdaeb626d4eaa7 | 12319 |"
+    if required_prev not in known:
+        fail(errors, "known-versions missing the published 1.30 bundle-update-check row")
 
     if errors:
         print("FAIL")
