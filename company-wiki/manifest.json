@@ -7,22 +7,22 @@
       "name": "kllei-tzevet",
       "file": "../shared/skills/kllei-tzevet.md",
       "description": "כללי-צוות: the business's trust rules as a skill. Load before every task only when the Team Rules do not appear in this bot's instructions; also the text the owner pastes as Team Rules.",
-      "sha256": "f87e1b9d9de1c865cc561cf822c22766ca321470c63cc5156eee44be9b2b3186",
-      "chars": 3765
+      "sha256": "1e819316fa614fecc72b1ede49e0bda7a28fd5957a4a0e243f9d2a9f3f24b206",
+      "chars": 7707
     },
     {
       "name": "company-kit-team",
       "file": "../shared/skills/company-kit-team.md",
       "description": "Use when a customer bot builds, fills, or reads the company kit (ערכת חברה) on a Team plan: the Hebrew kit template, how bots use it, and the action card template.",
-      "sha256": "3c21905ed27d3ad07ca71bfa2a744408ce98de28af327b0614896bc6d532ead8",
-      "chars": 18588
+      "sha256": "577bb86ff46bcde4f880789da43598285460c98eb58de40b9faa43b571dbefa2",
+      "chars": 19760
     },
     {
       "name": "company-wiki",
       "file": "skills/company-wiki.md",
       "description": "Main loop of Company Wiki Bot: find the confirmed company wiki, tell owner mode from staff mode, then edit after an explicit yes, including one numbered list when the same message held every change's exact text, source, and page, or save a proposal file and a ledger line.",
-      "sha256": "958dc035818813c88f53168bbcbf4245a25c915df87658e6db7b6b6a08220e16",
-      "chars": 10683
+      "sha256": "d804bda37f65a4929c2e59150da1cf0c7021020ee17c319a84b1ab29b172b171",
+      "chars": 11395
     },
     {
       "name": "company-wiki-getting-started",
@@ -56,8 +56,8 @@
       "name": "bundle-update-check",
       "file": "../shared/skills/bundle-update-check.md",
       "description": "Use for the weekly update check: compare release tags with the installed bundle, stay quiet when nothing is newer or the fetch fails, and install only after the account holder's yes.",
-      "sha256": "cd06499d68f6d57853dcd0d4aa46cd6fc3020b6fb31ae7ca1d477521e413cde0",
-      "chars": 12318
+      "sha256": "96aababe252d11dd99e75ffc3b4b1923ffb857b3118e6e76622a73d97244af83",
+      "chars": 12322
     }
   ]
 }
